@@ -1,0 +1,26 @@
+{
+ "guncelleme": "2026-12-08T18:40:00.000Z",
+ "oyuncular": [
+  {
+   "ad": "CenkSolac",
+   "bedrock": false,
+   "son_giris": "2026-12-08T16:48:46.000Z",
+   "oynama_dk": 195,
+   "olum": 2,
+   "yaratik": 36,
+   "oyuncu": 0,
+   "kirilan": 2088,
+   "elmas": 14,
+   "yol_m": 7903,
+   "zipla": 2039,
+   "uyku": 5,
+   "en_cok_kirilan": [
+    {"ad": "grass_block", "sayi": 292},
+    {"ad": "dirt", "sayi": 105},
+    {"ad": "oak_log", "sayi": 69}
+   ],
+   "en_cok_olduren": {"ad": "skeleton", "sayi": 1},
+   "en_cok_oldurulen": {"ad": "zombie", "sayi": 15}
+  }
+ ]
+}

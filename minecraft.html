@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Sunucumuz | CenkSolac</title>
+<meta name="description" content="CenkSolac ve arkadaşlarının Minecraft sunucusu: oyuncular, rekorlar, kırılan bloklar, ölümler ve öldürülen yaratıklar.">
+<link rel="stylesheet" href="style.css?v=4">
+<link rel="preload" href="/fonts/outfit.woff" as="font" type="font/woff" crossorigin>
+<!-- arama-ayarlari -->
+<link rel="canonical" href="https://cenksolac.com/minecraft">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="/manifest.webmanifest">
+<script src="/bakim.js"></script>
+<script src="/dil.js"></script>
+<script src="/arkaplan.js"></script>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CenkSolac">
+<meta property="og:site_name" content="CenkSolac">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Minecraft Sunucumuz | CenkSolac">
+<meta property="og:description" content="Oyuncular, rekorlar, kırılan bloklar, ölümler ve öldürülen yaratıklar.">
+<meta property="og:url" content="https://cenksolac.com/minecraft">
+<meta property="og:image" content="https://cenksolac.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://cenksolac.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.mc-kafa{image-rendering:pixelated;border-radius:8px;background:var(--koyu);flex:none;display:block}
+.rekorlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:12px;margin:0 0 34px}
+.rekor{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--yuzey);border:1px solid var(--cizgi);border-radius:14px}
+.rekor small{display:block;color:var(--soluk);font-size:13px;line-height:1.3}
+.rekor strong{display:block;line-height:1.25}
+.rekor b{color:var(--vurgu);font-size:15px;font-weight:600}
+.oyuncular{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px}
+.oyuncu{padding:20px;background:var(--yuzey);border:1px solid var(--cizgi);border-radius:14px}
+.oyuncu-ust{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.oyuncu-ust h3{margin:0;font-size:22px;line-height:1.2;word-break:break-word}
+.oyuncu-ust small{color:var(--soluk)}
+.rozet{font-size:12px;border:1px solid var(--cizgi);border-radius:6px;padding:0 7px;margin-left:6px;color:var(--soluk);vertical-align:middle;font-weight:400}
+.statlar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.stat{background:var(--koyu);border:1px solid var(--cizgi);border-radius:10px;padding:10px 8px;text-align:center}
+.stat b{display:block;font-size:21px;line-height:1.15;white-space:nowrap}
+.stat span{color:var(--soluk);font-size:13px}
+.oyuncu p{margin:6px 0 0;color:var(--soluk);font-size:15px}
+.oyuncu p strong{color:var(--yazi);font-weight:600}
+.guncel{color:var(--soluk);font-size:14px;margin-top:30px}
+</style>
+</head>
+<body>
+<header class="ust">
+  <a class="marka" href="/">CenkSolac</a>
+  <nav><a href="novel">Novel</a><a href="canliyayin">Canlı yayın</a><a href="mobpazari">Mob Pazarı</a><a href="gunluk">Günlük</a><a href="minecraft" aria-current="page">Minecraft</a></nav>
+</header>
+<main>
+  <h1>Minecraft Sunucumuz</h1>
+  <p class="alt">Arkadaşlarla oynadığımız özel sunucu. Kim ne kırdı, kaç kere öldü, kimin canına ne okudu, hepsi burada.</p>
+  <div id="app"><p class="bos">Yükleniyor...</p><noscript><p class="bos">Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</p></noscript></div>
+</main>
+<script>
+(function(){
+const app=document.getElementById("app");
+function e(t,c,x){const n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=x;return n}
+const sayi=n=>Number(n||0).toLocaleString("tr-TR");
+const ADLAR={
+  zombie:"Zombi",skeleton:"İskelet",creeper:"Creeper",spider:"Örümcek",cave_spider:"Mağara örümceği",enderman:"Enderman",witch:"Cadı",
+  drowned:"Boğulmuş",husk:"Kuru zombi",stray:"Başıboş",phantom:"Hayalet",slime:"Balçık",pillager:"Yağmacı",vindicator:"Savunucu",
+  blaze:"Blaze",ghast:"Ghast",piglin:"Piglin",zombified_piglin:"Zombi piglin",wither_skeleton:"Wither iskeleti",warden:"Warden",
+  ender_dragon:"Ender Ejderhası",wither:"Wither",chicken:"Tavuk",cow:"İnek",pig:"Domuz",sheep:"Koyun",rabbit:"Tavşan",
+  iron_golem:"Demir golem",villager:"Köylü",wolf:"Kurt",bee:"Arı",player:"Oyuncu",
+  grass_block:"Çim bloğu",dirt:"Toprak",stone:"Taş",cobblestone:"Kırıktaş",deepslate:"Derin taş",oak_log:"Meşe kütüğü",
+  birch_log:"Huş kütüğü",spruce_log:"Ladin kütüğü",sand:"Kum",gravel:"Çakıl",coal_ore:"Kömür cevheri",iron_ore:"Demir cevheri",
+  deepslate_iron_ore:"Demir cevheri",diamond_ore:"Elmas cevheri",deepslate_diamond_ore:"Elmas cevheri",obsidian:"Obsidyen",
+  oak_leaves:"Meşe yaprağı",netherrack:"Netherrack",sugar_cane:"Şeker kamışı",wheat:"Buğday",oak_planks:"Meşe kalası",
+  granite:"Granit",diorite:"Diyorit",andesite:"Andezit",tuff:"Tüf",dandelion:"Karahindiba",poppy:"Gelincik"
+};
+const ad=k=>ADLAR[k]||String(k||"").replace(/_/g," ").replace(/^./,c=>c.toLocaleUpperCase("tr-TR"));
+const gorunen=o=>String(o.ad||"").replace(/^\./,"");
+function kafa(o,boyut){
+  const im=e("img","mc-kafa");im.width=im.height=boyut;im.alt="";im.loading="lazy";
+  const steve="https://mc-heads.net/avatar/MHF_Steve/"+boyut*2;
+  im.src=o.bedrock?steve:"https://mc-heads.net/avatar/"+encodeURIComponent(gorunen(o))+"/"+boyut*2;
+  im.onerror=()=>{if(im.src!==steve)im.src=steve;else im.style.visibility="hidden"};
+  return im;
+}
+function sure(dk){dk=Number(dk)||0;const s=Math.floor(dk/60),d=dk%60;return s?(s+" sa"+(d?" "+d+" dk":"")):(d+" dk")}
+function zaman(iso){
+  const t=Date.parse(iso);if(!t)return"";
+  const fark=Math.floor((Date.now()-t)/6e4);
+  if(fark<60)return"az önce";if(fark<1440)return Math.floor(fark/60)+" saat önce";
+  if(fark<2880)return"dün";if(fark<43200)return Math.floor(fark/1440)+" gün önce";
+  return new Date(t).toLocaleDateString("tr-TR",{day:"numeric",month:"long",year:"numeric"});
+}
+const REKORLAR=[
+  ["En çok oynayan","oynama_dk",v=>sure(v)],
+  ["En çok ölen 💀","olum",v=>sayi(v)+" ölüm"],
+  ["Yaratık avcısı ⚔️","yaratik",v=>sayi(v)+" yaratık"],
+  ["En çok blok kıran ⛏️","kirilan",v=>sayi(v)+" blok"],
+  ["Elmas avcısı 💎","elmas",v=>sayi(v)+" elmas"],
+  ["Gezgin 🧭","yol_m",v=>(v>=1000?(v/1000).toLocaleString("tr-TR",{maximumFractionDigits:1})+" km":sayi(v)+" m")]
+];
+fetch("/veri/minecraft.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+  const l=(d.oyuncular||[]).filter(o=>o&&o.ad);
+  app.textContent="";
+  if(!l.length){app.append(e("p","bos","Henüz istatistik yok. İlk oyundan sonra burada görünecek."));return}
+  const top=k=>l.reduce((a,o)=>a+(Number(o[k])||0),0);
+  const sayilar=e("div","sayilar");
+  [[l.length,"oyuncu"],[sayi(top("kirilan")),"kırılan blok"],[sayi(top("yaratik")),"öldürülen yaratık"],[sayi(top("olum")),"ölüm"]]
+    .forEach(([b,s])=>{const k=e("div","sayi");k.append(e("b",null,String(b)),e("span",null,s));sayilar.append(k)});
+  app.append(sayilar);
+  const rk=e("div","rekorlar");
+  REKORLAR.forEach(([baslik,alan,yaz])=>{
+    const en=l.reduce((a,o)=>(Number(o[alan])||0)>(Number(a&&a[alan])||0)?o:a,null);
+    if(!en)return;
+    const k=e("div","rekor"),sag=e("div"),isim=e("strong",null,gorunen(en));isim.setAttribute("data-dil-yok","");
+    sag.append(e("small",null,baslik),isim,e("b",null,yaz(en[alan])));k.append(kafa(en,40),sag);rk.append(k);
+  });
+  if(rk.children.length){app.append(e("h2",null,"Rekorlar"),rk)}
+  app.append(e("h2",null,"Oyuncular"));
+  const izgara=e("div","oyuncular");
+  l.forEach(o=>{
+    const k=e("article","oyuncu"),ust=e("div","oyuncu-ust"),bas=e("div"),h=e("h3",null,gorunen(o));
+    h.setAttribute("data-dil-yok","");
+    if(o.bedrock)h.append(e("span","rozet","Telefon"));
+    bas.append(h);const z=zaman(o.son_giris);if(z)bas.append(e("small",null,"Son giriş: "+z));
+    ust.append(kafa(o,64),bas);k.append(ust);
+    const st=e("div","statlar");
+    [[(o.oynama_dk>=60?(o.oynama_dk/60).toLocaleString("tr-TR",{maximumFractionDigits:1})+" sa":sayi(o.oynama_dk)+" dk"),"oynama"],[sayi(o.olum),"ölüm"],[sayi(o.yaratik),"yaratık"],[sayi(o.kirilan),"blok"],[sayi(o.elmas),"elmas"],[sayi(o.oyuncu),"oyuncu"]]
+      .forEach(([b,s])=>{const x=e("div","stat");x.append(e("b",null,b),e("span",null,s));st.append(x)});
+    k.append(st);
+    const satir=(etiket,metin)=>{if(!metin)return;const p=e("p");p.append(etiket+": ",e("strong",null,metin));k.append(p)};
+    satir("En çok kırdığı",(o.en_cok_kirilan||[]).map(b=>ad(b.ad)+" ("+sayi(b.sayi)+")").join(", "));
+    if(o.en_cok_oldurulen)satir("En çok öldürdüğü",ad(o.en_cok_oldurulen.ad)+" ("+sayi(o.en_cok_oldurulen.sayi)+")");
+    if(o.en_cok_olduren)satir("Baş düşmanı",ad(o.en_cok_olduren.ad)+" ("+sayi(o.en_cok_olduren.sayi)+" kez öldürdü)");
+    izgara.append(k);
+  });
+  app.append(izgara);
+  if(d.guncelleme)app.append(e("p","guncel","Son güncelleme: "+zaman(d.guncelleme)));
+}).catch(()=>{app.textContent="";app.append(e("p","bos","İstatistikler şu an yüklenemedi."))});
+})();
+</script>
+<script src="/sosyal.js" defer></script>
+<script src="/bildirim.js" defer></script>
+<script src="/uygulama.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9599270e81e478da7f01f26d0834670"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
