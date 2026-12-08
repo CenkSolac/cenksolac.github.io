@@ -6,7 +6,11 @@ merkez-x: 0
 merkez-z: -40
 # Merkezden her yöne kaç blok çizilsin (160 = 320x320 blokluk alan)
 yaricap: 160
-# Bir blok resimde kaç piksel olsun (8 önerilir; 4 daha küçük dosya, 16 çok büyük)
+# Görünüm: 3d (oyundaki gibi eğik, binaların duvarları görünür) ya da 2d (tam üstten)
+gorunum: 3d
+# 3D'de bir bloğun resimdeki genişliği (piksel, 4'ün katı: 8, 12, 16)
+blok-boyutu-3d: 12
+# 2D'de bir blok resimde kaç piksel olsun
 piksel: 8
 # Kaç dakikada bir güncellensin
 dakika: 1

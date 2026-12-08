@@ -52,7 +52,8 @@ final class Dokular {
     private final File klasor;
     private final int piksel;
     private final Map<String, int[]> dokular = new ConcurrentHashMap<>();
-    private final Map<String, int[]> sonuc = new ConcurrentHashMap<>(); // blok adı -> doku (önbellek)
+    private final Map<String, int[]> sonuc = new ConcurrentHashMap<>(); // blok adı -> üst doku (önbellek)
+    private final Map<String, int[]> yanSonuc = new ConcurrentHashMap<>(); // blok adı -> yan doku
     private static final int[] YOK = new int[0];
     private volatile boolean hazir;
 
@@ -179,12 +180,41 @@ final class Dokular {
     int[] bul(String blok) {
         int[] v = sonuc.get(blok);
         if (v != null) return v == YOK ? null : v;
-        int[] d = ara(blok);
+        int[] d = ara(blok, false);
         sonuc.put(blok, d == null ? YOK : d);
         return d;
     }
 
-    private int[] ara(String n) {
+    /** Bloğun yandan görünen dokusu (ör. çimen bloğunun yanı toprak+çimen). */
+    int[] bulYan(String blok) {
+        int[] v = yanSonuc.get(blok);
+        if (v != null) return v == YOK ? null : v;
+        int[] d = ara(blok, true);
+        if (d == null) d = bul(blok);
+        yanSonuc.put(blok, d == null ? YOK : d);
+        return d;
+    }
+
+    int boyut() { return piksel; }
+
+    private int[] ilk(String... adaylar) {
+        for (String c : adaylar) { int[] d = dokular.get(c); if (d != null) return d; }
+        return null;
+    }
+
+    private int[] ara(String n, boolean yan) {
+        if (yan) {
+            String ozelYan = switch (n) {
+                case "crafting_table" -> "crafting_table_front";
+                case "furnace", "smoker", "blast_furnace" -> n + "_front";
+                case "pumpkin", "carved_pumpkin", "jack_o_lantern" -> n.equals("pumpkin") ? "pumpkin_side" : n;
+                case "bookshelf" -> "bookshelf";
+                case "snow_block", "snow" -> "snow";
+                default -> null;
+            };
+            if (ozelYan != null && dokular.containsKey(ozelYan)) return dokular.get(ozelYan);
+            if (n.equals("water") || n.equals("lava") || n.equals("farmland")) return null; // üst dokusu kullanılır
+        }
         String ozel = switch (n) {
             case "water", "bubble_column" -> "water_still";
             case "lava" -> "lava_still";
@@ -205,21 +235,22 @@ final class Dokular {
         else if (t.endsWith("_stained_glass_pane")) t = t.substring(0, t.length() - 5);
         else if (t.endsWith("_wood") || t.endsWith("_hyphae")) t = t.replaceAll("_(wood|hyphae)$", t.endsWith("_wood") ? "_log" : "_stem");
 
-        for (String c : new String[]{t + "_top", t}) if (dokular.containsKey(c)) return dokular.get(c);
+        int[] d0 = yan ? ilk(t + "_side", t, t + "_top") : ilk(t + "_top", t);
+        if (d0 != null) return d0;
 
         String kok = t.replaceAll("_(slab|stairs|wall|fence_gate|fence|pressure_plate|button|wall_sign|sign|wall_hanging_sign|hanging_sign|door|trapdoor)$", "");
         if (!kok.equals(t)) {
             if (t.endsWith("_door") && dokular.containsKey(t + "_top")) return dokular.get(t + "_top");
-            for (String c : new String[]{kok + "_top", kok, kok + "s", kok + "_planks", kok + "_block", kok + "_bricks"})
-                if (dokular.containsKey(c)) return dokular.get(c);
+            int[] d1 = yan ? ilk(kok + "_side", kok, kok + "s", kok + "_planks", kok + "_block", kok + "_bricks", kok + "_top")
+                    : ilk(kok + "_top", kok, kok + "s", kok + "_planks", kok + "_block", kok + "_bricks");
+            if (d1 != null) return d1;
             // smooth_sandstone -> sandstone_top, cut_copper -> cut_copper
             String sade = kok.replaceFirst("^(smooth|polished|cut|chiseled)_", "");
             for (String c : new String[]{sade + "_top", sade, sade + "s"})
                 if (dokular.containsKey(c)) return dokular.get(c);
         }
         String sade = t.replaceFirst("^(smooth|polished|chiseled|cut)_", "");
-        for (String c : new String[]{sade + "_top", sade}) if (dokular.containsKey(c)) return dokular.get(c);
-        return null;
+        return yan ? ilk(sade + "_side", sade, sade + "_top") : ilk(sade + "_top", sade);
     }
 
     static String ad(org.bukkit.Material m) {

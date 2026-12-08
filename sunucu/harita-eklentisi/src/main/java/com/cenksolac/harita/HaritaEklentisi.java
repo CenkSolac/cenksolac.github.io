@@ -37,7 +37,7 @@ public final class HaritaEklentisi extends JavaPlugin {
     private static final ZoneId TR = ZoneId.of("Europe/Istanbul");
     private static final int KARE_BASINA_ANLIK = 24;     // bir tick'te en fazla kaç yüklü chunk'ın fotoğrafı alınsın
     private static final int AYNI_ANDA_YUKLEME = 4;       // yüklü olmayan chunk'lardan aynı anda kaç tane açılsın
-    private static final int DONGU_BASINA_YENI = 48;      // bir turda en fazla kaç çizilmemiş chunk açılsın
+    private static final int DONGU_BASINA_YENI = 96;      // bir turda en fazla kaç çizilmemiş chunk açılsın
 
     private ExecutorService cizimIsi;
     private Dokular dokular;
@@ -78,11 +78,10 @@ public final class HaritaEklentisi extends JavaPlugin {
             getLogger().severe("Dünya bulunamadı: " + dunyaAdi + ". Eklenti çalışmayacak.");
             return;
         }
-        int piksel = Math.max(2, Math.min(16, getConfig().getInt("piksel", 8)));
         int yaricap = Math.max(32, Math.min(512, getConfig().getInt("yaricap", 160)));
         String surum = Bukkit.getMinecraftVersion();
-        dokular = new Dokular(getLogger(), getDataFolder(), surum, piksel);
-        cizici = new Cizici(getConfig().getInt("merkez-x", 0), getConfig().getInt("merkez-z", -40), yaricap, piksel, dokular);
+        dokular = new Dokular(getLogger(), getDataFolder(), surum, 16);
+        cizici = new Cizici(getConfig().getInt("merkez-x", 0), getConfig().getInt("merkez-z", -40), yaricap, dokular);
 
         cizimIsi = Executors.newSingleThreadExecutor(r -> {
             Thread t = new Thread(r, "CenkHarita-cizim");
@@ -102,7 +101,7 @@ public final class HaritaEklentisi extends JavaPlugin {
         long periyot = 20L * 60 * Math.max(1, getConfig().getInt("dakika", 1));
         Bukkit.getScheduler().runTaskTimer(this, this::tur, 20L * 30, periyot);
         Bukkit.getScheduler().runTaskTimer(this, this::isle, 40L, 1L);
-        getLogger().info("CenkHarita açıldı: " + (2 * yaricap) + "x" + (2 * yaricap) + " blok, " + piksel + " piksel/blok.");
+        getLogger().info("CenkHarita açıldı: " + (2 * yaricap) + "x" + (2 * yaricap) + " blok, görünüm: " + getConfig().getString("gorunum", "3d"));
     }
 
     @Override
@@ -128,7 +127,7 @@ public final class HaritaEklentisi extends JavaPlugin {
         for (Player p : dunya.getPlayers()) {
             if (!goster) break;
             Location l = p.getLocation();
-            oyuncular.add(new Cizici.Oyuncu(p.getName(), l.getX(), l.getZ()));
+            oyuncular.add(new Cizici.Oyuncu(p.getName(), l.getX(), l.getY(), l.getZ()));
         }
         boolean kimseYok = dunya.getPlayers().isEmpty();
 
@@ -200,7 +199,9 @@ public final class HaritaEklentisi extends JavaPlugin {
         try {
             if (++turSayisi % 10 == 0) cizici.kaydet(veriKlasoru);
             String adres = getConfig().getString("yukleme-adresi", "").trim();
-            byte[] jpg = cizici.jpeg(turOyunculari, (float) getConfig().getDouble("kalite", 0.85));
+            boolean ucBoyut = !"2d".equalsIgnoreCase(getConfig().getString("gorunum", "3d"));
+            int boyut = ucBoyut ? getConfig().getInt("blok-boyutu-3d", 12) : getConfig().getInt("piksel", 8);
+            byte[] jpg = cizici.jpeg(turOyunculari, (float) getConfig().getDouble("kalite", 0.85), ucBoyut, Math.max(2, Math.min(32, boyut)));
             byte[] ozet = MessageDigest.getInstance("SHA-256").digest(jpg);
             if (!zorlaGonder && Arrays.equals(ozet, sonOzet)) return;
             if (adres.isEmpty()) { sonDurum = "yükleme adresi ayarlanmamış (resim " + jpg.length / 1024 + " KB)"; return; }
