@@ -64,6 +64,11 @@
 <main>
   <h1>Minecraft Sunucumuz</h1>
   <p class="alt">Arkadaşlarla oynadığımız özel sunucu. Kim ne kırdı, kaç kere öldü, kimin canına ne okudu, hepsi burada.</p>
+  <section class="harita" id="kamera" hidden>
+    <h2>Oyunun içinden</h2>
+    <a class="harita-kutu" id="kameraLink" target="_blank" rel="noopener"><img id="kameraResim" alt="Minecraft sunucusundan oyuncu gözüyle son ekran görüntüsü"></a>
+    <small id="kameraBilgi"></small>
+  </section>
   <section class="harita" id="harita" hidden>
     <h2>Şehrimiz kuş bakışı</h2>
     <a class="harita-kutu" id="haritaLink" target="_blank" rel="noopener"><img id="haritaResim" alt="Minecraft sunucusundaki şehrin kuş bakışı haritası"></a>
@@ -72,6 +77,21 @@
   <div id="app"><p class="bos">Yükleniyor...</p><noscript><p class="bos">Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</p></noscript></div>
 </main>
 <script>
+// Oyunun içinden: CenkKamera modu oynayan oyuncunun ekranını birkaç dakikada bir buraya gönderir
+(function(){
+  const ADRES="https://cenksolac-harita.mcenksolac.workers.dev/kamera.jpg";
+  const kutu=document.getElementById("kamera"),im=document.getElementById("kameraResim"),link=document.getElementById("kameraLink"),bilgi=document.getElementById("kameraBilgi");
+  let eski="";
+  function zaman(iso){const t=Date.parse(iso);if(!t)return"";const f=Math.floor((Date.now()-t)/6e4);
+    if(f<1)return"az önce";if(f<60)return f+" dakika önce";if(f<1440)return Math.floor(f/60)+" saat önce";return new Date(t).toLocaleDateString("tr-TR",{day:"numeric",month:"long"})}
+  function yenile(){
+    fetch(ADRES+"?d="+Math.floor(Date.now()/60000)).then(r=>{if(!r.ok)throw 0;const z=r.headers.get("X-Zaman")||"",o=r.headers.get("X-Oyuncu")||"";return r.blob().then(b=>({b,z,o}))}).then(({b,z,o})=>{
+      const u=URL.createObjectURL(b);im.src=u;link.href=u;if(eski)URL.revokeObjectURL(eski);eski=u;
+      bilgi.textContent=[o?o+" gözünden":"",zaman(z)].filter(Boolean).join(" · ");kutu.hidden=false;
+    }).catch(()=>{});
+  }
+  yenile();setInterval(()=>{if(!document.hidden)yenile()},60000);
+})();
 // Kuş bakışı harita: Minecraft sunucusundaki CenkHarita eklentisi Cloudflare'e yükler, burada her dakika yenilenir
 (function(){
   const ADRES="https://cenksolac-harita.mcenksolac.workers.dev/harita.jpg";
