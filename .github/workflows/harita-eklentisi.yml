@@ -1,0 +1,37 @@
+# CenkHarita Minecraft eklentisini derler ve "harita-eklentisi" sürümüne CenkHarita.jar olarak koyar.
+name: Harita eklentisi
+
+on:
+  push:
+    paths:
+      - "sunucu/harita-eklentisi/**"
+      - ".github/workflows/harita-eklentisi.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sunucu/harita-eklentisi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: current
+      - name: Derle
+        run: gradle jar --no-daemon --stacktrace
+      - name: Sürüme yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view harita-eklentisi >/dev/null 2>&1 || \
+            gh release create harita-eklentisi --title "CenkHarita eklentisi" --notes "Minecraft sunucusu için kuş bakışı harita eklentisi. Otomatik derlenir." --latest=false
+          gh release upload harita-eklentisi build/libs/CenkHarita.jar --clobber

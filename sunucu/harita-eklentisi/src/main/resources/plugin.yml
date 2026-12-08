@@ -1,0 +1,14 @@
+name: CenkHarita
+version: '${version}'
+main: com.cenksolac.harita.HaritaEklentisi
+api-version: '26.1'
+author: CenkSolac
+description: Şehrin kuş bakışı haritasını çizip cenksolac.com'a gönderir.
+commands:
+  harita:
+    description: Harita durumu ve yeniden çizim
+    usage: /harita [durum|yenile|gonder]
+    permission: cenkharita.yonetim
+permissions:
+  cenkharita.yonetim:
+    default: op

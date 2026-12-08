@@ -1,0 +1,22 @@
+# CenkHarita ayarları
+# Haritası çizilecek dünya
+dunya: sehir
+# Haritanın ortası (blok koordinatı)
+merkez-x: 0
+merkez-z: -40
+# Merkezden her yöne kaç blok çizilsin (160 = 320x320 blokluk alan)
+yaricap: 160
+# Bir blok resimde kaç piksel olsun (8 önerilir; 4 daha küçük dosya, 16 çok büyük)
+piksel: 8
+# Kaç dakikada bir güncellensin
+dakika: 1
+# JPEG kalitesi (0.5 - 0.95)
+kalite: 0.85
+# Bir günde en fazla kaç kez yüklensin (Cloudflare ücretsiz sınırı için)
+gunluk-sinir: 700
+# Oyuncular haritada isimleriyle gösterilsin mi
+oyunculari-goster: true
+# Resmin gönderileceği adres (Cloudflare Worker), örnek: https://cenksolac-harita.HESAP.workers.dev/harita
+yukleme-adresi: ""
+# Yükleme anahtarı. Boş bırakılırsa eklenti ilk açılışta kendisi üretir. Kimseyle paylaşma.
+anahtar: ""
