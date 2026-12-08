@@ -1,0 +1,52 @@
+# CenkKamera Fabric modunu derler ve "kamera-modu" sürümüne koyar. Derleme günlüğünü de yükler.
+name: Kamera modu
+
+on:
+  push:
+    paths:
+      - "sunucu/kamera-modu/**"
+      - ".github/workflows/kamera-modu.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sunucu/kamera-modu
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.8.2"
+      - name: Derle
+        run: |
+          set +e
+          gradle build --no-daemon --stacktrace > derleme.log 2>&1
+          echo "cikis=$?" >> derleme.log
+          tail -60 derleme.log
+      - name: Sınıf imzaları (hata ayıklama için)
+        run: |
+          set +e
+          JAR=$(find ~/.gradle .gradle -name "minecraft-client*.jar" -o -name "minecraft-merged*.jar" 2>/dev/null | head -1)
+          [ -z "$JAR" ] && JAR=$(find ~/.gradle .gradle -path "*minecraft*" -name "*.jar" -size +10M 2>/dev/null | head -1)
+          echo "JAR=$JAR" > imzalar.txt
+          for c in net.minecraft.client.Screenshot com.mojang.blaze3d.platform.NativeImage net.minecraft.client.Minecraft net.minecraft.client.multiplayer.ServerData net.minecraft.client.Options; do
+            javap -cp "$JAR" -public "$c" >> imzalar.txt 2>&1
+          done
+          wc -l imzalar.txt
+      - name: Sürüme yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view kamera-modu >/dev/null 2>&1 || \
+            gh release create kamera-modu --title "CenkKamera modu" --notes "CenkSolac sunucusu için oyuncu gözünden görüntü modu (Fabric 26.3). Otomatik derlenir." --latest=false
+          gh release upload kamera-modu derleme.log imzalar.txt --clobber
+          if [ -f build/libs/CenkKamera.jar ]; then gh release upload kamera-modu build/libs/CenkKamera.jar --clobber; fi

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "cenkkamera",
+  "version": "${version}",
+  "name": "CenkKamera",
+  "description": "CenkSolac sunucusunda oynarken ekrandaki görüntüyü (HUD olmadan) aralıklarla cenksolac.com'a gönderir.",
+  "authors": ["CenkSolac"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.cenksolac.kamera.CenkKamera"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}
