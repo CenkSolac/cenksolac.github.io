@@ -1,23 +1,17 @@
-// CenkSolac Minecraft harita sunucusu: Cloudflare Worker, TEK dosya, dış paket yok.
-// Minecraft sunucusundaki CenkHarita eklentisi kuş bakışı haritayı buraya yükler, site de buradan gösterir.
-// Kurulum: sunucu/HARITA-KURULUM.md
-//
-// Gerekenler:
-//   KV namespace bağlantısı, adı tam olarak: HARITA
-//
-// Güvenlik: Eklentinin ilk yüklemesinde gönderdiği anahtar kaydedilir; sonra sadece o anahtarla yükleme kabul edilir.
-// Anahtarı sıfırlamak için KV'de "anahtar" kaydını sil.
+// CenkSolac Minecraft görüntü sunucusu: Cloudflare Worker, TEK dosya, dış paket yok.
+// /harita  : CenkHarita eklentisinin kuş bakışı 3D haritası
+// /kamera  : CenkKamera modunun oyuncu gözünden ekran görüntüsü
+// Kurulum: sunucu/HARITA-KURULUM.md   Gereken: KV namespace bağlantısı, adı tam olarak HARITA
+// Güvenlik: Her görüntü türü için ilk yüklemede gönderilen anahtar kaydedilir, sonra sadece o kabul edilir.
+// Anahtarı sıfırlamak için KV'de "anahtar" (harita) ya da "kamera-anahtar" kaydını sil.
 
 const IZINLI = ["https://cenksolac.com", "https://www.cenksolac.com", "https://cenksolac.github.io"];
 const EN_BUYUK = 20 * 1024 * 1024;
+const TURLER = { harita: "anahtar", kamera: "kamera-anahtar" };
 
 function cors(req) {
   const o = req.headers.get("Origin") || "";
-  return {
-    "Access-Control-Allow-Origin": IZINLI.includes(o) ? o : IZINLI[0],
-    "Access-Control-Expose-Headers": "X-Harita-Zaman",
-    Vary: "Origin",
-  };
+  return { "Access-Control-Allow-Origin": IZINLI.includes(o) ? o : IZINLI[0], "Access-Control-Expose-Headers": "X-Zaman, X-Oyuncu", Vary: "Origin" };
 }
 
 async function ozet(metin) {
@@ -32,39 +26,31 @@ function esit(a, b) {
   return f === 0;
 }
 
-async function yukle(req, env) {
+async function yukle(req, env, tur) {
   const anahtar = req.headers.get("X-Harita-Anahtar") || "";
   if (anahtar.length < 32) return new Response("anahtar yok", { status: 401 });
   const gelen = await ozet(anahtar);
-  const kayitli = await env.HARITA.get("anahtar");
-  if (!kayitli) await env.HARITA.put("anahtar", gelen); // ilk yükleme: anahtarı kaydet
-  else if (!esit(kayitli, gelen)) return new Response("anahtar yanlış", { status: 403 });
-
+  const kayitli = await env.HARITA.get(TURLER[tur]);
+  if (!kayitli) await env.HARITA.put(TURLER[tur], gelen);
+  else if (!esit(kayitli, gelen)) return new Response("anahtar yanlis", { status: 403 });
   if (!(req.headers.get("Content-Type") || "").startsWith("image/jpeg")) return new Response("jpeg bekleniyor", { status: 415 });
   const govde = await req.arrayBuffer();
-  if (govde.byteLength < 100 || govde.byteLength > EN_BUYUK) return new Response("boyut hatalı", { status: 413 });
+  if (govde.byteLength < 100 || govde.byteLength > EN_BUYUK) return new Response("boyut hatali", { status: 413 });
   const b = new Uint8Array(govde);
-  if (b[0] !== 0xff || b[1] !== 0xd8) return new Response("jpeg değil", { status: 415 });
-
-  const zaman = new Date().toISOString();
-  await env.HARITA.put("harita", govde, { metadata: { zaman } });
+  if (b[0] !== 0xff || b[1] !== 0xd8) return new Response("jpeg degil", { status: 415 });
+  const oyuncu = (req.headers.get("X-Kamera-Oyuncu") || "").replace(/[^A-Za-z0-9_.]/g, "").slice(0, 32);
+  await env.HARITA.put(tur, govde, { metadata: { zaman: new Date().toISOString(), oyuncu } });
   return new Response("ok");
 }
 
-async function goster(req, env, ctx) {
+async function goster(req, env, ctx, tur) {
   const onbellek = caches.default;
-  const anahtar = new Request(new URL("/harita.jpg", req.url).toString());
+  const anahtar = new Request(new URL("/" + tur + ".jpg", req.url).toString());
   let c = await onbellek.match(anahtar);
   if (!c) {
-    const { value, metadata } = await env.HARITA.getWithMetadata("harita", { type: "arrayBuffer", cacheTtl: 30 });
-    if (!value) return new Response("henüz harita yok", { status: 404, headers: cors(req) });
-    c = new Response(value, {
-      headers: {
-        "Content-Type": "image/jpeg",
-        "Cache-Control": "public, max-age=30",
-        "X-Harita-Zaman": (metadata && metadata.zaman) || "",
-      },
-    });
+    const { value, metadata } = await env.HARITA.getWithMetadata(tur, { type: "arrayBuffer", cacheTtl: 30 });
+    if (!value) return new Response("henuz goruntu yok", { status: 404, headers: cors(req) });
+    c = new Response(value, { headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=30", "X-Zaman": (metadata && metadata.zaman) || "", "X-Oyuncu": (metadata && metadata.oyuncu) || "" } });
     ctx.waitUntil(onbellek.put(anahtar, c.clone()));
   }
   const h = new Headers(c.headers);
@@ -78,8 +64,9 @@ export default {
       if (!env.HARITA) return new Response("KV baglantisi (HARITA) yok", { status: 500 });
       const yol = new URL(req.url).pathname;
       if (req.method === "OPTIONS") return new Response(null, { headers: { ...cors(req), "Access-Control-Allow-Methods": "GET, HEAD" } });
-      if (yol === "/harita" && req.method === "POST") return await yukle(req, env);
-      if (yol === "/harita.jpg" && (req.method === "GET" || req.method === "HEAD")) return await goster(req, env, ctx);
+      const m = yol.match(/^\/(harita|kamera)(\.jpg)?$/);
+      if (m && !m[2] && req.method === "POST") return await yukle(req, env, m[1]);
+      if (m && m[2] && (req.method === "GET" || req.method === "HEAD")) return await goster(req, env, ctx, m[1]);
       if (yol === "/") return new Response("CenkSolac harita sunucusu", { headers: { "Content-Type": "text/plain; charset=utf-8" } });
       return new Response("yok", { status: 404 });
     } catch (e) {

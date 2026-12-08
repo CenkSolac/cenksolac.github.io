@@ -38,9 +38,11 @@ jobs:
           JAR=$(find ~/.gradle .gradle -name "minecraft-client*.jar" -o -name "minecraft-merged*.jar" 2>/dev/null | head -1)
           [ -z "$JAR" ] && JAR=$(find ~/.gradle .gradle -path "*minecraft*" -name "*.jar" -size +10M 2>/dev/null | head -1)
           echo "JAR=$JAR" > imzalar.txt
-          for c in net.minecraft.client.Screenshot com.mojang.blaze3d.platform.NativeImage net.minecraft.client.Minecraft net.minecraft.client.multiplayer.ServerData net.minecraft.client.Options; do
+          for c in net.minecraft.client.Screenshot com.mojang.blaze3d.platform.NativeImage net.minecraft.client.Minecraft net.minecraft.client.multiplayer.ServerData net.minecraft.client.Options net.minecraft.client.gui.Gui net.minecraft.client.renderer.GameRenderer; do
             javap -cp "$JAR" -public "$c" >> imzalar.txt 2>&1
           done
+          echo "===== Screenshot bytecode" >> imzalar.txt
+          javap -cp "$JAR" -c -p net.minecraft.client.Screenshot >> imzalar.txt 2>&1
           wc -l imzalar.txt
       - name: Sürüme yükle
         env:
