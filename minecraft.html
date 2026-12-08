@@ -50,6 +50,10 @@
 .oyuncu p{margin:6px 0 0;color:var(--soluk);font-size:15px}
 .oyuncu p strong{color:var(--yazi);font-weight:600}
 .guncel{color:var(--soluk);font-size:14px;margin-top:30px}
+.harita{margin:0 0 34px}
+.harita-kutu{display:block;position:relative;border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;background:var(--koyu);aspect-ratio:1}
+.harita-kutu img{display:block;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.harita small{display:block;color:var(--soluk);font-size:14px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -60,9 +64,27 @@
 <main>
   <h1>Minecraft Sunucumuz</h1>
   <p class="alt">Arkadaşlarla oynadığımız özel sunucu. Kim ne kırdı, kaç kere öldü, kimin canına ne okudu, hepsi burada.</p>
+  <section class="harita" id="harita" hidden>
+    <h2>Şehrimiz kuş bakışı</h2>
+    <a class="harita-kutu" id="haritaLink" target="_blank" rel="noopener"><img id="haritaResim" alt="Minecraft sunucusundaki şehrin kuş bakışı haritası"></a>
+    <small id="haritaBilgi">Her dakika kendiliğinden yenilenir. Büyük görmek için resme dokun.</small>
+  </section>
   <div id="app"><p class="bos">Yükleniyor...</p><noscript><p class="bos">Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</p></noscript></div>
 </main>
 <script>
+// Kuş bakışı harita: Minecraft sunucusundaki CenkHarita eklentisi Cloudflare'e yükler, burada her dakika yenilenir
+(function(){
+  const ADRES="https://cenksolac-harita.mcenksolac.workers.dev/harita.jpg";
+  const kutu=document.getElementById("harita"),im=document.getElementById("haritaResim"),link=document.getElementById("haritaLink");
+  function yenile(){
+    const u=ADRES+"?d="+Math.floor(Date.now()/60000);
+    const yeni=new Image();
+    yeni.onload=()=>{im.src=u;link.href=u;kutu.hidden=false};
+    yeni.src=u;
+  }
+  yenile();setInterval(()=>{if(!document.hidden)yenile()},60000);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)yenile()});
+})();
 (function(){
 const app=document.getElementById("app");
 function e(t,c,x){const n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=x;return n}
