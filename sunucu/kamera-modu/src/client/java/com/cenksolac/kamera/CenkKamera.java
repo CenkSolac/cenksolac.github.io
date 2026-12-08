@@ -98,7 +98,7 @@ public final class CenkKamera implements ClientModInitializer {
     }
 
     private boolean uygunMu(Minecraft mc) {
-        if (!aktif || mc.player == null || mc.level == null || mc.screen != null) return false;
+        if (!aktif || mc.player == null || mc.level == null || mc.gui.screen() != null) return false;
         ServerData s = mc.getCurrentServer();
         return !sunucu.isEmpty() && s != null && s.ip != null && s.ip.contains(sunucu);
     }
@@ -108,12 +108,12 @@ public final class CenkKamera implements ClientModInitializer {
             // HUD gizlendikten birkaç kare sonra görüntüyü al
             if (bekle-- > 0) return;
             try {
-                Screenshot.takeScreenshot(mc.getMainRenderTarget(), this::isle);
+                Screenshot.takeScreenshot(mc.gameRenderer.mainRenderTarget(), this::isle);
             } catch (Throwable e) {
                 LOG.warn("Ekran görüntüsü alınamadı: {}", e.toString());
                 gonderiliyor = false;
             } finally {
-                mc.options.hideGui = eskiHud;
+                hudGizli(mc, eskiHud);
             }
             return;
         }
@@ -121,9 +121,43 @@ public final class CenkKamera implements ClientModInitializer {
         if (++sayac < aralikSaniye * 20 || gonderiliyor) return;
         sayac = 0;
         gonderiliyor = true;
-        eskiHud = mc.options.hideGui;
-        mc.options.hideGui = true;
+        eskiHud = hudGizliMi(mc);
+        hudGizli(mc, true);
         bekle = 2;
+    }
+
+    // F1 ile gizlenen HUD durumunu bulur (26.x'te alan yeri değişti, adına göre arıyoruz)
+    private java.lang.reflect.Field hudAlani;
+    private Object hudSahibi;
+    private boolean hudArandi;
+
+    private void hudBul(Minecraft mc) {
+        if (hudArandi) return;
+        hudArandi = true;
+        for (Object o : new Object[]{mc.gui.hud, mc.options, mc.gui}) {
+            if (o == null) continue;
+            for (Class<?> c = o.getClass(); c != null && c != Object.class; c = c.getSuperclass()) {
+                for (java.lang.reflect.Field f : c.getDeclaredFields()) {
+                    String ad = f.getName().toLowerCase();
+                    if (f.getType() == boolean.class && !java.lang.reflect.Modifier.isStatic(f.getModifiers())
+                            && (ad.equals("hidegui") || ad.equals("hidden") || ad.equals("hudhidden") || ad.equals("hidehud") || ad.equals("ishidden"))) {
+                        try { f.setAccessible(true); hudAlani = f; hudSahibi = o; LOG.info("HUD alanı: {}.{}", c.getSimpleName(), f.getName()); return; }
+                        catch (Throwable ignored) {}
+                    }
+                }
+            }
+        }
+        LOG.info("HUD gizleme alanı bulunamadı, görüntü HUD ile alınacak");
+    }
+
+    private boolean hudGizliMi(Minecraft mc) {
+        hudBul(mc);
+        try { return hudAlani != null && hudAlani.getBoolean(hudSahibi); } catch (Throwable e) { return false; }
+    }
+
+    private void hudGizli(Minecraft mc, boolean gizli) {
+        hudBul(mc);
+        try { if (hudAlani != null) hudAlani.setBoolean(hudSahibi, gizli); } catch (Throwable ignored) {}
     }
 
     private void isle(NativeImage resim) {
