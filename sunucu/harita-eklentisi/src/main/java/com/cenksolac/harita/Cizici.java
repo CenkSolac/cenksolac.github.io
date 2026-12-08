@@ -248,7 +248,11 @@ final class Cizici {
                 for (int by = alt + 1; by <= y; by++) {
                     int k = y - by;
                     short id = k < DERIN ? bloklar[i * DERIN + k] : tas;
-                    if (id == hava) id = toprak;
+                    if (id == hava) {
+                        // Ağaç yapraklarının altı boşsa yaprak gibi göster (kahverengi sütun olmasın)
+                        short ustId = bloklar[i * DERIN];
+                        id = palet.get(ustId).contains("leaves") ? ustId : toprak;
+                    }
                     int[] yd = yan(id);
                     double suF = id == su ? 0.8 : 1.0;
                     int oy = ky + (enUst - by) * yarim;
