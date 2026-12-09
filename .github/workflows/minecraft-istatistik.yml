@@ -2,9 +2,8 @@
 # Çalışması için GitHub'da Settings > Secrets and variables > Actions altına PANEL_ANAHTAR eklenmeli.
 name: Minecraft istatistikleri
 
+# Artık kullanılmıyor: istatistikleri sunucudaki CenkIstatistik eklentisi gönderiyor. Sadece elle çalıştırılabilir.
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:

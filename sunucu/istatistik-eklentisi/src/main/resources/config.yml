@@ -1,0 +1,9 @@
+# CenkIstatistik ayarları
+# İstatistikleri okunacak dünya
+dunya: sehir
+# Kaç dakikada bir gönderilsin
+dakika: 5
+# Gönderilecek adres (Cloudflare Worker)
+adres: "https://cenksolac-harita.mcenksolac.workers.dev/istatistik"
+# Yükleme anahtarı. Boş bırakılırsa eklenti ilk açılışta kendisi üretir. Kimseyle paylaşma.
+anahtar: ""

@@ -104,7 +104,10 @@ const REKORLAR=[
   ["Elmas avcısı 💎","elmas",v=>sayi(v)+" elmas"],
   ["Gezgin 🧭","yol_m",v=>(v>=1000?(v/1000).toLocaleString("tr-TR",{maximumFractionDigits:1})+" km":sayi(v)+" m")]
 ];
-fetch("/veri/minecraft.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+// İstatistikler sunucudaki CenkIstatistik eklentisinden birkaç dakikada bir gelir; ulaşılamazsa sitedeki son kopya gösterilir
+const CANLI="https://cenksolac-harita.mcenksolac.workers.dev/istatistik.json";
+const getir=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+getir(CANLI).catch(()=>getir("/veri/minecraft.json")).then(d=>{
   const l=(d.oyuncular||[]).filter(o=>o&&o.ad);
   app.textContent="";
   if(!l.length){app.append(e("p","bos","Henüz istatistik yok. İlk oyundan sonra burada görünecek."));return}
@@ -127,7 +130,8 @@ fetch("/veri/minecraft.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
     const k=e("article","oyuncu"),ust=e("div","oyuncu-ust"),bas=e("div"),h=e("h3",null,gorunen(o));
     h.setAttribute("data-dil-yok","");
     if(o.bedrock)h.append(e("span","rozet","Telefon"));
-    bas.append(h);const z=zaman(o.son_giris);if(z)bas.append(e("small",null,"Son giriş: "+z));
+    if(o.cevrimici){const r=e("span","rozet","● Şu an oyunda");r.style.color="#4ade80";r.style.borderColor="#4ade80";h.append(r)}
+    bas.append(h);const z=o.cevrimici?"":zaman(o.son_giris);if(z)bas.append(e("small",null,"Son giriş: "+z));
     ust.append(kafa(o,64),bas);k.append(ust);
     const st=e("div","statlar");
     [[(o.oynama_dk>=60?(o.oynama_dk/60).toLocaleString("tr-TR",{maximumFractionDigits:1})+" sa":sayi(o.oynama_dk)+" dk"),"oynama"],[sayi(o.olum),"ölüm"],[sayi(o.yaratik),"yaratık"],[sayi(o.kirilan),"blok"],[sayi(o.elmas),"elmas"],[sayi(o.oyuncu),"oyuncu"]]

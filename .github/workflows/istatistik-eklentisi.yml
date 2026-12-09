@@ -1,0 +1,37 @@
+# CenkIstatistik Minecraft eklentisini derler ve "istatistik-eklentisi" sürümüne CenkIstatistik.jar olarak koyar.
+name: İstatistik eklentisi
+
+on:
+  push:
+    paths:
+      - "sunucu/istatistik-eklentisi/**"
+      - ".github/workflows/istatistik-eklentisi.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sunucu/istatistik-eklentisi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: current
+      - name: Derle
+        run: gradle jar --no-daemon --stacktrace
+      - name: Sürüme yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view istatistik-eklentisi >/dev/null 2>&1 || \
+            gh release create istatistik-eklentisi --title "CenkIstatistik eklentisi" --notes "Minecraft sunucusu için oyuncu istatistiklerini siteye gönderen eklenti. Otomatik derlenir." --latest=false
+          gh release upload istatistik-eklentisi build/libs/CenkIstatistik.jar --clobber

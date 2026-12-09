@@ -1,0 +1,14 @@
+name: CenkIstatistik
+version: '${version}'
+main: com.cenksolac.istatistik.IstatistikEklentisi
+api-version: '26.1'
+author: CenkSolac
+description: Oyuncu istatistiklerini (ölüm, öldürme, kırılan blok...) birkaç dakikada bir cenksolac.com'a gönderir.
+commands:
+  istatistik:
+    description: İstatistik gönderiminin durumu / hemen gönder
+    usage: /istatistik [durum|gonder]
+    permission: cenkistatistik.yonetim
+permissions:
+  cenkistatistik.yonetim:
+    default: op
