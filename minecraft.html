@@ -177,7 +177,7 @@ const REKORLAR=[
 // İstatistikler sunucudaki CenkIstatistik eklentisinden birkaç dakikada bir gelir; ulaşılamazsa sitedeki son kopya gösterilir
 const CANLI="https://cenksolac-harita.mcenksolac.workers.dev/istatistik.json";
 const getir=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
-getir(CANLI).catch(()=>getir("/veri/minecraft.json")).then(d=>{
+getir(CANLI).then(d=>{if(!d||!Array.isArray(d.oyuncular)||!d.oyuncular.length)throw 0;return d}).catch(()=>getir("/veri/minecraft.json")).then(d=>{
   const l=(d.oyuncular||[]).filter(o=>o&&o.ad);
   app.textContent="";
   if(!l.length){app.append(e("p","bos","Henüz istatistik yok. İlk oyundan sonra burada görünecek."));return}

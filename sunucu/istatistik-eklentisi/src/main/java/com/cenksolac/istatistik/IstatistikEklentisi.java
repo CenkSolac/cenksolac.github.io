@@ -83,8 +83,8 @@ public final class IstatistikEklentisi extends JavaPlugin {
         try {
             World dunya = Bukkit.getWorld(getConfig().getString("dunya", "sehir"));
             if (dunya == null) { sonDurum = "dünya bulunamadı"; calisiyor.set(false); return; }
-            File statKlasoru = new File(dunya.getWorldFolder(), "players/stats");
-            if (!statKlasoru.isDirectory()) statKlasoru = new File(dunya.getWorldFolder(), "stats");
+            File statKlasoru = statKlasoruBul(dunya);
+            if (statKlasoru == null) { sonDurum = "istatistik klasörü bulunamadı (" + dunya.getWorldFolder() + ")"; calisiyor.set(false); return; }
             File[] dosyalar = statKlasoru.listFiles((d, n) -> n.endsWith(".json"));
             List<Kayit> kayitlar = new ArrayList<>();
             if (dosyalar != null) {
@@ -116,6 +116,29 @@ public final class IstatistikEklentisi extends JavaPlugin {
         }
     }
 
+    private File bulunan;
+
+    /** 26.x'te dünya klasörü "sehir/dimensions/..." gibi alt klasör olabiliyor; players/stats'ı yukarı doğru arar. */
+    private File statKlasoruBul(World dunya) {
+        if (bulunan != null && bulunan.isDirectory()) return bulunan;
+        List<File> adaylar = new ArrayList<>();
+        for (File f = dunya.getWorldFolder(); f != null && adaylar.size() < 12; f = f.getParentFile()) {
+            adaylar.add(new File(f, "players/stats"));
+            adaylar.add(new File(f, "stats"));
+        }
+        adaylar.add(new File(Bukkit.getWorldContainer(), dunya.getName() + "/players/stats"));
+        adaylar.add(new File(Bukkit.getWorldContainer(), getConfig().getString("dunya", "sehir") + "/players/stats"));
+        for (File a : adaylar) {
+            File[] d = a.listFiles((x, n) -> n.endsWith(".json"));
+            if (d != null && d.length > 0) {
+                bulunan = a;
+                getLogger().info("İstatistik klasörü: " + a.getPath());
+                return a;
+            }
+        }
+        return null;
+    }
+
     private void gonder(File klasor, List<Kayit> kayitlar, boolean zorla) throws Exception {
         JsonArray oyuncular = new JsonArray();
         List<JsonObject> liste = new ArrayList<>();
@@ -138,6 +161,7 @@ public final class IstatistikEklentisi extends JavaPlugin {
             liste.add(sirali);
             if (k.cevrimici()) cevrimici.add(k.ad());
         }
+        if (liste.isEmpty()) { sonDurum = "oyuncu bulunamadı, gönderilmedi"; return; }
         liste.sort(Comparator.comparingInt((JsonObject j) -> j.get("oynama_dk").getAsInt()).reversed());
         liste.forEach(oyuncular::add);
 
