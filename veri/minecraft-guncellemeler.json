@@ -1,0 +1,71 @@
+{
+ "notlar": [
+  {
+   "tarih": "2026-12-09",
+   "baslik": "Sunucuda video ekranları geliyor",
+   "tur": "Yeni",
+   "maddeler": [
+    "MCCinema eklentisi eklendi: duvara kurulan ekranlarda YouTube videoları herkes tarafından mod kurmadan izlenebilecek.",
+    "Eklenti, sunucuda kimse yokken yapılacak ilk yeniden başlatmada devreye girecek."
+   ]
+  },
+  {
+   "tarih": "2026-12-09",
+   "baslik": "Bu sayfaya şehir haritası ve canlı istatistikler",
+   "tur": "Yeni",
+   "maddeler": [
+    "Sayfanın altına yakınlaştırılabilir şehir haritası eklendi. 3D ve 2D arasında geçiş yapılabiliyor.",
+    "Oyuncu istatistikleri (ölüm, öldürme, kırılan blok, oynama süresi) artık sunucudan birkaç dakikada bir kendiliğinden geliyor.",
+    "Oyunda olan oyuncuların yanında \"Şu an oyunda\" yazısı çıkıyor.",
+    "Sitenin her sayfasındaki menüye Minecraft bağlantısı eklendi."
+   ]
+  },
+  {
+   "tarih": "2026-12-09",
+   "baslik": "Telefondan giriş düzeldi",
+   "tur": "Düzeltme",
+   "maddeler": [
+    "Geyser güncellendi: telefonda Bedrock 26.40 ile 26.70 arası sürümler artık giriş yapabiliyor.",
+    "Telefondan girmek için adres değişti; yeni adresi gruptan sorabilirsiniz."
+   ]
+  },
+  {
+   "tarih": "2026-12-09",
+   "baslik": "Her gece otomatik yedek",
+   "tur": "Bakım",
+   "maddeler": [
+    "Dünyanın yedeği her gece 00:00'da otomatik alınıyor. Sunucuda son 7 yedek saklanıyor."
+   ]
+  },
+  {
+   "tarih": "2026-12-08",
+   "baslik": "Yeni dünya: Şehir",
+   "tur": "Yeni",
+   "maddeler": [
+    "Bir yanı deniz, bir yanı düz arazi olan yeni bir dünyaya geçildi. Şehrimizi burada kuruyoruz.",
+    "Görüş mesafesi 24 chunk'a çıkarıldı.",
+    "Gece tek bir kişinin uyuması yetiyor, sabah oluyor.",
+    "GSit (oturma, uzanma) ve SkinsRestorer (skin değiştirme) eklendi."
+   ]
+  },
+  {
+   "tarih": "2026-12-08",
+   "baslik": "Sunucu kararlı hale getirildi",
+   "tur": "Düzeltme",
+   "maddeler": [
+    "Sunucunun ara sıra çökmesine yol açan eklentiler kaldırıldı. O günden beri çökme olmadı."
+   ]
+  },
+  {
+   "tarih": "2026-12-07",
+   "baslik": "Sunucu açıldı 🎉",
+   "tur": "Yeni",
+   "maddeler": [
+    "Paper 26.3 sunucusu kuruldu.",
+    "Hem bilgisayardan (Java) hem telefondan (Bedrock) girilebiliyor.",
+    "Farklı Java sürümleriyle de girilebiliyor (ViaVersion).",
+    "Hesap korumak için AuthMe eklendi: ilk girişte /register, sonra gerektiğinde /login."
+   ]
+  }
+ ]
+}

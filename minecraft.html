@@ -64,6 +64,16 @@
 .harita-alt{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
 .harita-alt button{border:1px solid var(--cizgi);border-radius:10px;min-width:44px}
 .harita-alt small{color:var(--soluk);font-size:14px;margin-left:auto}
+.notlar{margin:40px 0 0}
+.not{position:relative;padding:14px 18px;background:var(--yuzey);border:1px solid var(--cizgi);border-radius:14px;margin-bottom:10px}
+.not-ust{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.not-ust h3{margin:0;font-size:17px;line-height:1.3}
+.not-ust time{color:var(--soluk);font-size:13px;margin-left:auto}
+.tur{font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;border:1px solid currentColor}
+.tur-yeni{color:#4ade80}.tur-iyilestirme{color:#7cc4ff}.tur-duzeltme{color:#fbbf24}.tur-bakim{color:#c4b5fd}
+.not ul{margin:0;padding-left:20px;color:var(--soluk);font-size:15px}
+.not li{margin:3px 0}
+.notlar-dugme{background:var(--yuzey);color:var(--yazi);border:1px solid var(--cizgi);border-radius:10px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -75,6 +85,11 @@
   <h1>Minecraft Sunucumuz</h1>
   <p class="alt">Arkadaşlarla oynadığımız özel sunucu. Kim ne kırdı, kaç kere öldü, kimin canına ne okudu, hepsi burada.</p>
   <div id="app"><p class="bos">Yükleniyor...</p><noscript><p class="bos">Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</p></noscript></div>
+  <section class="notlar" id="notlar" hidden>
+    <h2>Sürüm notları</h2>
+    <div id="notListe"></div>
+    <button type="button" class="notlar-dugme" id="notHepsi" hidden>Tüm güncellemeleri göster</button>
+  </section>
   <section class="harita" id="harita" hidden>
     <div class="harita-ust">
       <h2>Şehir haritası</h2>
@@ -89,6 +104,33 @@
     </div>
   </section>
 </main>
+<script>
+// Sürüm notları: veri/minecraft-guncellemeler.json (yönetim panelinden "Minecraft sunucusu > Sürüm notları" ile düzenlenir)
+(function(){
+  const bolum=document.getElementById("notlar"),liste=document.getElementById("notListe"),dugme=document.getElementById("notHepsi");
+  const ILK=4;
+  function e(t,c,x){const n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=x;return n}
+  const sinif=t=>"tur tur-"+String(t||"").toLocaleLowerCase("tr-TR").replace(/ı/g,"i").replace(/ü/g,"u").replace(/ş/g,"s").replace(/ç/g,"c").replace(/ğ/g,"g").replace(/ö/g,"o").replace(/[^a-z]/g,"");
+  fetch("/veri/minecraft-guncellemeler.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+    const l=(d.notlar||[]).filter(n=>n&&n.baslik).sort((a,b)=>String(b.tarih||"").localeCompare(String(a.tarih||"")));
+    if(!l.length)return;
+    l.forEach((n,i)=>{
+      const k=e("article","not"),ust=e("div","not-ust");
+      if(n.tur)ust.append(e("span",sinif(n.tur),n.tur));
+      ust.append(e("h3",null,n.baslik));
+      const t=Date.parse(n.tarih);
+      if(t){const z=e("time",null,new Date(t).toLocaleDateString("tr-TR",{day:"numeric",month:"long",year:"numeric"}));z.dateTime=n.tarih;ust.append(z)}
+      k.append(ust);
+      const m=(n.maddeler||[]).map(x=>typeof x==="string"?x:(x&&x.madde)).filter(Boolean);
+      if(m.length){const ul=e("ul");m.forEach(x=>ul.append(e("li",null,x)));k.append(ul)}
+      if(i>=ILK)k.hidden=true;
+      liste.append(k);
+    });
+    if(l.length>ILK){dugme.hidden=false;dugme.onclick=()=>{liste.querySelectorAll(".not[hidden]").forEach(x=>x.hidden=false);dugme.hidden=true}}
+    bolum.hidden=false;
+  }).catch(()=>{});
+})();
+</script>
 <script>
 // Şehir haritası: sunucudaki CenkHarita eklentisi 3D ve 2D resmi birkaç dakikada bir yükler. Yakınlaştırılabilir, sürüklenebilir.
 (function(){

@@ -453,3 +453,29 @@ collections:
         fields:
           - {label: Bildirim düğmesi açık, name: aktif, widget: boolean, default: false, hint: "Açıkken sitenin üstünde 🔔 düğmesi görünür. Bildirim sunucusu kurulmadan açma. Kaydettikten sonra 1-2 dakika içinde etkili olur."}
           - {label: Sunucu adresi, name: api, widget: string, required: false, pattern: ["^https://[^/\\s]+$", "Sadece ana adresi yaz, sonuna / ve başka bir şey ekleme (örnek: https://cenksolac-bildirim.hesabin.workers.dev)"], hint: "Bildirim sunucusunun ana adresi. Sonuna /yonetim ya da başka bir şey EKLEME. Bunu sadece kurulumda bir kere yazarız, sonra değiştirme."}
+
+  # ---------------------------------------------------------------- MINECRAFT SUNUCUSU (sürüm notları)
+  - name: minecraft
+    label: Minecraft sunucusu
+    icon: sports_esports
+    files:
+      - name: guncellemeler
+        label: Sürüm notları
+        file: veri/minecraft-guncellemeler.json
+        format: json
+        fields:
+          - label: Güncellemeler
+            name: notlar
+            widget: list
+            summary: "{{fields.tarih}} · {{fields.baslik}}"
+            add_to_top: true
+            hint: "cenksolac.com/minecraft sayfasının 'Sürüm notları' bölümünde görünür. Yenisini en üste ekle. Sunucu IP'sini buraya yazma."
+            fields:
+              - {label: Tarih, name: tarih, widget: datetime, type: date, date_format: "YYYY-MM-DD", time_format: false, default: "{{now}}"}
+              - {label: Başlık, name: baslik, widget: string, hint: "Kısa bir başlık. Örnek: Yeni eklenti: GSit"}
+              - {label: Tür, name: tur, widget: select, options: [Yeni, İyileştirme, Düzeltme, Bakım], default: Yeni}
+              - label: Neler değişti
+                name: maddeler
+                widget: list
+                field: {label: Madde, name: madde, widget: string}
+                hint: "Her değişikliği ayrı bir madde olarak yaz."
