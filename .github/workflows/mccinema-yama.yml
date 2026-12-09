@@ -1,0 +1,21 @@
+# MCCinema'yi 480p indirecek sekilde yamalar ve jar'i sunucu/eklenti/ altina koyar.
+name: MCCinema yaması
+on:
+  push:
+    paths:
+      - "sunucu/mccinema-yama/**"
+      - ".github/workflows/mccinema-yama.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  yamala:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 sunucu/mccinema-yama/yama.py sunucu/eklenti/MCCinema-480p.jar
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add sunucu/eklenti/MCCinema-480p.jar
+          git commit -m "MCCinema 480p jar" && git push || echo degisiklik yok
