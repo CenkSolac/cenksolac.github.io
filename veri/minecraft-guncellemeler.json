@@ -2,11 +2,11 @@
  "notlar": [
   {
    "tarih": "2026-12-09",
-   "baslik": "Sunucuda video ekranları geliyor",
+   "baslik": "Sunucuda video ekranları",
    "tur": "Yeni",
    "maddeler": [
-    "MCCinema eklentisi eklendi: duvara kurulan ekranlarda YouTube videoları herkes tarafından mod kurmadan izlenebilecek.",
-    "Eklenti, sunucuda kimse yokken yapılacak ilk yeniden başlatmada devreye girecek."
+    "MCCinema eklentisi eklendi: duvara kurulan ekranlarda YouTube videoları herkes tarafından mod kurmadan izlenebiliyor.",
+    "Sesli videolar için sunucu bir kaynak paketi gönderiyor; kabul edersen ses de geliyor."
    ]
   },
   {
