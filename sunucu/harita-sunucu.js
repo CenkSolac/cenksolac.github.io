@@ -1,5 +1,5 @@
 // CenkSolac Minecraft görüntü sunucusu: Cloudflare Worker, TEK dosya, dış paket yok.
-// /harita  : CenkHarita eklentisinin kuş bakışı 3D haritası
+// /harita, /harita2d : CenkHarita eklentisinin kuş bakışı haritası (3D ve tam üstten 2D)
 // /kamera  : CenkKamera modunun oyuncu gözünden ekran görüntüsü
 // /istatistik : CenkIstatistik eklentisinin gönderdiği oyuncu istatistikleri (JSON), site /istatistik.json'dan okur
 // Kurulum: sunucu/HARITA-KURULUM.md   Gereken: KV namespace bağlantısı, adı tam olarak HARITA
@@ -8,7 +8,7 @@
 
 const IZINLI = ["https://cenksolac.com", "https://www.cenksolac.com", "https://cenksolac.github.io"];
 const EN_BUYUK = 20 * 1024 * 1024;
-const TURLER = { harita: "anahtar", kamera: "kamera-anahtar", istatistik: "istatistik-anahtar" };
+const TURLER = { harita: "anahtar", harita2d: "anahtar", kamera: "kamera-anahtar", istatistik: "istatistik-anahtar" };
 
 function cors(req) {
   const o = req.headers.get("Origin") || "";
@@ -89,7 +89,7 @@ export default {
       if (req.method === "OPTIONS") return new Response(null, { headers: { ...cors(req), "Access-Control-Allow-Methods": "GET, HEAD" } });
       if (yol === "/istatistik" && req.method === "POST") return await istatistikYukle(req, env);
       if (yol === "/istatistik.json" && req.method === "GET") return await istatistikGoster(req, env);
-      const m = yol.match(/^\/(harita|kamera)(\.jpg)?$/);
+      const m = yol.match(/^\/(harita2d|harita|kamera)(\.jpg)?$/);
       if (m && !m[2] && req.method === "POST") return await yukle(req, env, m[1]);
       if (m && m[2] && (req.method === "GET" || req.method === "HEAD")) return await goster(req, env, ctx, m[1]);
       if (yol === "/") return new Response("CenkSolac harita sunucusu", { headers: { "Content-Type": "text/plain; charset=utf-8" } });

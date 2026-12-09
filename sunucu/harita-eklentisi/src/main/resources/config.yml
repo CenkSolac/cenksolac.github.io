@@ -12,8 +12,10 @@ gorunum: 3d
 blok-boyutu-3d: 12
 # 2D'de bir blok resimde kaç piksel olsun
 piksel: 8
-# Kaç dakikada bir güncellensin
-dakika: 1
+# 3D'nin yanında tam üstten (2D) resim de gönderilsin mi
+iki-boyut-da-gonder: true
+# Kaç dakikada bir güncellensin (3D ve 2D birlikte gönderildiği için 2 önerilir)
+dakika: 2
 # JPEG kalitesi (0.5 - 0.95)
 kalite: 0.85
 # Bir günde en fazla kaç kez yüklensin (Cloudflare ücretsiz sınırı için)
@@ -21,6 +23,6 @@ gunluk-sinir: 700
 # Oyuncular haritada isimleriyle gösterilsin mi
 oyunculari-goster: true
 # Resmin gönderileceği adres (Cloudflare Worker), örnek: https://cenksolac-harita.HESAP.workers.dev/harita
-yukleme-adresi: ""
+yukleme-adresi: "https://cenksolac-harita.mcenksolac.workers.dev/harita"
 # Yükleme anahtarı. Boş bırakılırsa eklenti ilk açılışta kendisi üretir. Kimseyle paylaşma.
 anahtar: ""

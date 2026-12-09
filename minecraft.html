@@ -50,6 +50,20 @@
 .oyuncu p{margin:6px 0 0;color:var(--soluk);font-size:15px}
 .oyuncu p strong{color:var(--yazi);font-weight:600}
 .guncel{color:var(--soluk);font-size:14px;margin-top:30px}
+.harita{margin:40px 0 0}
+.harita-ust{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.harita-ust h2{margin:0}
+.secim{display:inline-flex;border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
+.secim button,.harita-alt button{background:var(--yuzey);color:var(--yazi);border:0;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer}
+.secim button+button{border-left:1px solid var(--cizgi)}
+.secim button[aria-pressed="true"]{background:var(--vurgu);color:#0b1020;font-weight:600}
+.harita-kutu{position:relative;aspect-ratio:4/3;max-height:640px;min-height:300px;width:100%;border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;background:#0b1020;cursor:grab;touch-action:none;user-select:none}
+.harita-kutu.surukle{cursor:grabbing}
+.harita-kutu img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;will-change:transform;-webkit-user-drag:none}
+.harita-kutu.yakin img{image-rendering:pixelated}
+.harita-alt{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.harita-alt button{border:1px solid var(--cizgi);border-radius:10px;min-width:44px}
+.harita-alt small{color:var(--soluk);font-size:14px;margin-left:auto}
 </style>
 </head>
 <body>
@@ -61,7 +75,63 @@
   <h1>Minecraft Sunucumuz</h1>
   <p class="alt">Arkadaşlarla oynadığımız özel sunucu. Kim ne kırdı, kaç kere öldü, kimin canına ne okudu, hepsi burada.</p>
   <div id="app"><p class="bos">Yükleniyor...</p><noscript><p class="bos">Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</p></noscript></div>
+  <section class="harita" id="harita" hidden>
+    <div class="harita-ust">
+      <h2>Şehir haritası</h2>
+      <div class="secim" role="group" aria-label="Görünüm"><button type="button" data-g="harita" aria-pressed="true">3D</button><button type="button" data-g="harita2d" aria-pressed="false">2D</button></div>
+    </div>
+    <div class="harita-kutu" id="haritaKutu"><img id="haritaResim" alt="Minecraft sunucusundaki şehrin kuş bakışı haritası" draggable="false"></div>
+    <div class="harita-alt">
+      <button type="button" id="haritaKucult" aria-label="Uzaklaştır">−</button>
+      <button type="button" id="haritaBuyut" aria-label="Yakınlaştır">+</button>
+      <button type="button" id="haritaSifirla">Sığdır</button>
+      <small id="haritaBilgi">Sürükleyerek gez, tekerlek ya da iki parmakla yakınlaştır.</small>
+    </div>
+  </section>
 </main>
+<script>
+// Şehir haritası: sunucudaki CenkHarita eklentisi 3D ve 2D resmi birkaç dakikada bir yükler. Yakınlaştırılabilir, sürüklenebilir.
+(function(){
+  const ADRES="https://cenksolac-harita.mcenksolac.workers.dev/";
+  const bolum=document.getElementById("harita"),kutu=document.getElementById("haritaKutu"),im=document.getElementById("haritaResim");
+  let gorunum="harita",s=1,x=0,y=0,ilk=true,yuklendi=false;
+  try{const k=localStorage.getItem("mcHaritaGorunum");if(k==="harita2d"||k==="harita")gorunum=k}catch(e){}
+  function uygula(){im.style.transform="translate("+x+"px,"+y+"px) scale("+s+")";kutu.classList.toggle("yakin",s>=1)}
+  function sinir(){const w=kutu.clientWidth,h=kutu.clientHeight,iw=im.naturalWidth*s,ih=im.naturalHeight*s;
+    x=iw<=w?(w-iw)/2:Math.min(0,Math.max(w-iw,x));y=ih<=h?(h-ih)/2:Math.min(0,Math.max(h-ih,y))}
+  function sigdir(){if(!im.naturalWidth)return;s=Math.min(kutu.clientWidth/im.naturalWidth,kutu.clientHeight/im.naturalHeight);x=0;y=0;sinir();uygula()}
+  function enAz(){return Math.min(kutu.clientWidth/im.naturalWidth,kutu.clientHeight/im.naturalHeight)}
+  function yakinlas(k,cx,cy){const yeni=Math.max(enAz(),Math.min(6,s*k));const r=kutu.getBoundingClientRect();
+    if(cx==null){cx=r.width/2;cy=r.height/2}else{cx-=r.left;cy-=r.top}
+    x=cx-(cx-x)*(yeni/s);y=cy-(cy-y)*(yeni/s);s=yeni;sinir();uygula()}
+  function yukle(sifirla){
+    const u=ADRES+gorunum+".jpg?d="+Math.floor(Date.now()/60000);
+    const yeni=new Image();
+    yeni.onload=()=>{const sigsin=sifirla||ilk||im.naturalWidth!==yeni.naturalWidth;ilk=false;bolum.hidden=false;
+      im.onload=()=>{yuklendi=true;if(sigsin)sigdir();else{sinir();uygula()}};im.src=u};
+    yeni.src=u;
+  }
+  document.querySelectorAll(".secim button").forEach(b=>{
+    b.setAttribute("aria-pressed",String(b.dataset.g===gorunum));
+    b.addEventListener("click",()=>{gorunum=b.dataset.g;try{localStorage.setItem("mcHaritaGorunum",gorunum)}catch(e){}
+      document.querySelectorAll(".secim button").forEach(c=>c.setAttribute("aria-pressed",String(c===b)));yukle(true)})});
+  document.getElementById("haritaBuyut").onclick=()=>yakinlas(1.5);
+  document.getElementById("haritaKucult").onclick=()=>yakinlas(1/1.5);
+  document.getElementById("haritaSifirla").onclick=sigdir;
+  kutu.addEventListener("wheel",e=>{e.preventDefault();yakinlas(e.deltaY<0?1.2:1/1.2,e.clientX,e.clientY)},{passive:false});
+  kutu.addEventListener("dblclick",e=>yakinlas(2,e.clientX,e.clientY));
+  const noktalar=new Map();let onceki=0;
+  kutu.addEventListener("pointerdown",e=>{kutu.setPointerCapture(e.pointerId);noktalar.set(e.pointerId,{x:e.clientX,y:e.clientY});kutu.classList.add("surukle")});
+  kutu.addEventListener("pointermove",e=>{const o=noktalar.get(e.pointerId);if(!o)return;
+    if(noktalar.size===1){x+=e.clientX-o.x;y+=e.clientY-o.y;noktalar.set(e.pointerId,{x:e.clientX,y:e.clientY});sinir();uygula();return}
+    noktalar.set(e.pointerId,{x:e.clientX,y:e.clientY});const[a,b]=[...noktalar.values()];
+    const m=Math.hypot(a.x-b.x,a.y-b.y);if(onceki)yakinlas(m/onceki,(a.x+b.x)/2,(a.y+b.y)/2);onceki=m});
+  const birak=e=>{noktalar.delete(e.pointerId);onceki=0;if(!noktalar.size)kutu.classList.remove("surukle")};
+  kutu.addEventListener("pointerup",birak);kutu.addEventListener("pointercancel",birak);
+  window.addEventListener("resize",()=>{if(yuklendi){sinir();uygula()}});
+  yukle(true);setInterval(()=>{if(!document.hidden)yukle(false)},120000);
+})();
+</script>
 <script>
 (function(){
 const app=document.getElementById("app");

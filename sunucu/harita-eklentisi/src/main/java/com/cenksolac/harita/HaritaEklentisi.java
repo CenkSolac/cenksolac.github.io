@@ -52,7 +52,7 @@ public final class HaritaEklentisi extends JavaPlugin {
     private volatile boolean zorlaGonder = true;
 
     private HttpClient http;
-    private volatile byte[] sonOzet;
+    private final byte[][] sonOzetler = new byte[2][];
     private volatile String sonDurum = "henüz yüklenmedi";
     private volatile String sonZaman = "-";
     private volatile int bugunYukleme;
@@ -199,38 +199,45 @@ public final class HaritaEklentisi extends JavaPlugin {
         try {
             if (++turSayisi % 10 == 0) cizici.kaydet(veriKlasoru);
             String adres = getConfig().getString("yukleme-adresi", "").trim();
-            boolean ucBoyut = !"2d".equalsIgnoreCase(getConfig().getString("gorunum", "3d"));
-            int boyut = ucBoyut ? getConfig().getInt("blok-boyutu-3d", 12) : getConfig().getInt("piksel", 8);
-            byte[] jpg = cizici.jpeg(turOyunculari, (float) getConfig().getDouble("kalite", 0.85), ucBoyut, Math.max(2, Math.min(32, boyut)));
-            byte[] ozet = MessageDigest.getInstance("SHA-256").digest(jpg);
-            if (!zorlaGonder && Arrays.equals(ozet, sonOzet)) return;
-            if (adres.isEmpty()) { sonDurum = "yükleme adresi ayarlanmamış (resim " + jpg.length / 1024 + " KB)"; return; }
-
+            if (adres.isEmpty()) { sonDurum = "yükleme adresi ayarlanmamış"; return; }
             LocalDate b = LocalDate.now(TR);
             if (!b.equals(bugun)) { bugun = b; bugunYukleme = 0; }
             if (bugunYukleme >= getConfig().getInt("gunluk-sinir", 700)) { sonDurum = "günlük yükleme sınırı doldu"; return; }
-
-            HttpRequest r = HttpRequest.newBuilder(URI.create(adres))
-                    .timeout(Duration.ofSeconds(60))
-                    .header("Content-Type", "image/jpeg")
-                    .header("X-Harita-Anahtar", getConfig().getString("anahtar", ""))
-                    .POST(HttpRequest.BodyPublishers.ofByteArray(jpg))
-                    .build();
-            HttpResponse<String> c = http.send(r, HttpResponse.BodyHandlers.ofString());
+            float kalite = (float) getConfig().getDouble("kalite", 0.85);
+            // 3D görünüm "/harita"ya, tam üstten (2D) görünüm "/harita2d"ye gider; site ikisi arasında geçiş yapar
+            boolean zorla = zorlaGonder;
+            String durum3 = yukle(adres, cizici.jpeg(turOyunculari, kalite, true, Math.max(4, Math.min(32, getConfig().getInt("blok-boyutu-3d", 12)))), 0, zorla);
+            String durum2 = getConfig().getBoolean("iki-boyut-da-gonder", true)
+                    ? yukle(adres + "2d", cizici.jpeg(turOyunculari, kalite, false, Math.max(2, Math.min(32, getConfig().getInt("piksel", 8)))), 1, zorla)
+                    : "kapalı";
+            if (durum3 == null && durum2 == null) return; // ikisi de değişmemiş
+            zorlaGonder = false;
             sonZaman = ZonedDateTime.now(TR).format(DateTimeFormatter.ofPattern("dd.MM HH:mm:ss"));
-            if (c.statusCode() / 100 == 2) {
-                sonOzet = ozet;
-                zorlaGonder = false;
-                bugunYukleme++;
-                sonDurum = "yüklendi (" + jpg.length / 1024 + " KB)";
-            } else {
-                sonDurum = "sunucu reddetti: HTTP " + c.statusCode() + " " + c.body();
-                getLogger().warning("Harita yüklenemedi: HTTP " + c.statusCode() + " " + c.body());
-            }
+            sonDurum = "3D: " + (durum3 == null ? "aynı" : durum3) + ", 2D: " + (durum2 == null ? "aynı" : durum2);
         } catch (Throwable e) {
             sonDurum = "hata: " + e.getMessage();
             getLogger().warning("Harita gönderilemedi: " + e);
         }
+    }
+
+    /** Resim değiştiyse gönderir. Değişmediyse null döner. */
+    private String yukle(String adres, byte[] jpg, int sira, boolean zorla) throws Exception {
+        byte[] ozet = MessageDigest.getInstance("SHA-256").digest(jpg);
+        if (!zorla && Arrays.equals(ozet, sonOzetler[sira])) return null;
+        HttpRequest r = HttpRequest.newBuilder(URI.create(adres))
+                .timeout(Duration.ofSeconds(60))
+                .header("Content-Type", "image/jpeg")
+                .header("X-Harita-Anahtar", getConfig().getString("anahtar", ""))
+                .POST(HttpRequest.BodyPublishers.ofByteArray(jpg))
+                .build();
+        HttpResponse<String> c = http.send(r, HttpResponse.BodyHandlers.ofString());
+        if (c.statusCode() / 100 == 2) {
+            sonOzetler[sira] = ozet;
+            bugunYukleme++;
+            return "yüklendi (" + jpg.length / 1024 + " KB)";
+        }
+        getLogger().warning("Harita yüklenemedi (" + adres + "): HTTP " + c.statusCode() + " " + c.body());
+        return "reddedildi HTTP " + c.statusCode();
     }
 
     @Override
