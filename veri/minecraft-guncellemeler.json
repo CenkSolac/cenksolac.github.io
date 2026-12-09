@@ -2,6 +2,14 @@
  "notlar": [
   {
    "tarih": "2026-12-09",
+   "baslik": "YouTube linkleri doğrudan çalışıyor",
+   "tur": "Düzeltme",
+   "maddeler": [
+    "YouTube'un \"giriş yap\" engeli aşıldı: /mcc download komutuna link yazmak artık yeterli."
+   ]
+  },
+  {
+   "tarih": "2026-12-09",
    "baslik": "Sunucuda video ekranları",
    "tur": "Yeni",
    "maddeler": [
