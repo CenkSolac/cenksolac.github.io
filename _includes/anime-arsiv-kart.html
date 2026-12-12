@@ -2,15 +2,18 @@
 {% capture kapak %}{% include anime-gorsel-url.html url=include.anime.kapak %}{% endcapture %}
 {% assign anime = include.anime %}
 {% assign sira = include.sira %}
+{% assign kart_kumesi = include.kume | default: "anime" %}
+{% assign baslik_etiketi = "h2" %}
+{% if kart_kumesi == 'favori' %}{% assign baslik_etiketi = "h3" %}{% endif %}
 {% assign tarih = "" %}
 {% if anime.son_izleme and anime.son_izleme != '' %}
   {% assign tarih = anime.son_izleme | date: "%Y-%m-%d" %}
 {% endif %}
     <article class="anime-kart" data-durum="{{ anime.durum | escape }}" data-puan="{{ anime.puan | escape }}" data-son-izleme="{{ tarih | escape }}">
-      <a href="{{ seri_adres | strip | escape }}" aria-labelledby="anime-ad-{{ sira }}">
+      <a href="{{ seri_adres | strip | escape }}" aria-labelledby="{{ kart_kumesi }}-ad-{{ sira }}">
         {% if kapak != '' %}<img class="anime-kapak" src="{{ kapak | strip }}" width="300" height="450" loading="lazy" decoding="async" alt="">{% endif %}
         <div class="anime-kimlik">
-          <h2 id="anime-ad-{{ sira }}" data-dil-yok>{{ anime.ad | escape }}</h2>
+          <{{ baslik_etiketi }} id="{{ kart_kumesi }}-ad-{{ sira }}" data-dil-yok>{{ anime.ad | escape }}</{{ baslik_etiketi }}>
           <div class="anime-etiketler">
             {% case anime.durum %}
               {% when 'izliyorum' %}<span>İzliyorum</span>

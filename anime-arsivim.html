@@ -28,6 +28,7 @@
 <script src="/arkaplan.js"></script>
 <script src="/anime-arsivim.js" defer></script>
 <script src="/anime-vitrin.js" defer></script>
+<script src="/anime-favori.js" defer></script>
 </head>
 <body>
 <header class="ust">
@@ -37,6 +38,7 @@
 <main class="arsiv anime-arsiv">
   <h1 class="anime-arsiv-baslik">Anime Arşivim</h1>
   {% include anime-vitrin.html %}
+  {% include anime-favori.html %}
 {% assign animeler = site.data['anime-arsivi'].animeler | sort_natural: "ad" %}
 {% if animeler.size > 0 %}
   <div class="arsiv-filtreler anime-filtreler" role="group" aria-label="Anime arşivini filtrele" hidden>

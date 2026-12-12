@@ -35,6 +35,9 @@
   var AY={"Ocak":"January","Şubat":"February","Mart":"March","Nisan":"April","Mayıs":"May","Haziran":"June","Temmuz":"July","Ağustos":"August","Eylül":"September","Ekim":"October","Kasım":"November","Aralık":"December"};
   var SOZ={
     // arşivler
+    "Favorim":"Favorites",
+    "Önceki favoriler":"Previous favorites",
+    "Sonraki favoriler":"Next favorites",
     "Vitrin animasyonunu durdur":"Pause banner animation","Vitrin animasyonunu başlat":"Resume banner animation",
     "Sezon puanları":"Season ratings",
     "Öne çıkan animeler":"Featured anime",

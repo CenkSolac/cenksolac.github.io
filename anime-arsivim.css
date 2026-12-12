@@ -230,3 +230,92 @@
     display: none;
   }
 }
+
+.anime-favori {
+  margin-top: 28px;
+}
+
+.anime-favori-ust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.anime-favori-ust h2 {
+  margin: 0;
+  font-size: clamp(23px, 3.2vw, 30px);
+  line-height: 1.2;
+}
+
+.anime-favori-oklar {
+  display: flex;
+  gap: 7px;
+}
+
+.anime-favori-oklar button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  background: var(--yuzey);
+  color: var(--yazi);
+  font: inherit;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.anime-favori-oklar button:hover:not(:disabled) {
+  border-color: var(--vurgu);
+  color: var(--vurgu);
+}
+
+.anime-favori-oklar button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.anime-favori-sira {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: 4px;
+  margin: -4px;
+}
+
+.anime-favori-sira::-webkit-scrollbar {
+  display: none;
+}
+
+.anime-favori-sira .anime-kart {
+  min-width: 0;
+  flex: 0 0 clamp(168px, 29%, 310px);
+  scroll-snap-align: start;
+}
+
+.anime-favori-sira .anime-kapak {
+  aspect-ratio: 3 / 4;
+}
+
+.anime-favori-sira .anime-kimlik h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.anime-favori-sira a:hover h3 {
+  color: var(--vurgu);
+}
+
+@media (max-width: 600px) {
+  .anime-favori-sira .anime-kart {
+    flex-basis: max(150px, 55%);
+  }
+}

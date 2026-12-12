@@ -1,0 +1,19 @@
+{% assign favoriler = site.data['anime-arsivi'].animeler | where: "favorim", true %}
+{% if favoriler.size > 0 %}
+  <section class="anime-favori" aria-labelledby="anime-favori-baslik">
+    <div class="anime-favori-ust">
+      <h2 id="anime-favori-baslik">Favorim</h2>
+      {% if favoriler.size > 1 %}
+      <div class="anime-favori-oklar" hidden>
+        <button type="button" data-favori-geri aria-controls="anime-favori-sira" aria-label="Önceki favoriler" disabled><span aria-hidden="true">‹</span></button>
+        <button type="button" data-favori-ileri aria-controls="anime-favori-sira" aria-label="Sonraki favoriler"><span aria-hidden="true">›</span></button>
+      </div>
+      {% endif %}
+    </div>
+    <div class="anime-favori-sira" id="anime-favori-sira" role="group" aria-labelledby="anime-favori-baslik" tabindex="0">
+      {% for anime in favoriler %}
+        {% include anime-arsiv-kart.html anime=anime sira=forloop.index kume="favori" %}
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
