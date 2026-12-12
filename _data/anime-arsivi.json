@@ -35,7 +35,10 @@
           "gorsel": "https://images7.alphacoders.com/846/thumb-1920-846276.jpg",
           "ad": "Code Geass"
         }
-      ]
+      ],
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4",
+      "vitrin_video": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.gif"
     },
     {
       "ad": "Attack on Titan",
@@ -89,7 +92,10 @@
           "gorsel": "https://m.media-amazon.com/images/M/MV5BOWRhNzNkNTMtOTA3NS00OTEzLWE4NTYtMzE4MzI2NGUwNDFiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
           "ad": "Shiganshina"
         }
-      ]
+      ],
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l4FGJNp2v7ZKs5oVW",
+      "vitrin_video": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.gif"
     },
     {
       "id": "no-game-no-life",
@@ -101,7 +107,13 @@
           "ad": "1. Sezon",
           "bolum_sayisi": 12
         }
-      ]
+      ],
+      "vitrin": true,
+      "vitrin_sira": 6,
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/ngnl-no-game-no-life-shiro-sora-anime-gif-17083390",
+      "vitrin_gif": "https://media1.tenor.com/m/5dprh004PB0AAAAd/ngnl-no-game-no-life.gif",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/jHYOKDdRbq1EjmV6m86waw/1200x675.jpg",
+      "kisa_aciklama": "Sora ve Shiro, her anlaşmazlığın oyunla çözüldüğü bir dünyaya gider."
     },
     {
       "id": "mushoku-tensei",
@@ -121,7 +133,13 @@
           "ad": "3. Sezon",
           "bolum_sayisi": 14
         }
-      ]
+      ],
+      "vitrin": true,
+      "vitrin_sira": 7,
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/mushoku-tensei-gif-19911826",
+      "vitrin_gif": "https://media1.tenor.com/m/GPdGxMp4I-IAAAAd/mushoku-tensei.gif",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/WqemSmdoajUIgFRxcUJrww/1200x675.jpg",
+      "kisa_aciklama": "Rudeus, büyüyle dolu bir dünyada hayatına yeniden başlar."
     },
     {
       "id": "solo-leveling",
@@ -137,7 +155,13 @@
           "ad": "2. Sezon",
           "bolum_sayisi": 13
         }
-      ]
+      ],
+      "vitrin": true,
+      "vitrin_sira": 3,
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/solo-leveling-jin-woo-gif-3162249797591862810",
+      "vitrin_gif": "https://media1.tenor.com/m/K-KRb8SDjhoAAAAd/solo-leveling.gif",
+      "banner": "https://m.media-amazon.com/images/S/pv-target-images/867bffab6d19057576e4cbd402c2829b1178b127f6e73b2c3c2c967aefa473f0.png",
+      "kisa_aciklama": "Sung Jinwoo, tek başına güçlenebildiği bir sistemle karşılaşır."
     },
     {
       "id": "naruto",
@@ -261,7 +285,14 @@
           "ad": "22. Sezon",
           "bolum_sayisi": 21
         }
-      ]
+      ],
+      "vitrin": true,
+      "vitrin_sira": 5,
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO",
+      "vitrin_video": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.gif",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYTdiYzdlYWQtMzliNy00NzE4LTk3NjQtMDllMmI3ZTk3MWQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "kisa_aciklama": "Naruto, uzun bir eğitimin ardından Gizli Yaprak Köyü’ne döner."
     },
     {
       "id": "tokyo-ghoul",
@@ -352,7 +383,14 @@
           "ad": "4. Sezon",
           "bolum_sayisi": 19
         }
-      ]
+      ],
+      "vitrin": true,
+      "vitrin_sira": 4,
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/crunchyroll-anime-emilia-rezero-oUiNHDuAilCZreysVH",
+      "vitrin_video": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.gif",
+      "banner": "https://image.tmdb.org/t/p/w1280/9yrr6ubLv7uaOeHv890mVe1HNGn.jpg",
+      "kisa_aciklama": "Subaru, kendini başka bir dünyada ve tekrarlanan bir yolculuğun içinde bulur."
     },
     {
       "id": "akame-ga-kill",

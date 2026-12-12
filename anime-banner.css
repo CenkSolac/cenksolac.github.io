@@ -26,12 +26,12 @@
 }
 
 @media (min-width: 761px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .anime-vitrin-etkin .anime-banner-gorsel,
+  .anime-vitrin-etkin .anime-banner-gorsel:not(.anime-vitrin-hareket),
   .anime-seri-banner .anime-banner-gorsel {
     animation: anime-banner-kamera 22s ease-in-out infinite alternate;
   }
 
-  .anime-vitrin-duraklatildi .anime-banner-gorsel {
+  .anime-vitrin-duraklatildi .anime-banner-gorsel:not(.anime-vitrin-hareket) {
     animation-play-state: paused;
   }
 }

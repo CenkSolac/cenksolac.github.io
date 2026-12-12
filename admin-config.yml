@@ -60,6 +60,8 @@ collections:
               - {label: Geniş banner, name: banner, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
               - {label: Banner kırpma odağı, name: banner_odagi, widget: select, required: false, options: [{label: Orta, value: orta}, {label: Sol, value: sol}, {label: Sağ, value: sag}, {label: Üst, value: ust}, {label: Alt, value: alt}]}
               - {label: Kısa açıklama, name: kisa_aciklama, widget: text, required: false}
+              - {label: Vitrin videosu, name: vitrin_video, widget: file, required: false, choose_url: true, accept: "video/mp4,video/webm", media_folder: /arsiv-gorselleri/anime/vitrin, public_folder: /arsiv-gorselleri/anime/vitrin, hint: "MP4 veya WebM yükle ya da doğrudan dosya bağlantısı gir. Masaüstünde sessiz ve döngülü oynar."}
+              - {label: Vitrin GIF’i, name: vitrin_gif, widget: file, required: false, choose_url: true, accept: "image/gif", media_folder: /arsiv-gorselleri/anime/vitrin, public_folder: /arsiv-gorselleri/anime/vitrin, hint: "Doğrudan GIF bağlantısı da girebilirsin. Video varsa önce video oynar. Mobilde geniş banner fotoğrafı görünür."}
               - {label: Vitrinde göster, name: vitrin, widget: boolean, default: false, required: false}
               - {label: Vitrin sırası, name: vitrin_sira, widget: number, value_type: int, min: 1, required: false}
               - label: Wallpaper galerisi

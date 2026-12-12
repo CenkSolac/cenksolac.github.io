@@ -5,10 +5,18 @@
 {% for anime in vitrin %}
   {% capture gorsel %}{% include anime-gorsel-url.html url=anime.banner %}{% endcapture %}
   {% if gorsel == '' %}{% capture gorsel %}{% include anime-gorsel-url.html url=anime.kapak %}{% endcapture %}{% endif %}
+  {% capture video %}{% include anime-gorsel-url.html url=anime.vitrin_video %}{% endcapture %}
+  {% capture gif %}{% include anime-gorsel-url.html url=anime.vitrin_gif %}{% endcapture %}
   {% capture sayfa %}{% include anime-seri-adres.html anime=anime %}{% endcapture %}
       <article class="anime-vitrin-kart{% if forloop.first %} anime-vitrin-etkin{% endif %}" aria-labelledby="anime-vitrin-ad-{{ forloop.index }}">
   {% if gorsel != '' %}
         <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" src="{{ gorsel | strip }}" width="1600" height="900" alt="" decoding="async"{% unless forloop.first %} loading="lazy"{% else %} fetchpriority="high"{% endunless %}>
+  {% endif %}
+  {% if video != '' %}
+        <video class="anime-banner-gorsel anime-vitrin-hareket anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" data-vitrin-video="{{ video | strip }}" muted loop playsinline preload="none" aria-hidden="true" hidden></video>
+  {% endif %}
+  {% if gif != '' %}
+        <img class="anime-banner-gorsel anime-vitrin-hareket anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" data-vitrin-gif="{{ gif | strip }}" alt="" decoding="async" aria-hidden="true" hidden>
   {% endif %}
         <div class="anime-vitrin-yazi">
           <h2 id="anime-vitrin-ad-{{ forloop.index }}" data-dil-yok>{{ anime.ad | escape }}</h2>
@@ -20,8 +28,8 @@
       </article>
 {% endfor %}
     </div>
-{% if vitrin.size > 1 %}
     <div class="anime-vitrin-kontroller" hidden>
+{% if vitrin.size > 1 %}
       <button type="button" data-vitrin="geri" aria-label="Önceki anime">←</button>
       <div class="anime-vitrin-noktalar">
         {% for anime in vitrin %}
@@ -29,8 +37,8 @@
         {% endfor %}
       </div>
       <button type="button" data-vitrin="ileri" aria-label="Sonraki anime">→</button>
-      <button type="button" data-vitrin="duraklat" aria-label="Otomatik geçişi durdur" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
-    </div>
 {% endif %}
+      <button type="button" data-vitrin="duraklat" aria-label="Vitrin animasyonunu durdur" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+    </div>
   </section>
 {% endif %}
