@@ -224,3 +224,9 @@
     padding-inline: 16px;
   }
 }
+
+@media (max-width: 760px), (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .anime-vitrin-kart .anime-vitrin-hareket {
+    display: none;
+  }
+}
