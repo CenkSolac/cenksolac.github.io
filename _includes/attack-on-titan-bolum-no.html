@@ -1,0 +1,16 @@
+{%- assign aot_bolum_no = include.konum.bolum | default: 0 | plus: 0 -%}
+{%- assign aot_sezon_no = include.konum.sezon | default: 0 | plus: 0 -%}
+{%- if aot_bolum_no > 0 and aot_sezon_no > 0 -%}
+  {%- assign aot_grup = site.data['attack-on-titan-bolumleri'].sezonlar | where: "sezon", aot_sezon_no | first -%}
+  {%- if aot_grup -%}
+    {%- assign aot_sezon_uzunlugu = aot_grup.bitis | minus: aot_grup.baslangic | plus: 1 -%}
+    {%- if aot_bolum_no <= aot_sezon_uzunlugu -%}
+      {%- assign aot_bolum_no = aot_grup.baslangic | plus: aot_bolum_no | minus: 1 -%}
+    {%- elsif aot_bolum_no < aot_grup.baslangic or aot_bolum_no > aot_grup.bitis -%}
+      {%- assign aot_bolum_no = 0 -%}
+    {%- endif -%}
+  {%- else -%}
+    {%- assign aot_bolum_no = 0 -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if aot_bolum_no > 0 and aot_bolum_no <= 89 -%}{{ aot_bolum_no }}{%- endif -%}

@@ -14,6 +14,7 @@
 <url><loc>https://cenksolac.com/gizlilik</loc></url>
 <url><loc>https://cenksolac.com/arsivlerim</loc></url>
 <url><loc>https://cenksolac.com/anime-arsivim</loc></url>
+<url><loc>https://cenksolac.com/anime/attack-on-titan/</loc></url>
 <url><loc>https://cenksolac.com/minecraft-modlarim</loc></url>
 {%- for s in site.seriler %}
 {%- assign sid = s.relative_path | split: "/" | last | remove: ".md" %}

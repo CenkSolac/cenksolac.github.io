@@ -185,3 +185,22 @@
     grid-column: 1 / -1;
   }
 }
+
+.anime-ozet-baglanti {
+  border-radius: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+
+.anime-ozet-baglanti:is(:hover, :focus-visible) .anime-bolum-baglanti {
+  text-decoration: underline;
+}
+
+.anime-bolum-baglanti {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--vurgu);
+  font-size: 15px;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}

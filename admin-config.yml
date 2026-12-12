@@ -54,6 +54,7 @@ collections:
             hint: "Anime ekle, izlediğin bölümleri ve kaldığın yeri güncelle. Buraya yazılan notlar ve replikler herkese açıktır. Spoiler işareti, ziyaretçi açana kadar metni gizler."
             fields:
               - {label: Anime adı, name: ad, widget: string}
+              - {label: Anime kimliği, name: id, widget: hidden}
               - {label: Kapak, name: kapak, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
               - {label: Kapak kaynağı, name: kapak_kaynagi, widget: string, required: false, pattern: ["^https://[^\\s]+$", "Geçerli bir HTTPS bağlantısı gir."]}
               - label: İzleme durumu
@@ -68,6 +69,7 @@ collections:
               - label: Kaldığım yer
                 name: ilerleme
                 widget: object
+                hint: "Attack on Titan için sezon seçtiğinde sezon içindeki bölüm numarasını gir. Seri numarası kullanıyorsan sezonu boş bırak. Final özel bölümlerini sezonu boş bırakarak 88 ve 89 ile işaretle."
                 required: false
                 collapsed: true
                 fields:
@@ -82,6 +84,7 @@ collections:
               - label: İzlediğim bölümler
                 name: bolumler
                 widget: list
+                hint: "Attack on Titan'da sezon seçerek sezon içi bölüm numarasını, sezonu boş bırakarak seri numarasını kullan. Final özel bölümleri için sezonu boş bırak ve 88 veya 89 gir."
                 required: false
                 collapsed: true
                 label_singular: bölüm
@@ -95,6 +98,7 @@ collections:
               - label: Sevdiğim replikler
                 name: replikler
                 widget: list
+                hint: "Attack on Titan'da sezon seçerek sezon içi bölüm numarasını, sezonu boş bırakarak seri numarasını kullan."
                 required: false
                 collapsed: true
                 label_singular: replik

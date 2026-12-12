@@ -1,0 +1,72 @@
+{% assign aot_anime = include.anime %}
+{% assign aot_ilerleme = include.ilerleme_no %}
+{% assign aot_not_gosterildi = false %}
+      <section class="titan-panel titan-not-panel" aria-labelledby="notlar-baslik">
+        <h2 id="notlar-baslik">Notlarım</h2>
+{% assign not_alanlari = "begendiklerim,not" | split: "," %}
+{% for alan in not_alanlari %}
+  {% assign metin = aot_anime[alan] | default: '' | strip %}
+  {% if metin == '' %}{% continue %}{% endif %}
+  {% assign aot_not_gosterildi = true %}
+  {% assign spoiler_alani = alan | append: "_spoiler" %}
+        <div class="titan-not">
+    {% if alan == 'begendiklerim' %}<h3>Neleri beğendim</h3>{% else %}<h3>Genel notum</h3>{% endif %}
+    {% if aot_anime[spoiler_alani] %}<details class="titan-spoiler"><summary>Spoileri göster</summary>{% endif %}
+          <p class="titan-metin" data-dil-yok>{{ metin | escape }}</p>
+    {% if aot_anime[spoiler_alani] %}</details>{% endif %}
+        </div>
+{% endfor %}
+{% for kayit in aot_anime.bolumler %}
+  {% assign not_basligi = kayit.baslik | default: '' | strip %}
+  {% assign not_metni = kayit.not | default: '' | strip %}
+  {% if not_basligi == '' and not_metni == '' %}{% continue %}{% endif %}
+  {% capture kayit_no %}{% include attack-on-titan-bolum-no.html konum=kayit %}{% endcapture %}
+  {% assign kayit_no = kayit_no | plus: 0 %}
+  {% if aot_ilerleme > 0 and kayit_no > aot_ilerleme %}{% continue %}{% endif %}
+  {% assign aot_not_gosterildi = true %}
+        <div class="titan-not">
+          <h3>
+  {% if kayit_no > 87 %}
+            <a href="#bolum-{{ kayit_no }}"><span>Final özel bölüm</span> {{ kayit_no | minus: 87 }}</a>
+  {% elsif kayit_no > 0 %}
+            <a href="#bolum-{{ kayit_no }}"><span>Bölüm</span> {{ kayit_no }}</a>
+  {% else %}
+            <span>Bölüm notum</span>
+  {% endif %}
+          </h3>
+  {% if kayit.spoiler %}<details class="titan-spoiler"><summary>Spoileri göster</summary>{% endif %}
+  {% if not_basligi != '' %}<p class="titan-not-baslik" data-dil-yok>{{ not_basligi | escape }}</p>{% endif %}
+  {% if not_metni != '' %}<p class="titan-metin" data-dil-yok>{{ not_metni | escape }}</p>{% endif %}
+  {% if kayit.spoiler %}</details>{% endif %}
+        </div>
+{% endfor %}
+{% capture aot_replikler %}
+  {% for replik in aot_anime.replikler %}
+    {% assign soz = replik.soz | default: '' | strip %}
+    {% if soz == '' %}{% continue %}{% endif %}
+    {% capture replik_no %}{% include attack-on-titan-bolum-no.html konum=replik %}{% endcapture %}
+    {% assign replik_no = replik_no | plus: 0 %}
+    {% if aot_ilerleme > 0 and replik_no > aot_ilerleme %}{% continue %}{% endif %}
+          <div class="titan-not">
+    {% if replik.spoiler %}<details class="titan-spoiler"><summary>Spoileri göster</summary>{% endif %}
+            <blockquote class="titan-metin" data-dil-yok>{{ soz | escape }}</blockquote>
+    {% if replik.karakter and replik.karakter != '' %}<p class="titan-soluk" data-dil-yok>{{ replik.karakter | escape }}</p>{% endif %}
+    {% if replik_no > 87 %}
+            <a href="#bolum-{{ replik_no }}"><span>Final özel bölüm</span> {{ replik_no | minus: 87 }}</a>
+    {% elsif replik_no > 0 %}
+            <a href="#bolum-{{ replik_no }}"><span>Bölüm</span> {{ replik_no }}</a>
+    {% endif %}
+    {% if replik.spoiler %}</details>{% endif %}
+          </div>
+  {% endfor %}
+{% endcapture %}
+{% assign aot_replikler = aot_replikler | strip %}
+{% if aot_replikler != '' %}
+  {% assign aot_not_gosterildi = true %}
+        <h3 class="titan-replik-baslik">Sevdiğim replikler</h3>
+        {{ aot_replikler }}
+{% endif %}
+{% unless aot_not_gosterildi %}
+        <p class="titan-soluk">Henüz bölüm notu veya replik yok.</p>
+{% endunless %}
+      </section>

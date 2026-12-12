@@ -35,6 +35,22 @@
   var AY={"Ocak":"January","Şubat":"February","Mart":"March","Nisan":"April","Mayıs":"May","Haziran":"June","Temmuz":"July","Ağustos":"August","Eylül":"September","Ekim":"October","Kasım":"November","Aralık":"December"};
   var SOZ={
     // arşivler
+    "Bölümleri aç":"Open episodes",
+    "Bölümlere git":"Go to episodes",
+    "Bölüm listesi":"Episode list",
+    "Kaldığım bölüme git":"Go to where I left off",
+    "Henüz kaldığım bölümü kaydetmedim.":"I haven’t saved where I left off yet.",
+    "Notlarım":"My notes",
+    "Henüz bölüm notu veya replik yok.":"No episode notes or quotes yet.",
+    "Bölüm notum":"My episode note",
+    "Final özel bölüm":"Final special",
+    "Özel bölüm":"Special",
+    "2 özel bölüm":"2 specials",
+    "Final özel bölümleri":"Final specials",
+    "Final Sezonu":"Final Season",
+    "1. Sezon":"Season 1",
+    "2. Sezon":"Season 2",
+    "3. Sezon":"Season 3",
     "İzlediğim animeler, kaldığım bölümler ve favori repliklerim.":"The anime I watch, where I left off and my favorite quotes.",
     "Anime arşivini filtrele":"Filter the anime archive",
     "Örn. Code Geass":"E.g. Code Geass",

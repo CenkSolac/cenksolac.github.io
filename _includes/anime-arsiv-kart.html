@@ -20,7 +20,11 @@
 {% assign begendiklerim = anime.begendiklerim | default: '' | strip %}
 {% assign genel_not = anime.not | default: '' | strip %}
     <article class="anime-kart" aria-labelledby="anime-ad-{{ sira }}" data-durum="{{ anime.durum | escape }}" data-puan="{{ puan | escape }}" data-son-izleme="{{ son_izleme | escape }}">
+{% if anime.id == 'attack-on-titan' %}
+      <a class="anime-ozet anime-ozet-baglanti{% if kapak != '' %} anime-ozet-kapakli{% endif %}" href="/anime/attack-on-titan/" aria-labelledby="anime-ad-{{ sira }} anime-ac-{{ sira }}">
+{% else %}
       <div class="anime-ozet{% if kapak != '' %} anime-ozet-kapakli{% endif %}">
+{% endif %}
 {% if kapak != '' %}
         <img class="anime-kapak" src="{{ kapak | escape }}" width="400" height="600" alt="" loading="lazy" decoding="async">
 {% endif %}
@@ -59,7 +63,13 @@
 {% if son_izleme != '' %}
           <p class="anime-tarih"><span>Son izleme</span> <time datetime="{{ son_izleme | escape }}">{{ anime.son_izleme | date: "%d.%m.%Y" }}</time></p>
 {% endif %}
+{% if anime.id == 'attack-on-titan' %}
+          <span class="anime-bolum-baglanti" id="anime-ac-{{ sira }}">Bölümleri aç <span aria-hidden="true">→</span></span>
+{% endif %}
         </div>
+{% if anime.id == 'attack-on-titan' %}
+      </a>
+{% else %}
       </div>
 {% if begendiklerim != '' or genel_not != '' or anime.bolumler.size > 0 or anime.replikler.size > 0 %}
       <details class="anime-ayrinti">
@@ -119,5 +129,6 @@
 {% endif %}
         </div>
       </details>
+{% endif %}
 {% endif %}
     </article>
