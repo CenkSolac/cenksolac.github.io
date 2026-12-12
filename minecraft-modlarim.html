@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Modlarım | CenkSolac</title>
+<meta name="description" content="Minecraft 26.3 Fabric arşivim: modlar, shader paketleri, indirme bağlantıları ve kurulum rehberi.">
+<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/arsiv.css">
+<link rel="preload" href="/fonts/outfit.woff" as="font" type="font/woff" crossorigin>
+<link rel="canonical" href="https://cenksolac.com/minecraft-modlarim">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:title" content="Minecraft Modlarım | CenkSolac">
+<meta property="og:description" content="Minecraft 26.3 Fabric arşivim: modlar, shader paketleri, indirme bağlantıları ve kurulum rehberi.">
+<meta property="og:url" content="https://cenksolac.com/minecraft-modlarim">
+<meta property="og:image" content="https://cenksolac.com/og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<script src="/bakim.js"></script>
+<script src="/dil.js"></script>
+<script src="/arkaplan.js"></script>
+<script src="/minecraft-modlarim.js" defer></script>
+</head>
+<body>
+<header class="ust">
+  <a class="marka" href="/">CenkSolac</a>
+  <nav><a href="/novel">Novel</a><a href="/canliyayin">Canlı yayın</a><a href="/mobpazari">Mob Pazarı</a><a href="/gunluk">Günlük</a><a href="/minecraft">Minecraft</a><a href="/arsivlerim" aria-current="location">Arşivlerim</a></nav>
+</header>
+<main class="arsiv">
+  <a class="arsiv-geri" href="/arsivlerim">Arşivlerime dön</a>
+  <h1>Minecraft Modlarım</h1>
+  <p class="arsiv-profil"><span>Arşivdeki profil</span> <strong>Minecraft Java 26.3 · Fabric</strong></p>
+  <p class="alt">Sürüm sayfasında kendi Minecraft sürümüne ve Fabric’e uygun dosyayı seç.</p>
+
+  <details class="arsiv-rehber">
+    <summary>Kurulum rehberi</summary>
+    <ol lang="tr">
+      <li>Başlatıcında Minecraft Java 26.3 için bir Fabric profili oluştur veya <a href="https://fabricmc.net/use/installer/">resmi Fabric kurucusunu</a> kullan. Profilin oyun klasörünü aç.</li>
+      <li>Modların ve kartlarında belirtilen kütüphanelerin Fabric uyumlu <code>.jar</code> dosyalarını o profilin <code>mods</code> klasörüne koy.</li>
+      <li>Shader kullanmak için <a href="https://modrinth.com/mod/iris/versions?l=fabric">Iris</a> ve uyumlu <a href="https://modrinth.com/mod/sodium/versions?l=fabric">Sodium</a> sürümünü kur. Shader <code>.zip</code> dosyasını çıkarmadan <code>shaderpacks</code> klasörüne koy. Oyunda Ayarlar → Video Ayarları → Shader Paketleri menüsünden paketi aç.</li>
+    </ol>
+  </details>
+
+  <div class="arsiv-filtreler" role="group" aria-label="Koleksiyonu filtrele" hidden>
+    <label for="arsiv-ara">Ada göre ara
+      <input id="arsiv-ara" type="search" placeholder="Örn. Sodium veya Mellow" autocomplete="off">
+    </label>
+    <label for="arsiv-kategori">Kategori
+      <select id="arsiv-kategori">
+        <option value="">Tüm kategoriler</option>
+        <option value="mod">Modlar</option>
+        <option value="performans">Performans</option>
+        <option value="gorsel">Görsel</option>
+        <option value="kolaylik">Kullanım kolaylığı</option>
+        <option value="shader">Shader’lar</option>
+        <option value="kutuphane">Kütüphaneler</option>
+      </select>
+    </label>
+  </div>
+  <p id="arsiv-durum" class="arsiv-durum" role="status" hidden></p>
+  <section class="arsiv-bolum" aria-labelledby="modlar-baslik">
+    <h2 id="modlar-baslik">Modlar</h2>
+    <div class="arsiv-izgara">
+      <article class="arsiv-kart" id="appleskin" data-kategori="kolaylik">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/EsAfCjCV/icon.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="appleskin-ad" data-dil-yok>AppleSkin</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.0.10</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Açlık ve doygunluk değerlerini gösterir. Elindeki yiyeceğin ne kadar açlık dolduracağını önceden görebilirsin.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/appleskin/versions?l=fabric" aria-describedby="appleskin-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="commandkeys" data-kategori="kolaylik">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/65UyswbY/d3b3bb722591aef4312e67efe4e93d91341e97a7_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="commandkeys-ad" data-dil-yok>Command Keys</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.104.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Sık kullandığın komutları veya sohbet mesajlarını tuşlara atar ve birden fazla komutu sırayla çalıştırabilir.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/commandkeys/versions?l=fabric" aria-describedby="commandkeys-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="dynamic-fps" data-kategori="performans">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/LQ3K71Q1/5056368d0d87c1a9f3efead0cb48ab39a4ea87bf_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="dynamic-fps-ad" data-dil-yok>Dynamic FPS</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.11.10</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Minecraft arka plandayken veya kullanılmadığında kare hızını düşürerek kaynak tasarrufu sağlar.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/dynamic-fps/versions?l=fabric" aria-describedby="dynamic-fps-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="entity-model-features" data-kategori="gorsel">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/4I1XuqiY/6e5bbd0d06b1741bfdab6c0cfab6de8fdaf0064c_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="entity-model-features-ad" data-dil-yok>Entity Model Features (EMF)</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.3.15</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Uyumlu kaynak paketlerinin yaratıklara özel modeller ve animasyonlar eklemesini sağlar.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/entitytexturefeatures/versions?l=fabric" data-dil-yok>Entity Texture Features (ETF)</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/entity-model-features/versions?l=fabric" aria-describedby="entity-model-features-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="entitytexturefeatures" data-kategori="gorsel">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="entitytexturefeatures-ad" data-dil-yok>Entity Texture Features (ETF)</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>7.2.8</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Uyumlu kaynak paketleriyle yaratıklara rastgele ve ışıldayan dokular gibi görsel özellikler ekler.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/entitytexturefeatures/versions?l=fabric" aria-describedby="entitytexturefeatures-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="entityculling" data-kategori="performans">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="entityculling-ad" data-dil-yok>Entity Culling</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>1.12.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Duvarların arkasında kalan varlıkları ve blok varlıklarını çizmeden kare hızını artırmaya yardımcı olur.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/entityculling/versions?l=fabric" aria-describedby="entityculling-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="ferrite-core" data-kategori="performans">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="ferrite-core-ad" data-dil-yok>FerriteCore</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>9.0.0</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Minecraft’ın özellikle blok ve model verilerinde kullandığı belleği azaltır.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/ferrite-core/versions?l=fabric" aria-describedby="ferrite-core-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="freecam" data-kategori="kolaylik">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="freecam-ad" data-dil-yok>Freecam</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>1.5.1</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Karakterin yerinde dururken kamerayı serbestçe hareket ettirerek çevreyi incelemeni sağlar.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/freecam/versions?l=fabric" aria-describedby="freecam-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="immediatelyfast" data-kategori="performans">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="immediatelyfast-ad" data-dil-yok>ImmediatelyFast</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>1.17.1</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Arayüz, yazı ve parçacık gibi öğelerin çizimini daha verimli hâle getirir.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/immediatelyfast/versions?l=fabric" aria-describedby="immediatelyfast-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="iris" data-kategori="gorsel">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="iris-ad" data-dil-yok>Iris Shaders</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>1.12.3</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Fabric kurulumunda shader paketlerini yükler ve oyun içinden seçmeni sağlar.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/sodium/versions?l=fabric" data-dil-yok>Sodium</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/iris/versions?l=fabric" aria-describedby="iris-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="modernfix-mvus" data-kategori="performans">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/TjSm1wrD/e1d2433476995be1b1a94ff1afaf6167752274ae_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="modernfix-mvus-ad" data-dil-yok>ModernFix-mVUS</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>5.27.20-build.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Oyunun açılışını hızlandırmaya ve bellek kullanımını azaltmaya yönelik ModernFix iyileştirmelerini içerir.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/modernfix-mvus/versions?l=fabric" aria-describedby="modernfix-mvus-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="modmenu" data-kategori="kolaylik">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="modmenu-ad" data-dil-yok>Mod Menu</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>21.0.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Yüklü Fabric modlarını listeler ve ayar ekranı sunan modlara ulaşmayı kolaylaştırır.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a>, <a href="https://modrinth.com/mod/placeholder-api/versions?l=fabric" data-dil-yok>Text Placeholder API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/modmenu/versions?l=fabric" aria-describedby="modmenu-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="moreculling" data-kategori="performans">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/51shyZVL/c51b07193b56e952269ef50101d12aecba2b4747_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="moreculling-ad" data-dil-yok>More Culling</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>1.9.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Görünmeyen blok yüzeylerinin çizimini azaltarak kare hızına yardımcı olur.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/cloth-config/versions?l=fabric" data-dil-yok>Cloth Config API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/moreculling/versions?l=fabric" aria-describedby="moreculling-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="mouse-tweaks" data-kategori="kolaylik">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="mouse-tweaks-ad" data-dil-yok>Mouse Tweaks</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>2.31</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Fareyi sürükleyerek veya tekerleği kullanarak envanterdeki eşyaları hızlıca taşımana yardımcı olur.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/mouse-tweaks/versions?l=fabric" aria-describedby="mouse-tweaks-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="show-the-lyrics" data-kategori="gorsel">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://media.forgecdn.net/attachments/2145/246/2026-11-04_04-13-02-png.png" width="64" height="64" alt="Show the Lyrics oyun içi görünümü" loading="lazy" decoding="async">
+            <div>
+              <h3 id="show-the-lyrics-ad" data-dil-yok>Show the Lyrics</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>2.2.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Bilgisayarında çalan şarkının senkronize sözlerini oyun dünyasında gösterir.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://www.curseforge.com/minecraft/mc-mods/show-the-lyrics/files/all" aria-describedby="show-the-lyrics-ad"><span>CurseForge’da sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="3dskinlayers" data-kategori="gorsel">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="3dskinlayers-ad" data-dil-yok>3D Skin Layers</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>1.11.4</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Şapka, kol ve ceket gibi dış skin katmanlarını üç boyutlu hâle getirir.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/3dskinlayers/versions?l=fabric" aria-describedby="3dskinlayers-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="sodium-extra" data-kategori="gorsel">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/PtjYWJkn/0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="sodium-extra-ad" data-dil-yok>Sodium Extra</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>0.9.7</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Sodium’a parçacıklar, animasyonlar ve başka görsel ayrıntılar için ek ayarlar ekler.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/sodium/versions?l=fabric" data-dil-yok>Sodium</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/sodium-extra/versions?l=fabric" aria-describedby="sodium-extra-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="sodium" data-kategori="performans">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="sodium-ad" data-dil-yok>Sodium</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>0.9.4</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Minecraft’ın görüntü işleme motorunu daha verimli bir sürümle değiştirerek kare hızını artırmaya ve takılmaları azaltmaya yardımcı olur.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/sodium/versions?l=fabric" aria-describedby="sodium-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="take-your-stream-chat" data-kategori="kolaylik">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/wK5BN6Ju/72c61ff18f61c02e02f83cf2a01bf171fd967664.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="take-your-stream-chat-ad" data-dil-yok>Take Your Stream Chat</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>2.2.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Twitch, YouTube, Kick ve TikTok sohbetini Minecraft’ta ekran üstü panel veya dünya içi pano olarak gösterir.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/take-your-stream-chat/versions?l=fabric" aria-describedby="take-your-stream-chat-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="zoomify" data-kategori="kolaylik">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="zoomify-ad" data-dil-yok>Zoomify</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>2.17.1</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Uzak noktaları görmek için ayarlanabilir ve yumuşak geçişli bir yakınlaştırma ekler.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a>, <a href="https://modrinth.com/mod/fabric-language-kotlin/versions?l=fabric" data-dil-yok>Fabric Language Kotlin</a>, <a href="https://modrinth.com/mod/yacl/versions?l=fabric" data-dil-yok>YetAnotherConfigLib (YACL)</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/zoomify/versions?l=fabric" aria-describedby="zoomify-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="arsiv-bolum" aria-labelledby="shaderlar-baslik">
+    <h2 id="shaderlar-baslik">Shader’lar</h2>
+    <div class="arsiv-izgara arsiv-izgara-shader">
+      <article class="arsiv-kart" id="bliss-shader" data-kategori="shader">
+        <img class="arsiv-kapak" src="https://cdn.modrinth.com/data/ZvMtQlho/images/5551fc80b83c97dab65e45231ac7060f26dbbfa8_350.webp" width="350" height="197" alt="Bliss Shaders oyun içi görünümü" loading="lazy" decoding="async">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <div>
+              <h3 id="bliss-shader-ad" data-dil-yok>Bliss Shaders</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>2.1.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Değişken hava, hacimsel bulutlar ve renkli ışıklarla daha atmosferik manzaralar oluşturur.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/iris/versions?l=fabric" data-dil-yok>Iris Shaders</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/shader/bliss-shader/versions" aria-describedby="bliss-shader-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+            <a class="arsiv-galeri" href="https://modrinth.com/shader/bliss-shader/gallery">Proje galerisi</a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="complementary-reimagined" data-kategori="shader">
+        <img class="arsiv-kapak" src="https://cdn.modrinth.com/data/HVnmMxH1/images/111e76bfa966c68b3581a93f7322588e642ce4db_350.webp" width="350" height="197" alt="Complementary Reimagined oyun içi görünümü" loading="lazy" decoding="async">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <div>
+              <h3 id="complementary-reimagined-ad" data-dil-yok>Complementary Reimagined</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>r5.10.1</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Minecraft’ın bloklu görünümünü korurken aydınlatmayı, gölgeleri, suyu ve gökyüzünü zenginleştirir.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/iris/versions?l=fabric" data-dil-yok>Iris Shaders</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/shader/complementary-reimagined/versions" aria-describedby="complementary-reimagined-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+            <a class="arsiv-galeri" href="https://modrinth.com/shader/complementary-reimagined/gallery">Proje galerisi</a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="mellow" data-kategori="shader">
+        <img class="arsiv-kapak" src="https://cdn.modrinth.com/data/BUxf36AP/images/df1fcff4703e11d9f45c49658699068ba6478362_350.webp" width="350" height="197" alt="Mellow oyun içi görünümü" loading="lazy" decoding="async">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <div>
+              <h3 id="mellow-ad" data-dil-yok>Mellow</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.5</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Yumuşak ışığı ve renk paletiyle oyuna tabloyu andıran bir görünüm verir.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/iris/versions?l=fabric" data-dil-yok>Iris Shaders</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/shader/mellow/versions" aria-describedby="mellow-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+            <a class="arsiv-galeri" href="https://modrinth.com/shader/mellow/gallery">Proje galerisi</a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="solas-shader" data-kategori="shader">
+        <img class="arsiv-kapak" src="https://cdn.modrinth.com/data/EpQFjzrQ/images/b87a4f77d7858c6b8fb9ecc40301f9d189a52c44_350.webp" width="350" height="197" alt="Solas Shader oyun içi görünümü" loading="lazy" decoding="async">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <div>
+              <h3 id="solas-shader-ad" data-dil-yok>Solas Shader</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.9</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Hacimsel ışık, renkli gökyüzü ve yansımalarla özellikle gün doğumu ve gece manzaralarını değiştirir.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/iris/versions?l=fabric" data-dil-yok>Iris Shaders</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/shader/solas-shader/versions" aria-describedby="solas-shader-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+            <a class="arsiv-galeri" href="https://modrinth.com/shader/solas-shader/gallery">Proje galerisi</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="arsiv-bolum" aria-labelledby="kutuphaneler-baslik">
+    <h2 id="kutuphaneler-baslik">Kütüphaneler</h2>
+    <div class="arsiv-izgara">
+      <article class="arsiv-kart" id="cloth-config" data-kategori="kutuphane">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="cloth-config-ad" data-dil-yok>Cloth Config API</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>26.3.158</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Mod geliştiricilerinin oyun içi ayar ekranları oluşturmasını sağlar.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/cloth-config/versions?l=fabric" aria-describedby="cloth-config-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="fabric-api" data-kategori="kutuphane">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/P7dR8mSH/icon.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="fabric-api-ad" data-dil-yok>Fabric API</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>0.168.0</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Fabric modlarının oyunla etkileşim kurmak için kullandığı ortak araçları sağlar.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/fabric-api/versions?l=fabric" aria-describedby="fabric-api-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="fabric-language-kotlin" data-kategori="kutuphane">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="fabric-language-kotlin-ad" data-dil-yok>Fabric Language Kotlin</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>1.14.4 (Kotlin 2.5.0)</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Kotlin ile yazılmış Fabric modlarının çalışması için gerekli dil desteğini sağlar.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/fabric-language-kotlin/versions?l=fabric" aria-describedby="fabric-language-kotlin-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="placeholder-api" data-kategori="kutuphane">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="placeholder-api-ad" data-dil-yok>Text Placeholder API</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.1.0-beta.1+26.2</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Modların metin içinde oyuncu adı gibi değişken bilgileri göstermesine yarayan bir kütüphane.</p>
+          <p class="arsiv-gereken">Dosya etiketinde Minecraft 26.2 yazıyor. 26.3 kurulumu için sürüm sayfasından uyumlu bir dosya seç.</p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/placeholder-api/versions?l=fabric" aria-describedby="placeholder-api-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="arsiv-kart" id="yacl" data-kategori="kutuphane">
+        <div class="arsiv-kart-icerik">
+          <div class="arsiv-kart-ust">
+            <img src="https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp" width="64" height="64" alt="" loading="lazy" decoding="async">
+            <div>
+              <h3 id="yacl-ad" data-dil-yok>YetAnotherConfigLib (YACL)</h3>
+              <p class="arsiv-surum"><span>Arşiv sürümü</span> <span data-dil-yok>3.9.7</span></p>
+            </div>
+          </div>
+          <p class="arsiv-aciklama" lang="tr">Fabric modlarına oyun içi ayar menüleri oluşturmak için araçlar sağlar.</p>
+          <p class="arsiv-gereken"><strong>Gerekenler</strong> <a href="https://modrinth.com/mod/fabric-api/versions?l=fabric" data-dil-yok>Fabric API</a></p>
+          <div class="arsiv-kart-islemler">
+            <a class="arsiv-indir" href="https://modrinth.com/mod/yacl/versions?l=fabric" aria-describedby="yacl-ad"><span>Sürümleri gör</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<script src="/bildirim.js" defer></script>
+<script src="/uygulama.js" defer></script>
+</body>
+</html>
