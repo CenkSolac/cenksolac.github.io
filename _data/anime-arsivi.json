@@ -2,8 +2,37 @@
   "animeler": [
     {
       "ad": "Code Geass: Lelouch of the Rebellion",
+      "id": "code-geass",
       "kapak": "https://image.tmdb.org/t/p/w500/2cBDhzbP7KOLbWtTzxS4WIDLh70.jpg",
-      "kapak_kaynagi": "https://kinobaza.com.ua/titles/code-geass-lelouch-of-the-rebellion",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Y-ZVmd9jnrcux61GOcIi8A/1200x675.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Lelouch’un gizemli bir güçle başlayan başkaldırısı.",
+      "vitrin_video": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.gif",
+      "vitrin": true,
+      "vitrin_sira": 2,
+      "wallpaperlar": [
+        {
+          "gorsel": "https://images7.alphacoders.com/846/thumb-1920-846276.jpg",
+          "ad": "Code Geass"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "R2",
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
       "durum": "bitirdim",
       "puan": 9,
       "ilerleme": null,
@@ -14,75 +43,20 @@
       "not_spoiler": false,
       "bolumler": [],
       "replikler": [],
-      "id": "code-geass",
-      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Y-ZVmd9jnrcux61GOcIi8A/1200x675.jpg",
-      "banner_odagi": "orta",
-      "vitrin": true,
-      "vitrin_sira": 2,
-      "kisa_aciklama": "Lelouch’un gizemli bir güçle başlayan başkaldırısı.",
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 25
-        },
-        {
-          "ad": "R2",
-          "bolum_sayisi": 25
-        }
-      ],
-      "wallpaperlar": [
-        {
-          "gorsel": "https://images7.alphacoders.com/846/thumb-1920-846276.jpg",
-          "ad": "Code Geass"
-        }
-      ],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4",
-      "vitrin_video": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.gif"
+      "kapak_kaynagi": "https://kinobaza.com.ua/titles/code-geass-lelouch-of-the-rebellion",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4"
     },
     {
       "ad": "Attack on Titan",
-      "kapak": "https://www.empireposter.de/media/image/product/194251/lg/attack-on-titan-poster-key-art.png",
-      "kapak_kaynagi": "https://www.empireposter.de/Attack-on-Titan-Poster-Key-Art",
-      "durum": "bitirdim",
-      "puan": 10,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "Eren sayonara",
-      "begendiklerim_spoiler": false,
-      "not": "MÜq",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
       "id": "attack-on-titan",
+      "kapak": "https://www.empireposter.de/media/image/product/194251/lg/attack-on-titan-poster-key-art.png",
       "banner": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
       "banner_odagi": "orta",
+      "kisa_aciklama": "Duvarların ardında başlayan bir hayatta kalma hikâyesi.",
+      "vitrin_video": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.gif",
       "vitrin": true,
       "vitrin_sira": 1,
-      "kisa_aciklama": "Duvarların ardında başlayan bir hayatta kalma hikâyesi.",
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 25
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 12
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 22
-        },
-        {
-          "ad": "Final Sezonu",
-          "bolum_sayisi": 28
-        },
-        {
-          "ad": "Final özel bölümleri",
-          "bolum_sayisi": 2,
-          "ozel": true
-        }
-      ],
       "wallpaperlar": [
         {
           "gorsel": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
@@ -93,337 +67,660 @@
           "ad": "Shiganshina"
         }
       ],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l4FGJNp2v7ZKs5oVW",
-      "vitrin_video": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.gif"
-    },
-    {
-      "id": "no-game-no-life",
-      "ad": "No Game No Life",
-      "kapak": "https://image.tmdb.org/t/p/w500/7l8nKzWZrhlGAWUubbw4UJaRlLH.jpg",
-      "puan": 10,
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 12
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 22,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Final Sezonu",
+          "bolum_sayisi": 28,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Final özel bölümleri",
+          "bolum_sayisi": 2,
+          "puan": null,
+          "ozel": true
         }
       ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "bitirdim",
+      "puan": 10,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "Eren sayonara",
+      "begendiklerim_spoiler": false,
+      "not": "MÜq",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": [],
+      "kapak_kaynagi": "https://www.empireposter.de/Attack-on-Titan-Poster-Key-Art",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l4FGJNp2v7ZKs5oVW"
+    },
+    {
+      "ad": "No Game No Life",
+      "id": "no-game-no-life",
+      "kapak": "https://image.tmdb.org/t/p/w500/7l8nKzWZrhlGAWUubbw4UJaRlLH.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/jHYOKDdRbq1EjmV6m86waw/1200x675.jpg",
+      "banner_odagi": "",
+      "kisa_aciklama": "Sora ve Shiro, her anlaşmazlığın oyunla çözüldüğü bir dünyaya gider.",
+      "vitrin_video": "",
+      "vitrin_gif": "https://media1.tenor.com/m/5dprh004PB0AAAAd/ngnl-no-game-no-life.gif",
       "vitrin": true,
       "vitrin_sira": 6,
-      "vitrin_hareket_kaynagi": "https://tenor.com/view/ngnl-no-game-no-life-shiro-sora-anime-gif-17083390",
-      "vitrin_gif": "https://media1.tenor.com/m/5dprh004PB0AAAAd/ngnl-no-game-no-life.gif",
-      "banner": "https://is1-ssl.mzstatic.com/image/thumb/jHYOKDdRbq1EjmV6m86waw/1200x675.jpg",
-      "kisa_aciklama": "Sora ve Shiro, her anlaşmazlığın oyunla çözüldüğü bir dünyaya gider."
-    },
-    {
-      "id": "mushoku-tensei",
-      "ad": "Mushoku Tensei: Jobless Reincarnation",
-      "kapak": "https://image.tmdb.org/t/p/original/z4rvmhoqQiGMnwuBHY1QcH3OqUo.jpg",
-      "puan": 10,
+      "wallpaperlar": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 23
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 24
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 14
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
         }
       ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 10,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/ngnl-no-game-no-life-shiro-sora-anime-gif-17083390"
+    },
+    {
+      "ad": "Mushoku Tensei: Jobless Reincarnation",
+      "id": "mushoku-tensei",
+      "kapak": "https://image.tmdb.org/t/p/original/z4rvmhoqQiGMnwuBHY1QcH3OqUo.jpg",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/WqemSmdoajUIgFRxcUJrww/1200x675.jpg",
+      "banner_odagi": "",
+      "kisa_aciklama": "Rudeus, büyüyle dolu bir dünyada hayatına yeniden başlar.",
+      "vitrin_video": "",
+      "vitrin_gif": "https://media1.tenor.com/m/GPdGxMp4I-IAAAAd/mushoku-tensei.gif",
       "vitrin": true,
       "vitrin_sira": 7,
-      "vitrin_hareket_kaynagi": "https://tenor.com/view/mushoku-tensei-gif-19911826",
-      "vitrin_gif": "https://media1.tenor.com/m/GPdGxMp4I-IAAAAd/mushoku-tensei.gif",
-      "banner": "https://is1-ssl.mzstatic.com/image/thumb/WqemSmdoajUIgFRxcUJrww/1200x675.jpg",
-      "kisa_aciklama": "Rudeus, büyüyle dolu bir dünyada hayatına yeniden başlar."
-    },
-    {
-      "id": "solo-leveling",
-      "ad": "Solo Leveling",
-      "kapak": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/4PZRUEG7GFDZNJNWHF73ZDORTI.png",
-      "puan": 9,
+      "wallpaperlar": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 12
+          "bolum_sayisi": 23,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "2. Sezon",
-          "bolum_sayisi": 13
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 14,
+          "puan": null,
+          "ozel": false
         }
       ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 10,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/mushoku-tensei-gif-19911826"
+    },
+    {
+      "ad": "Solo Leveling",
+      "id": "solo-leveling",
+      "kapak": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/4PZRUEG7GFDZNJNWHF73ZDORTI.png",
+      "banner": "https://m.media-amazon.com/images/S/pv-target-images/867bffab6d19057576e4cbd402c2829b1178b127f6e73b2c3c2c967aefa473f0.png",
+      "banner_odagi": "",
+      "kisa_aciklama": "Sung Jinwoo, tek başına güçlenebildiği bir sistemle karşılaşır.",
+      "vitrin_video": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.gif",
       "vitrin": true,
       "vitrin_sira": 3,
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/solo-leveling-sololeveling-sungjinwoo-oslvSrWto7YdaJ8seR",
-      "vitrin_gif": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.gif",
-      "banner": "https://m.media-amazon.com/images/S/pv-target-images/867bffab6d19057576e4cbd402c2829b1178b127f6e73b2c3c2c967aefa473f0.png",
-      "kisa_aciklama": "Sung Jinwoo, tek başına güçlenebildiği bir sistemle karşılaşır.",
-      "vitrin_video": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.mp4"
-    },
-    {
-      "id": "naruto",
-      "ad": "Naruto",
-      "kapak": "https://m.media-amazon.com/images/M/MV5BZmQ5NGFiNWEtMmMyMC00MDdiLTg4YjktOGY5Yzc2MDUxMTE1XkEyXkFqcGdeQXVyNTA4NzY1MzY%40._V1_FMjpg_UX1000_.jpg",
-      "puan": 6,
+      "wallpaperlar": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 35
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "2. Sezon",
-          "bolum_sayisi": 48
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 48
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 48
-        },
-        {
-          "ad": "5. Sezon",
-          "bolum_sayisi": 41
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
         }
-      ]
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 9,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/solo-leveling-sololeveling-sungjinwoo-oslvSrWto7YdaJ8seR"
     },
     {
-      "id": "naruto-shippuden",
-      "ad": "Naruto: Shippuden",
-      "kapak": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p7842736_b_v8_ab.jpg",
-      "puan": 6,
+      "ad": "Naruto",
+      "id": "naruto",
+      "kapak": "https://m.media-amazon.com/images/M/MV5BZmQ5NGFiNWEtMmMyMC00MDdiLTg4YjktOGY5Yzc2MDUxMTE1XkEyXkFqcGdeQXVyNTA4NzY1MzY%40._V1_FMjpg_UX1000_.jpg",
+      "banner": "",
+      "banner_odagi": "",
+      "kisa_aciklama": "",
+      "vitrin_video": "",
+      "vitrin_gif": "",
+      "vitrin": false,
+      "vitrin_sira": null,
+      "wallpaperlar": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 32
+          "bolum_sayisi": 35,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "2. Sezon",
-          "bolum_sayisi": 21
+          "bolum_sayisi": 48,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "3. Sezon",
-          "bolum_sayisi": 18
+          "bolum_sayisi": 48,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "4. Sezon",
-          "bolum_sayisi": 17
+          "bolum_sayisi": 48,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "5. Sezon",
-          "bolum_sayisi": 24
+          "bolum_sayisi": 41,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 6,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Naruto: Shippuden",
+      "id": "naruto-shippuden",
+      "kapak": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p7842736_b_v8_ab.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYTdiYzdlYWQtMzliNy00NzE4LTk3NjQtMDllMmI3ZTk3MWQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "banner_odagi": "",
+      "kisa_aciklama": "Naruto, uzun bir eğitimin ardından Gizli Yaprak Köyü’ne döner.",
+      "vitrin_video": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.gif",
+      "vitrin": true,
+      "vitrin_sira": 5,
+      "wallpaperlar": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 32,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 21,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 18,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 17,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "5. Sezon",
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "6. Sezon",
-          "bolum_sayisi": 31
+          "bolum_sayisi": 31,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "7. Sezon",
-          "bolum_sayisi": 8
+          "bolum_sayisi": 8,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "8. Sezon",
-          "bolum_sayisi": 24
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "9. Sezon",
-          "bolum_sayisi": 21
+          "bolum_sayisi": 21,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "10. Sezon",
-          "bolum_sayisi": 25
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "11. Sezon",
-          "bolum_sayisi": 21
+          "bolum_sayisi": 21,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "12. Sezon",
-          "bolum_sayisi": 33
+          "bolum_sayisi": 33,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "13. Sezon",
-          "bolum_sayisi": 20
+          "bolum_sayisi": 20,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "14. Sezon",
-          "bolum_sayisi": 25
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "15. Sezon",
-          "bolum_sayisi": 28
+          "bolum_sayisi": 28,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "16. Sezon",
-          "bolum_sayisi": 13
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "17. Sezon",
-          "bolum_sayisi": 11
+          "bolum_sayisi": 11,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "18. Sezon",
-          "bolum_sayisi": 21
+          "bolum_sayisi": 21,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "19. Sezon",
-          "bolum_sayisi": 20
+          "bolum_sayisi": 20,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "20. Sezon",
-          "bolum_sayisi": 45
+          "bolum_sayisi": 45,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "21. Sezon",
-          "bolum_sayisi": 21
+          "bolum_sayisi": 21,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "22. Sezon",
-          "bolum_sayisi": 21
+          "bolum_sayisi": 21,
+          "puan": null,
+          "ozel": false
         }
       ],
-      "vitrin": true,
-      "vitrin_sira": 5,
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO",
-      "vitrin_video": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.gif",
-      "banner": "https://m.media-amazon.com/images/M/MV5BYTdiYzdlYWQtMzliNy00NzE4LTk3NjQtMDllMmI3ZTk3MWQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-      "kisa_aciklama": "Naruto, uzun bir eğitimin ardından Gizli Yaprak Köyü’ne döner."
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 7,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO"
     },
     {
-      "id": "tokyo-ghoul",
       "ad": "Tokyo Ghoul",
+      "id": "tokyo-ghoul",
       "kapak": "https://images.justwatch.com/poster/102012613/s718/tokyo-ghoul-2014.jpg",
-      "puan": 8,
+      "banner": "",
+      "banner_odagi": "",
+      "kisa_aciklama": "",
+      "vitrin_video": "",
+      "vitrin_gif": "",
+      "vitrin": false,
+      "vitrin_sira": null,
+      "wallpaperlar": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 12
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "2. Sezon · √A",
-          "bolum_sayisi": 12
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "3. Sezon · :re",
-          "bolum_sayisi": 24
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
         }
-      ]
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 8,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": []
     },
     {
-      "id": "sword-art-online",
       "ad": "Sword Art Online",
+      "id": "sword-art-online",
       "kapak": "https://image.tmdb.org/t/p/w500/xMybvQFv4XOwqRTgkmvIrclPhD4.jpg",
-      "puan": 8,
+      "banner": "",
+      "banner_odagi": "",
+      "kisa_aciklama": "",
+      "vitrin_video": "",
+      "vitrin_gif": "",
+      "vitrin": false,
+      "vitrin_sira": null,
+      "wallpaperlar": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 25
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "2. Sezon",
-          "bolum_sayisi": 24
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
         },
         {
           "ad": "3. Sezon · Alicization",
-          "bolum_sayisi": 47
-        }
-      ]
-    },
-    {
-      "id": "tensei-slime",
-      "ad": "That Time I Got Reincarnated as a Slime",
-      "kapak": "https://prcdn.freetls.fastly.net/release_image/1719/5521/1719-5521-c75d3e40d4326de660ef198148663253-1464x2073.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 24,
-          "puan": 8
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 24,
-          "puan": 5
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 24,
-          "puan": 5
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 24,
-          "puan": 5
-        }
-      ]
-    },
-    {
-      "id": "re-zero",
-      "ad": "Re:ZERO -Starting Life in Another World-",
-      "kapak": "https://image.tmdb.org/t/p/w500/aRwmcX36r1ZpR5Xq5mmFcpUDQ8J.jpg",
-      "puan": 10,
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 25
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 25
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 16
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 19
+          "bolum_sayisi": 47,
+          "puan": null,
+          "ozel": false
         }
       ],
-      "vitrin": true,
-      "vitrin_sira": 4,
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/crunchyroll-anime-emilia-rezero-oUiNHDuAilCZreysVH",
-      "vitrin_video": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.gif",
-      "banner": "https://image.tmdb.org/t/p/w1280/9yrr6ubLv7uaOeHv890mVe1HNGn.jpg",
-      "kisa_aciklama": "Subaru, kendini başka bir dünyada ve tekrarlanan bir yolculuğun içinde bulur."
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 8,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": []
     },
     {
-      "id": "akame-ga-kill",
-      "ad": "Akame ga Kill!",
-      "kapak": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/b6f82444-c32d-49d0-bde9-7cc4ea01210f/akamegakill-1040x1560.original.jpg",
-      "puan": 9,
+      "ad": "That Time I Got Reincarnated as a Slime",
+      "id": "tensei-slime",
+      "kapak": "https://prcdn.freetls.fastly.net/release_image/1719/5521/1719-5521-c75d3e40d4326de660ef198148663253-1464x2073.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "banner": "",
+      "banner_odagi": "",
+      "kisa_aciklama": "",
+      "vitrin_video": "",
+      "vitrin_gif": "",
+      "vitrin": false,
+      "vitrin_sira": null,
+      "wallpaperlar": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 24
-        }
-      ]
-    },
-    {
-      "id": "arifureta",
-      "ad": "Arifureta: From Commonplace to World's Strongest",
-      "kapak": "https://image.tmdb.org/t/p/w500/3Te6pYJNdh4YyWY1G7ANxNHpedi.jpg",
-      "puan": 6.5,
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 13
+          "bolum_sayisi": 24,
+          "puan": 8,
+          "ozel": false
         },
         {
           "ad": "2. Sezon",
-          "bolum_sayisi": 12
+          "bolum_sayisi": 24,
+          "puan": 5,
+          "ozel": false
         },
         {
           "ad": "3. Sezon",
-          "bolum_sayisi": 16
+          "bolum_sayisi": 24,
+          "puan": 5,
+          "ozel": false
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 24,
+          "puan": 5,
+          "ozel": false
         }
-      ]
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": null,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Re:ZERO -Starting Life in Another World-",
+      "id": "re-zero",
+      "kapak": "https://image.tmdb.org/t/p/w500/aRwmcX36r1ZpR5Xq5mmFcpUDQ8J.jpg",
+      "banner": "https://image.tmdb.org/t/p/w1280/9yrr6ubLv7uaOeHv890mVe1HNGn.jpg",
+      "banner_odagi": "",
+      "kisa_aciklama": "Subaru, kendini başka bir dünyada ve tekrarlanan bir yolculuğun içinde bulur.",
+      "vitrin_video": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.gif",
+      "vitrin": true,
+      "vitrin_sira": 4,
+      "wallpaperlar": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 19,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 10,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/crunchyroll-anime-emilia-rezero-oUiNHDuAilCZreysVH"
+    },
+    {
+      "ad": "Akame ga Kill!",
+      "id": "akame-ga-kill",
+      "kapak": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/b6f82444-c32d-49d0-bde9-7cc4ea01210f/akamegakill-1040x1560.original.jpg",
+      "banner": "",
+      "banner_odagi": "",
+      "kisa_aciklama": "",
+      "vitrin_video": "",
+      "vitrin_gif": "",
+      "vitrin": false,
+      "vitrin_sira": null,
+      "wallpaperlar": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 9,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Arifureta: From Commonplace to World's Strongest",
+      "id": "arifureta",
+      "kapak": "https://image.tmdb.org/t/p/w500/3Te6pYJNdh4YyWY1G7ANxNHpedi.jpg",
+      "banner": "",
+      "banner_odagi": "",
+      "kisa_aciklama": "",
+      "vitrin_video": "",
+      "vitrin_gif": "",
+      "vitrin": false,
+      "vitrin_sira": null,
+      "wallpaperlar": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 6.5,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": []
     }
   ]
 }
