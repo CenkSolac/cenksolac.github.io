@@ -126,7 +126,16 @@
       "vitrin_gif": "https://media1.tenor.com/m/5dprh004PB0AAAAd/ngnl-no-game-no-life.gif",
       "vitrin": true,
       "vitrin_sira": 6,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Sora ve Shiro · Gün batımı",
+          "gorsel": "https://images8.alphacoders.com/830/thumb-1920-830022.png"
+        },
+        {
+          "ad": "Sora ve Shiro",
+          "gorsel": "https://images5.alphacoders.com/863/863329.jpg"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -161,7 +170,16 @@
       "vitrin_gif": "https://media1.tenor.com/m/GPdGxMp4I-IAAAAd/mushoku-tensei.gif",
       "vitrin": true,
       "vitrin_sira": 7,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Vadide yolculuk",
+          "gorsel": "https://static.animecorner.me/2021/03/muushshooku-tenseeie.jpg"
+        },
+        {
+          "ad": "Roxy ve Rudeus",
+          "gorsel": "https://images6.alphacoders.com/140/1401538.jpg"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -208,7 +226,16 @@
       "vitrin_gif": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.gif",
       "vitrin": true,
       "vitrin_sira": 3,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "2. sezon tanıtım görseli",
+          "gorsel": "https://notjustanime.com/wp-content/uploads/2025/02/solo-leveling-season-2-key-visual-wide.png"
+        },
+        {
+          "ad": "Jinwoo’nun gücü",
+          "gorsel": "https://images4.alphacoders.com/138/thumb-1920-1389533.png"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -241,14 +268,23 @@
       "ad": "Naruto",
       "id": "naruto",
       "kapak": "https://m.media-amazon.com/images/M/MV5BZmQ5NGFiNWEtMmMyMC00MDdiLTg4YjktOGY5Yzc2MDUxMTE1XkEyXkFqcGdeQXVyNTA4NzY1MzY%40._V1_FMjpg_UX1000_.jpg",
-      "banner": "",
+      "banner": "https://m.media-amazon.com/images/M/MV5BZWZhODUxYmItYzcxYS00ZWJlLTg3YzUtMjM5MWI2NzZhNThmXkEyXkFqcGc%40._V1_.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
       "vitrin_video": "",
       "vitrin_gif": "",
       "vitrin": false,
       "vitrin_sira": null,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Takım 7",
+          "gorsel": "https://m.media-amazon.com/images/M/MV5BZWZhODUxYmItYzcxYS00ZWJlLTg3YzUtMjM5MWI2NzZhNThmXkEyXkFqcGc%40._V1_.jpg"
+        },
+        {
+          "ad": "Naruto, Sasuke ve Sakura",
+          "gorsel": "https://wallpaperbat.com/img/123414667-sakura-naruto-sasuke-5k-wallpaper.jpg"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -305,7 +341,16 @@
       "vitrin_gif": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.gif",
       "vitrin": true,
       "vitrin_sira": 5,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Naruto: Shippuden tanıtım görseli",
+          "gorsel": "https://is1-ssl.mzstatic.com/image/thumb/MMVAaQX_k05EcP6SFiN9fA/1200x675.jpg"
+        },
+        {
+          "ad": "Gizli Yaprak Köyü’nde gün batımı",
+          "gorsel": "https://m.media-amazon.com/images/M/MV5BYTdiYzdlYWQtMzliNy00NzE4LTk3NjQtMDllMmI3ZTk3MWQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -458,14 +503,23 @@
       "ad": "Tokyo Ghoul",
       "id": "tokyo-ghoul",
       "kapak": "https://images.justwatch.com/poster/102012613/s718/tokyo-ghoul-2014.jpg",
-      "banner": "",
-      "banner_odagi": "",
-      "kisa_aciklama": "",
-      "vitrin_video": "",
-      "vitrin_gif": "",
-      "vitrin": false,
-      "vitrin_sira": null,
-      "wallpaperlar": [],
+      "banner": "https://image.tmdb.org/t/p/original/xRNfpg7hGWC72FhEc6vkmc8N6Rw.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Ken Kaneki’nin hayatı, Tokyo’nun gizli dünyasıyla karşılaştığında değişir.",
+      "vitrin_video": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.mp4",
+      "vitrin_gif": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.gif",
+      "vitrin": true,
+      "vitrin_sira": 8,
+      "wallpaperlar": [
+        {
+          "ad": "Ken Kaneki",
+          "gorsel": "https://images.wallpapersden.com/image/download/ken-kaneki-tokyo-ghoul_a2dsammUmZqaraWkpJRnamtlrWZpaWU.jpg"
+        },
+        {
+          "ad": "Tokyo Ghoul karakterleri",
+          "gorsel": "https://image.tmdb.org/t/p/original/xRNfpg7hGWC72FhEc6vkmc8N6Rw.jpg"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -497,20 +551,30 @@
       "not": "",
       "not_spoiler": false,
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-tokyo-ghoul-kaneki-4EEV2sRFfQiPfoITqA"
     },
     {
       "ad": "Sword Art Online",
       "id": "sword-art-online",
       "kapak": "https://image.tmdb.org/t/p/w500/xMybvQFv4XOwqRTgkmvIrclPhD4.jpg",
-      "banner": "",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/SW_2-cU_nAO3pj-hc1WXyA/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
       "vitrin_video": "",
       "vitrin_gif": "",
       "vitrin": false,
       "vitrin_sira": null,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Sword Art Online tanıtım görseli",
+          "gorsel": "https://is1-ssl.mzstatic.com/image/thumb/SW_2-cU_nAO3pj-hc1WXyA/1200x675.jpg"
+        },
+        {
+          "ad": "Kirito ve Asuna",
+          "gorsel": "https://anihonetwallpaper.com/image/2015/12/25531_SwordArt_Online_PC.jpg"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -548,14 +612,23 @@
       "ad": "That Time I Got Reincarnated as a Slime",
       "id": "tensei-slime",
       "kapak": "https://prcdn.freetls.fastly.net/release_image/1719/5521/1719-5521-c75d3e40d4326de660ef198148663253-1464x2073.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-      "banner": "",
+      "banner": "https://static.deltiasgaming.com/2025/01/That-time-I-got-Reincarnated-as-a-Slime.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
       "vitrin_video": "",
       "vitrin_gif": "",
       "vitrin": false,
       "vitrin_sira": null,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Tempest’e tepeden bakış",
+          "gorsel": "https://static.deltiasgaming.com/2025/01/That-time-I-got-Reincarnated-as-a-Slime.jpg"
+        },
+        {
+          "ad": "Kiraz çiçekleri",
+          "gorsel": "https://cdn.imgchest.com/files/345xcrnpwg7.png"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -606,7 +679,16 @@
       "vitrin_gif": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.gif",
       "vitrin": true,
       "vitrin_sira": 4,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Re:ZERO tanıtım görseli",
+          "gorsel": "https://image.tmdb.org/t/p/w1280/9yrr6ubLv7uaOeHv890mVe1HNGn.jpg"
+        },
+        {
+          "ad": "Re:ZERO karakterleri",
+          "gorsel": "https://rogueshogunate.wordpress.com/wp-content/uploads/2020/07/illustration.png?w=1920"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -652,14 +734,23 @@
       "ad": "Akame ga Kill!",
       "id": "akame-ga-kill",
       "kapak": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/b6f82444-c32d-49d0-bde9-7cc4ea01210f/akamegakill-1040x1560.original.jpg",
-      "banner": "",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/jWt2HV6xgIFHtx3UwCvFaQ/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
       "vitrin_video": "",
       "vitrin_gif": "",
       "vitrin": false,
       "vitrin_sira": null,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Akame ga Kill! tanıtım görseli",
+          "gorsel": "https://is1-ssl.mzstatic.com/image/thumb/jWt2HV6xgIFHtx3UwCvFaQ/1200x675.jpg"
+        },
+        {
+          "ad": "Night Raid",
+          "gorsel": "https://images6.alphacoders.com/126/thumb-1920-1262863.jpg"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
@@ -685,14 +776,23 @@
       "ad": "Arifureta: From Commonplace to World's Strongest",
       "id": "arifureta",
       "kapak": "https://image.tmdb.org/t/p/w500/3Te6pYJNdh4YyWY1G7ANxNHpedi.jpg",
-      "banner": "",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/tVsGxvrCJmUq2WeuG56pTA/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
       "vitrin_video": "",
       "vitrin_gif": "",
       "vitrin": false,
       "vitrin_sira": null,
-      "wallpaperlar": [],
+      "wallpaperlar": [
+        {
+          "ad": "Arifureta tanıtım görseli",
+          "gorsel": "https://is1-ssl.mzstatic.com/image/thumb/tVsGxvrCJmUq2WeuG56pTA/1200x675.jpg"
+        },
+        {
+          "ad": "Ormandaki karşılaşma",
+          "gorsel": "https://cdn.wallpapersafari.com/76/3/9iVoaN.png"
+        }
+      ],
       "sezonlar": [
         {
           "ad": "1. Sezon",
