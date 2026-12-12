@@ -12,30 +12,49 @@
   }
 }
 
-@media (min-width: 761px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .webtoon-arsiv .anime-vitrin-hareket-acik .anime-vitrin-etkin:not(:has(.anime-vitrin-hazir)) > img:not(.anime-vitrin-hareket) {
-    animation: webtoon-kamera 14s ease-in-out infinite alternate;
-  }
+.webtoon-arsiv .anime-vitrin-kart .anime-banner-gorsel,
+[data-webtoon] .anime-seri-banner .anime-banner-gorsel {
+  animation: none;
+}
 
-  .webtoon-arsiv .anime-vitrin-hareket-acik [data-webtoon-yagmur].anime-vitrin-etkin::after {
-    position: absolute;
-    z-index: 1;
-    inset: 0;
-    content: "";
-    pointer-events: none;
-    background: repeating-linear-gradient(112deg, transparent 0 23px, #c9e9ff70 24px, transparent 25px 51px);
-    background-size: 190px 150px;
-    mask-image: linear-gradient(90deg, transparent, #000 72%);
-    opacity: .13;
-    animation: webtoon-yagmur .8s linear infinite;
+.webtoon-banner-tam,
+.webtoon-banner-portre {
+  background: radial-gradient(ellipse at 80% 20%, #243247, #101521 60%, #0d101a 100%);
+}
+
+.webtoon-banner-tam .anime-banner-gorsel,
+.webtoon-banner-portre .anime-banner-gorsel {
+  object-fit: contain;
+}
+
+.webtoon-banner-portre .anime-banner-gorsel {
+  left: auto;
+  width: 57%;
+  margin-left: auto;
+  object-position: right center;
+}
+
+.webtoon-banner-portre::before,
+.webtoon-banner-portre .seri-sahne::after {
+  background: linear-gradient(90deg, #111623 7%, #111623e8 30%, #11162300 69%),
+    linear-gradient(0deg, #0d101bd9, #0d101b00 53%);
+}
+
+@media (min-width: 761px) {
+  .webtoon-banner-portre .anime-vitrin-yazi h2,
+  .webtoon-banner-portre .seri-banner-yazi h1 {
+    max-width: min(12em, 59%);
   }
 }
 
-@keyframes webtoon-kamera {
-  from { transform: scale(1); }
-  to { transform: scale(1.075); }
-}
+@media (max-width: 760px) {
+  .webtoon-banner-portre .anime-banner-gorsel {
+    width: 74%;
+  }
 
-@keyframes webtoon-yagmur {
-  to { background-position: -190px 150px; }
+  .webtoon-banner-portre::before,
+  .webtoon-banner-portre .seri-sahne::after {
+    background: linear-gradient(90deg, #111623e8, #11162320 76%),
+      linear-gradient(0deg, #0d101bec, #0d101b00 70%);
+  }
 }

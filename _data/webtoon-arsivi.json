@@ -6,7 +6,7 @@
       "puan": 10,
       "bolum_sayisi": 14,
       "kapak": "https://otl.moe/media/cyberpunk-chivalry/cover-8d0bba37.webp",
-      "banner": "https://wallpapers.com/images/hd/neon-purple-4k-5mw04xoldgms9p3s.jpg",
+      "banner": "https://cdn.pixabay.com/video/2025/03/26/267761_tiny.jpg",
       "banner_odagi": "orta",
       "okuma_adresi": "https://comic.naver.com/webtoon/list?tab=fri&titleId=855498",
       "okuma_dili": "Korece",
@@ -17,7 +17,9 @@
       "durum": "",
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://pixabay.com/videos/anime-cyberpunk-futuristic-267761/",
+      "vitrin_video": "https://cdn.pixabay.com/video/2025/03/26/267761_tiny.mp4"
     },
     {
       "ad": "Space Marines Now Have a Status Window",
@@ -36,7 +38,8 @@
       "durum": "",
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "banner_yerlesimi": "portre"
     },
     {
       "ad": "The Forgotten Field",
@@ -44,7 +47,7 @@
       "puan": 10,
       "bolum_sayisi": 44,
       "kapak": "https://valirscans.org/uploads/series/2026/05/cover-2342113421427a7a10a651745e155d05.webp",
-      "banner": "https://storage.googleapis.com/assets.anime.foundation/featured/suji-kim-forgotten-meadows-webtoon-adaptation-2026/suji-kim-forgotten-meadows-webtoon-adaptation-2026-seo.webp?v2",
+      "banner": "https://valirscans.org/uploads/series/2026/05/cover-2342113421427a7a10a651745e155d05.webp",
       "banner_odagi": "orta",
       "okuma_adresi": "https://page.kakao.com/content/69141031",
       "okuma_dili": "Korece",
@@ -55,7 +58,8 @@
       "durum": "",
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "banner_yerlesimi": "portre"
     },
     {
       "ad": "I Became the Patron of Villains",
@@ -112,7 +116,8 @@
       "durum": "",
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "banner_yerlesimi": "sigdir"
     }
   ]
 }

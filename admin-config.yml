@@ -176,6 +176,7 @@ collections:
               - {label: Geniş banner, name: banner, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/webtoon, public_folder: /arsiv-gorselleri/webtoon}
               - {label: Banner kırpma odağı, name: banner_odagi, widget: select, required: false, options: [{label: Orta, value: orta}, {label: Sol, value: sol}, {label: Sağ, value: sag}, {label: Üst, value: ust}, {label: Alt, value: alt}]}
               - {label: Kısa açıklama, name: kisa_aciklama, widget: text, required: false}
+              - {label: Banner yerleşimi, name: banner_yerlesimi, widget: select, required: false, options: [{label: Alanı doldur, value: doldur}, {label: Görseli sığdır, value: sigdir}, {label: Portreyi sağa yerleştir, value: portre}]}
               - {label: Resmî okuma bağlantısı, name: okuma_adresi, widget: string, required: false, pattern: ["^https://[^ ]+$", "HTTPS ile başlayan yayıncı bağlantısı gir."]}
               - {label: Okuma bağlantısının dili, name: okuma_dili, widget: string, required: false}
               - {label: Favorim sırasında göster, name: favorim, widget: boolean, default: false, required: false}

@@ -10,7 +10,7 @@
   {% capture video %}{% include anime-gorsel-url.html url=anime.vitrin_video %}{% endcapture %}
   {% capture gif %}{% include anime-gorsel-url.html url=anime.vitrin_gif %}{% endcapture %}
   {% capture sayfa %}{% include anime-seri-adres.html anime=anime webtoon=include.webtoon %}{% endcapture %}
-      <article class="anime-vitrin-kart{% if forloop.first %} anime-vitrin-etkin{% endif %}" aria-labelledby="anime-vitrin-ad-{{ forloop.index }}"{% if include.webtoon and anime.id == 'cyberpunk-chivalry' %} data-webtoon-yagmur{% endif %}>
+      <article class="anime-vitrin-kart{% if forloop.first %} anime-vitrin-etkin{% endif %}{% if include.webtoon %}{% case anime.banner_yerlesimi %}{% when 'portre' %} webtoon-banner-portre{% when 'sigdir' %} webtoon-banner-tam{% endcase %}{% endif %}" aria-labelledby="anime-vitrin-ad-{{ forloop.index }}">
   {% if gorsel != '' %}
         <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" src="{{ gorsel | strip }}" width="1600" height="900" alt="" decoding="async"{% unless forloop.first %} loading="lazy"{% else %} fetchpriority="high"{% endunless %}>
   {% endif %}

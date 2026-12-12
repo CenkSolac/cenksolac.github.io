@@ -4,7 +4,7 @@
 {% if banner == '' %}{% assign banner = kapak %}{% endif %}
 {% if include.webtoon %}{% capture okuma_adresi %}{% include anime-gorsel-url.html url=anime.okuma_adresi %}{% endcapture %}{% endif %}
 <div class="seri-icerik" data-kayit="{{ anime | jsonify | escape }}">
-  <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}" aria-labelledby="seri-baslik">
+  <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}{% if include.webtoon %}{% case anime.banner_yerlesimi %}{% when 'portre' %} webtoon-banner-portre{% when 'sigdir' %} webtoon-banner-tam{% endcase %}{% endif %}" aria-labelledby="seri-baslik">
 {% if banner != '' %}
     <div class="seri-sahne">
       <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" src="{{ banner | strip }}" width="1600" height="900" alt="" decoding="async" fetchpriority="high">
