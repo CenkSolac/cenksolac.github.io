@@ -37,6 +37,7 @@
 </header>
 <main class="arsiv anime-arsiv">
   <h1 class="anime-arsiv-baslik">Anime Arşivim</h1>
+  <a class="btn" href="/arsivlerim"><span aria-hidden="true">←</span> Arşivlerime dön</a>
   {% include anime-vitrin.html %}
   {% include anime-favori.html %}
 {% assign animeler = site.data['anime-arsivi'].animeler | sort_natural: "ad" %}
