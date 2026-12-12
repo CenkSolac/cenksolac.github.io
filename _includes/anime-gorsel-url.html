@@ -1,7 +1,7 @@
-{%- assign gorsel = include.url | default: '' | strip -%}
-{%- assign kok = gorsel | slice: 0, 1 -%}
-{%- assign cift = gorsel | slice: 0, 2 -%}
-{%- assign https = gorsel | slice: 0, 8 -%}
-{%- if https == 'https://' -%}{{ gorsel | escape }}
-{%- elsif kok == '/' and cift != '//' -%}{{ gorsel | escape }}
+{%- assign arsiv_medya_adresi = include.url | default: '' | strip -%}
+{%- assign kok = arsiv_medya_adresi | slice: 0, 1 -%}
+{%- assign cift = arsiv_medya_adresi | slice: 0, 2 -%}
+{%- assign https = arsiv_medya_adresi | slice: 0, 8 -%}
+{%- if https == 'https://' -%}{{ arsiv_medya_adresi | escape }}
+{%- elsif kok == '/' and cift != '//' -%}{{ arsiv_medya_adresi | escape }}
 {%- endif -%}
