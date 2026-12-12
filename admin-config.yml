@@ -42,7 +42,6 @@ collections:
         label: Anime Arşivim
         file: _data/anime-arsivi.json
         format: json
-        description: "Anime ekle, izlediğin bölümleri ve kaldığın yeri güncelle. Buraya yazılan notlar ve replikler herkese açıktır. Spoiler işareti, ziyaretçi açana kadar metni gizler."
         fields:
           - name: animeler
             label: Animeler
@@ -52,6 +51,7 @@ collections:
             collapsed: true
             summary: "{{fields.ad}}"
             thumbnail: kapak
+            hint: "Anime ekle, izlediğin bölümleri ve kaldığın yeri güncelle. Buraya yazılan notlar ve replikler herkese açıktır. Spoiler işareti, ziyaretçi açana kadar metni gizler."
             fields:
               - {label: Anime adı, name: ad, widget: string}
               - {label: Kapak, name: kapak, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
@@ -109,7 +109,6 @@ collections:
         label: Minecraft Modlarım
         file: _data/minecraft-arsivi.json
         format: json
-        description: "Sitedeki mod, shader ve kütüphane kartlarını ekle, düzenle veya sırala."
         fields:
           - name: kartlar
             label: Mod, shader ve kütüphane kartları
@@ -119,9 +118,10 @@ collections:
             collapsed: true
             summary: "{{fields.ad}} · {{fields.surum}}"
             thumbnail: gorsel
+            hint: "Sitedeki mod, shader ve kütüphane kartlarını ekle, düzenle veya sırala."
             fields:
               - {label: Ad, name: ad, widget: string}
-              - {label: Kart kimliği, name: id, widget: hidden, required: false}
+              - {label: Kart kimliği, name: id, widget: hidden}
               - label: Kategori
                 name: kategori
                 widget: select
