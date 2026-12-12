@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="/style.css?v=4">
 <link rel="stylesheet" href="/arsiv.css">
 <link rel="stylesheet" href="/anime-arsivim.css">
+<link rel="stylesheet" href="/anime-banner.css">
 <link rel="preload" href="/fonts/outfit.woff" as="font" type="font/woff" crossorigin>
 <link rel="canonical" href="https://cenksolac.com/anime-arsivim">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
@@ -26,15 +27,17 @@
 <script src="/dil.js"></script>
 <script src="/arkaplan.js"></script>
 <script src="/anime-arsivim.js" defer></script>
+<script src="/anime-vitrin.js" defer></script>
 </head>
 <body>
 <header class="ust">
   <a class="marka" href="/">CenkSolac</a>
   <nav><a href="/novel">Novel</a><a href="/canliyayin">Canlı yayın</a><a href="/mobpazari">Mob Pazarı</a><a href="/gunluk">Günlük</a><a href="/minecraft">Minecraft</a><a href="/arsivlerim" aria-current="location">Arşivlerim</a></nav>
 </header>
-<main class="arsiv">
+<main class="arsiv anime-arsiv">
   <a class="arsiv-geri" href="/arsivlerim">Arşivlerime dön</a>
   <h1>Anime Arşivim</h1>
+  {% include anime-vitrin.html %}
 {% assign animeler = site.data['anime-arsivi'].animeler | sort_natural: "ad" %}
 {% if animeler.size > 0 %}
   <div class="arsiv-filtreler anime-filtreler" role="group" aria-label="Anime arşivini filtrele" hidden>

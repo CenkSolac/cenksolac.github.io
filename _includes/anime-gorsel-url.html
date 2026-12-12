@@ -1,0 +1,7 @@
+{%- assign gorsel = include.url | default: '' | strip -%}
+{%- assign kok = gorsel | slice: 0, 1 -%}
+{%- assign cift = gorsel | slice: 0, 2 -%}
+{%- assign https = gorsel | slice: 0, 8 -%}
+{%- if https == 'https://' -%}{{ gorsel | escape }}
+{%- elsif kok == '/' and cift != '//' -%}{{ gorsel | escape }}
+{%- endif -%}

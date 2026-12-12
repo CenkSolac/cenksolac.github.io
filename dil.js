@@ -35,6 +35,16 @@
   var AY={"Ocak":"January","Şubat":"February","Mart":"March","Nisan":"April","Mayıs":"May","Haziran":"June","Temmuz":"July","Ağustos":"August","Eylül":"September","Ekim":"October","Kasım":"November","Aralık":"December"};
   var SOZ={
     // arşivler
+    "Öne çıkan animeler":"Featured anime",
+    "Seriyi aç":"Open series",
+    "Önceki anime":"Previous anime",
+    "Sonraki anime":"Next anime",
+    "Otomatik geçişi durdur":"Pause autoplay",
+    "Otomatik geçişi başlat":"Resume autoplay",
+    "İzleme durumum":"My watch status",
+    "Seri bulunamadı.":"Series not found.",
+    "Henüz bölüm eklenmedi.":"No episodes have been added yet.",
+    "Wallpaper galerisi":"Wallpaper gallery",
     "Bölümleri aç":"Open episodes",
     "Bölümlere git":"Go to episodes",
     "Bölüm listesi":"Episode list",

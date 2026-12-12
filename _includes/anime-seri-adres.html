@@ -1,0 +1,4 @@
+{%- assign seri_id = include.anime.id | default: include.anime.ad | slugify -%}
+{%- if seri_id == 'attack-on-titan' -%}/anime/attack-on-titan/
+{%- else -%}/anime/seri/?seri={{ seri_id | uri_escape }}
+{%- endif -%}

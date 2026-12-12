@@ -1,0 +1,36 @@
+{% assign vitrin = site.data['anime-arsivi'].animeler | where: 'vitrin', true | sort: 'vitrin_sira', 'last' %}
+{% if vitrin.size > 0 %}
+  <section class="anime-vitrin" aria-label="Öne çıkan animeler">
+    <div class="anime-vitrin-yol" tabindex="0">
+{% for anime in vitrin %}
+  {% capture gorsel %}{% include anime-gorsel-url.html url=anime.banner %}{% endcapture %}
+  {% if gorsel == '' %}{% capture gorsel %}{% include anime-gorsel-url.html url=anime.kapak %}{% endcapture %}{% endif %}
+  {% capture sayfa %}{% include anime-seri-adres.html anime=anime %}{% endcapture %}
+      <article class="anime-vitrin-kart{% if forloop.first %} anime-vitrin-etkin{% endif %}" aria-labelledby="anime-vitrin-ad-{{ forloop.index }}">
+  {% if gorsel != '' %}
+        <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" src="{{ gorsel | strip }}" width="1600" height="900" alt="" decoding="async"{% unless forloop.first %} loading="lazy"{% else %} fetchpriority="high"{% endunless %}>
+  {% endif %}
+        <div class="anime-vitrin-yazi">
+          <h2 id="anime-vitrin-ad-{{ forloop.index }}" data-dil-yok>{{ anime.ad | escape }}</h2>
+  {% if anime.kisa_aciklama and anime.kisa_aciklama != '' %}
+          <p data-dil-yok>{{ anime.kisa_aciklama | escape }}</p>
+  {% endif %}
+          <a class="anime-banner-dugme" href="{{ sayfa | strip | escape }}">Seriyi aç</a>
+        </div>
+      </article>
+{% endfor %}
+    </div>
+{% if vitrin.size > 1 %}
+    <div class="anime-vitrin-kontroller" hidden>
+      <button type="button" data-vitrin="geri" aria-label="Önceki anime">←</button>
+      <div class="anime-vitrin-noktalar">
+        {% for anime in vitrin %}
+        <button type="button" data-vitrin-sira="{{ forloop.index0 }}" aria-label="{{ anime.ad | escape }}"{% if forloop.first %} aria-current="true"{% endif %}><span></span></button>
+        {% endfor %}
+      </div>
+      <button type="button" data-vitrin="ileri" aria-label="Sonraki anime">→</button>
+      <button type="button" data-vitrin="duraklat" aria-label="Otomatik geçişi durdur" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+    </div>
+{% endif %}
+  </section>
+{% endif %}

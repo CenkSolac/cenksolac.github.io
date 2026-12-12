@@ -13,7 +13,29 @@
       "not": "",
       "not_spoiler": false,
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "id": "code-geass",
+      "banner": "https://is1-ssl.mzstatic.com/image/thumb/Y-ZVmd9jnrcux61GOcIi8A/1200x675.jpg",
+      "banner_odagi": "orta",
+      "vitrin": true,
+      "vitrin_sira": 2,
+      "kisa_aciklama": "Lelouch’un gizemli bir güçle başlayan başkaldırısı.",
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25
+        },
+        {
+          "ad": "R2",
+          "bolum_sayisi": 25
+        }
+      ],
+      "wallpaperlar": [
+        {
+          "gorsel": "https://images7.alphacoders.com/846/thumb-1920-846276.jpg",
+          "ad": "Code Geass"
+        }
+      ]
     },
     {
       "ad": "Attack on Titan",
@@ -29,7 +51,45 @@
       "not_spoiler": false,
       "bolumler": [],
       "replikler": [],
-      "id": "attack-on-titan"
+      "id": "attack-on-titan",
+      "banner": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
+      "banner_odagi": "orta",
+      "vitrin": true,
+      "vitrin_sira": 1,
+      "kisa_aciklama": "Duvarların ardında başlayan bir hayatta kalma hikâyesi.",
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 22
+        },
+        {
+          "ad": "Final Sezonu",
+          "bolum_sayisi": 28
+        },
+        {
+          "ad": "Final özel bölümleri",
+          "bolum_sayisi": 2,
+          "ozel": true
+        }
+      ],
+      "wallpaperlar": [
+        {
+          "gorsel": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
+          "ad": "Surların içindeki şehir"
+        },
+        {
+          "gorsel": "https://m.media-amazon.com/images/M/MV5BOWRhNzNkNTMtOTA3NS00OTEzLWE4NTYtMzE4MzI2NGUwNDFiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "ad": "Shiganshina"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} | CenkSolac</title>
+<meta name="theme-color" content="#141211">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/anime-banner.css">
+<link rel="stylesheet" href="/anime-seri.css">
+<script src="/bakim.js"></script>
+<script src="/dil.js"></script>
+<script src="/anime-seri.js" defer></script>
+</head>
+<body class="seri-sayfa">
+<header class="ust seri-ust">
+  <a class="marka" href="/">CenkSolac</a>
+  <a class="seri-geri" href="/anime-arsivim"><span aria-hidden="true">←</span> <span>Anime Arşivim</span></a>
+</header>
+<main class="seri-ana">
+{% if page.seri %}
+  {% assign anime = site.data['anime-arsivi'].animeler | where: 'id', page.seri | first %}
+  {% if anime %}{% include anime-seri-icerik.html anime=anime %}{% endif %}
+{% else %}
+  {% for anime in site.data['anime-arsivi'].animeler %}
+    {% assign seri_id = anime.id | default: anime.ad | slugify %}
+    <template data-seri="{{ seri_id | escape }}">
+      {% include anime-seri-icerik.html anime=anime %}
+    </template>
+  {% endfor %}
+{% endif %}
+  <p class="seri-bulunamadi" hidden>Seri bulunamadı.</p>
+</main>
+</body>
+</html>

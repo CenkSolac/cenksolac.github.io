@@ -54,9 +54,50 @@ collections:
             hint: "Anime ekle, izlediğin bölümleri ve kaldığın yeri güncelle. Buraya yazılan notlar ve replikler herkese açıktır. Spoiler işareti, ziyaretçi açana kadar metni gizler."
             fields:
               - {label: Anime adı, name: ad, widget: string}
-              - {label: Anime kimliği, name: id, widget: hidden}
+              - {label: Seri adres kodu, name: id, widget: string, required: false, pattern: ["^[a-z0-9-]+$", "Sadece küçük harf, rakam ve tire kullan."], hint: "Boş kalırsa anime adından oluşturulur. Aynı adlı serileri ayırmak için farklı kodlar gir."}
               - {label: Kapak, name: kapak, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
-              - {label: Kapak kaynağı, name: kapak_kaynagi, widget: string, required: false, pattern: ["^https://[^\\s]+$", "Geçerli bir HTTPS bağlantısı gir."]}
+
+              - {label: Geniş banner, name: banner, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
+              - {label: Banner kırpma odağı, name: banner_odagi, widget: select, required: false, options: [{label: Orta, value: orta}, {label: Sol, value: sol}, {label: Sağ, value: sag}, {label: Üst, value: ust}, {label: Alt, value: alt}]}
+              - {label: Kısa açıklama, name: kisa_aciklama, widget: text, required: false}
+              - {label: Vitrinde göster, name: vitrin, widget: boolean, default: false, required: false}
+              - {label: Vitrin sırası, name: vitrin_sira, widget: number, value_type: int, min: 1, required: false}
+              - label: Wallpaper galerisi
+                name: wallpaperlar
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: wallpaper
+                summary: "{{fields.ad}}"
+                thumbnail: gorsel
+                fields:
+                  - {label: Görsel, name: gorsel, widget: image, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
+                  - {label: Görsel adı, name: ad, widget: string, required: false}
+              - label: Sezonlar
+                name: sezonlar
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: sezon
+                summary: "{{fields.ad}} · {{fields.bolum_sayisi}} bölüm"
+                hint: "Sezonları izleme sırasına göre ekle. Bölüm listesi sayıdan otomatik oluşturulur. Özel bölümler ayrı bir grup olabilir."
+                fields:
+                  - {label: Sezon adı, name: ad, widget: string}
+                  - {label: Bölüm sayısı, name: bolum_sayisi, widget: number, value_type: int, min: 1}
+                  - {label: Özel bölümler, name: ozel, widget: boolean, default: false, required: false}
+              - {label: Bu bölüme kadar izlendi, name: izlendi_son, widget: number, value_type: int, min: 1, required: false, hint: "Arka arkaya izlediğin son bölümün seri numarasını gir. Örnek 29, ilk 29 bölümü izlendi işaretler."}
+              - label: Toplu bölüm durumları
+                name: durum_araliklari
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: aralık
+                summary: "{{fields.baslangic}}–{{fields.bitis}} · {{fields.durum}}"
+                hint: "Başlangıç ve bitişte seri numarasını kullan. Tek bölümde seçtiğin durum, toplu işaretin önüne geçer."
+                fields:
+                  - {label: İlk bölüm, name: baslangic, widget: number, value_type: int, min: 1}
+                  - {label: Son bölüm, name: bitis, widget: number, value_type: int, min: 1}
+                  - {label: Durum, name: durum, widget: select, options: [{label: İzleyeceğim, value: izleyecegim}, {label: İzliyorum, value: izliyorum}, {label: İzlendi, value: izlendi}]}
               - label: İzleme durumu
                 name: durum
                 widget: select
@@ -69,7 +110,7 @@ collections:
               - label: Kaldığım yer
                 name: ilerleme
                 widget: object
-                hint: "Attack on Titan için sezon seçtiğinde sezon içindeki bölüm numarasını gir. Seri numarası kullanıyorsan sezonu boş bırak. Final özel bölümlerini sezonu boş bırakarak 88 ve 89 ile işaretle."
+                hint: "Sezon seçtiğinde sezon içi bölüm numarasını gir. Seri numarası kullanıyorsan sezonu boş bırak."
                 required: false
                 collapsed: true
                 fields:
@@ -81,10 +122,10 @@ collections:
               - {label: Beğendiklerim spoiler içeriyor, name: begendiklerim_spoiler, widget: boolean, default: false, required: false}
               - {label: Genel notum, name: not, widget: text, required: false}
               - {label: Genel notum spoiler içeriyor, name: not_spoiler, widget: boolean, default: false, required: false}
-              - label: İzlediğim bölümler
+              - label: Bölüm durumları ve notlar
                 name: bolumler
                 widget: list
-                hint: "Attack on Titan'da sezon seçerek sezon içi bölüm numarasını, sezonu boş bırakarak seri numarasını kullan. Final özel bölümleri için sezonu boş bırak ve 88 veya 89 gir."
+                hint: "Sezon seçerek sezon içi bölüm numarasını, sezonu boş bırakarak seri numarasını kullan. Burada seçilen durum toplu işaretin önüne geçer."
                 required: false
                 collapsed: true
                 label_singular: bölüm
@@ -92,13 +133,14 @@ collections:
                 fields:
                   - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
                   - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1}
+                  - {label: Bölüm durumu, name: durum, widget: select, options: [{label: İzleyeceğim, value: izleyecegim}, {label: İzliyorum, value: izliyorum}, {label: İzlendi, value: izlendi}], required: false}
                   - {label: Bölüm adı, name: baslik, widget: string, required: false}
                   - {label: Bölüm notum, name: not, widget: text, required: false}
                   - {label: Bölüm adı ve not spoiler içeriyor, name: spoiler, widget: boolean, default: false, required: false}
               - label: Sevdiğim replikler
                 name: replikler
                 widget: list
-                hint: "Attack on Titan'da sezon seçerek sezon içi bölüm numarasını, sezonu boş bırakarak seri numarasını kullan."
+                hint: "Sezon seçerek sezon içi bölüm numarasını, sezonu boş bırakarak seri numarasını kullan."
                 required: false
                 collapsed: true
                 label_singular: replik

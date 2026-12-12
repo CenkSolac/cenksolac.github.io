@@ -1,134 +1,24 @@
+{% capture seri_adres %}{% include anime-seri-adres.html anime=include.anime %}{% endcapture %}
+{% capture kapak %}{% include anime-gorsel-url.html url=include.anime.kapak %}{% endcapture %}
 {% assign anime = include.anime %}
 {% assign sira = include.sira %}
-{% assign kapak = anime.kapak | default: '' %}
-{% assign kapak_baslangic = kapak | slice: 0, 8 %}
-{% assign kapak_yerel = kapak | slice: 0, 1 %}
-{% assign kapak_cift_egrik = kapak | slice: 0, 2 %}
-{% if kapak_baslangic != 'https://' %}
-  {% if kapak_yerel != '/' or kapak_cift_egrik == '//' %}
-    {% assign kapak = '' %}
-  {% endif %}
-{% endif %}
-{% assign son_izleme = '' %}
+{% assign tarih = "" %}
 {% if anime.son_izleme and anime.son_izleme != '' %}
-  {% assign son_izleme = anime.son_izleme | date: "%Y-%m-%d" %}
+  {% assign tarih = anime.son_izleme | date: "%Y-%m-%d" %}
 {% endif %}
-{% assign puan = '' %}
-{% if anime.puan != nil and anime.puan != '' %}
-  {% assign puan = anime.puan %}
-{% endif %}
-{% assign begendiklerim = anime.begendiklerim | default: '' | strip %}
-{% assign genel_not = anime.not | default: '' | strip %}
-    <article class="anime-kart" aria-labelledby="anime-ad-{{ sira }}" data-durum="{{ anime.durum | escape }}" data-puan="{{ puan | escape }}" data-son-izleme="{{ son_izleme | escape }}">
-{% if anime.id == 'attack-on-titan' %}
-      <a class="anime-ozet anime-ozet-baglanti{% if kapak != '' %} anime-ozet-kapakli{% endif %}" href="/anime/attack-on-titan/" aria-labelledby="anime-ad-{{ sira }} anime-ac-{{ sira }}">
-{% else %}
-      <div class="anime-ozet{% if kapak != '' %} anime-ozet-kapakli{% endif %}">
-{% endif %}
-{% if kapak != '' %}
-        <img class="anime-kapak" src="{{ kapak | escape }}" width="400" height="600" alt="" loading="lazy" decoding="async">
-{% endif %}
+    <article class="anime-kart" data-durum="{{ anime.durum | escape }}" data-puan="{{ anime.puan | escape }}" data-son-izleme="{{ tarih | escape }}">
+      <a href="{{ seri_adres | strip | escape }}" aria-labelledby="anime-ad-{{ sira }}">
+        {% if kapak != '' %}<img class="anime-kapak" src="{{ kapak | strip }}" width="300" height="450" loading="lazy" decoding="async" alt="">{% endif %}
         <div class="anime-kimlik">
           <h2 id="anime-ad-{{ sira }}" data-dil-yok>{{ anime.ad | escape }}</h2>
           <div class="anime-etiketler">
-{% case anime.durum %}
-  {% when 'izliyorum' %}
-            <span class="anime-durum">İzliyorum</span>
-  {% when 'bitirdim' %}
-            <span class="anime-durum">Bitirdim</span>
-  {% when 'izleyecegim' %}
-            <span class="anime-durum">İzleyeceğim</span>
-{% endcase %}
-{% if puan != '' %}
-            <span class="anime-puan"><span>Puanım</span> <strong>{{ puan | escape }}/10</strong></span>
-{% endif %}
+            {% case anime.durum %}
+              {% when 'izliyorum' %}<span>İzliyorum</span>
+              {% when 'bitirdim' %}<span>Bitirdim</span>
+              {% when 'izleyecegim' %}<span>İzleyeceğim</span>
+            {% endcase %}
+            {% if anime.puan != nil and anime.puan != '' %}<strong>{{ anime.puan | escape }}/10</strong>{% endif %}
           </div>
-{% assign ilerleme_zamani = anime.ilerleme.zaman | default: '' | strip %}
-{% if anime.ilerleme.sezon or anime.ilerleme.bolum or ilerleme_zamani != '' %}
-          <div class="anime-ilerleme">
-            <h3>Kaldığım yer</h3>
-            <ul class="anime-konum">
-{% if anime.ilerleme.sezon %}
-              <li><span>Sezon</span> {{ anime.ilerleme.sezon | escape }}</li>
-{% endif %}
-{% if anime.ilerleme.bolum %}
-              <li><span>Bölüm</span> {{ anime.ilerleme.bolum | escape }}</li>
-{% endif %}
-{% if ilerleme_zamani != '' %}
-              <li>{{ ilerleme_zamani | escape }}</li>
-{% endif %}
-            </ul>
-          </div>
-{% endif %}
-{% if son_izleme != '' %}
-          <p class="anime-tarih"><span>Son izleme</span> <time datetime="{{ son_izleme | escape }}">{{ anime.son_izleme | date: "%d.%m.%Y" }}</time></p>
-{% endif %}
-{% if anime.id == 'attack-on-titan' %}
-          <span class="anime-bolum-baglanti" id="anime-ac-{{ sira }}">Bölümleri aç <span aria-hidden="true">→</span></span>
-{% endif %}
         </div>
-{% if anime.id == 'attack-on-titan' %}
       </a>
-{% else %}
-      </div>
-{% if begendiklerim != '' or genel_not != '' or anime.bolumler.size > 0 or anime.replikler.size > 0 %}
-      <details class="anime-ayrinti">
-        <summary>İzleme notları ve replikler</summary>
-        <div class="anime-ayrinti-icerik">
-{% assign not_alanlari = "begendiklerim,not" | split: "," %}
-{% for alan in not_alanlari %}
-  {% assign metin = anime[alan] | default: '' | strip %}
-  {% if metin != '' %}
-    {% assign spoiler_alani = alan | append: "_spoiler" %}
-          <section class="anime-notlar">
-            {% if alan == 'begendiklerim' %}<h3>Neleri beğendim</h3>{% else %}<h3>Genel notum</h3>{% endif %}
-            {% if anime[spoiler_alani] %}<details class="anime-spoiler"><summary>Spoileri göster</summary>{% endif %}
-            <p class="anime-metin" data-dil-yok>{{ metin | escape }}</p>
-            {% if anime[spoiler_alani] %}</details>{% endif %}
-          </section>
-  {% endif %}
-{% endfor %}
-{% if anime.bolumler.size > 0 %}
-          <section class="anime-notlar">
-            <h3>İzlediğim bölümler</h3>
-            <ul class="anime-kayitlar">
-{% for bolum in anime.bolumler %}
-              <li>
-                <p class="anime-kayit-baslik">
-                  {% if bolum.sezon %}<span>Sezon</span> {{ bolum.sezon | escape }} · {% endif %}<span>Bölüm</span> {{ bolum.bolum | escape }}
-                </p>
-                {% if bolum.spoiler %}<details class="anime-spoiler"><summary>Spoileri göster</summary>{% endif %}
-                {% if bolum.baslik and bolum.baslik != '' %}<p data-dil-yok>{{ bolum.baslik | escape }}</p>{% endif %}
-                {% if bolum.not and bolum.not != '' %}<p class="anime-metin" data-dil-yok>{{ bolum.not | escape }}</p>{% endif %}
-                {% if bolum.spoiler %}</details>{% endif %}
-              </li>
-{% endfor %}
-            </ul>
-          </section>
-{% endif %}
-{% if anime.replikler.size > 0 %}
-          <section class="anime-notlar">
-            <h3>Sevdiğim replikler</h3>
-            <ul class="anime-kayitlar">
-{% for replik in anime.replikler %}
-              <li>
-                {% if replik.spoiler %}<details class="anime-spoiler"><summary>Spoileri göster</summary>{% endif %}
-                <blockquote><p class="anime-metin" data-dil-yok>{{ replik.soz | escape }}</p></blockquote>
-                {% if replik.karakter or replik.sezon or replik.bolum %}
-                <ul class="anime-konum">
-                  {% if replik.karakter and replik.karakter != '' %}<li data-dil-yok>{{ replik.karakter | escape }}</li>{% endif %}
-                  {% if replik.sezon %}<li><span>Sezon</span> {{ replik.sezon | escape }}</li>{% endif %}
-                  {% if replik.bolum %}<li><span>Bölüm</span> {{ replik.bolum | escape }}</li>{% endif %}
-                </ul>
-                {% endif %}
-                {% if replik.spoiler %}</details>{% endif %}
-              </li>
-{% endfor %}
-            </ul>
-          </section>
-{% endif %}
-        </div>
-      </details>
-{% endif %}
-{% endif %}
     </article>

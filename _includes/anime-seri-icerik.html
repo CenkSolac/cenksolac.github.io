@@ -1,0 +1,90 @@
+{% assign anime = include.anime %}
+{% capture banner %}{% include anime-gorsel-url.html url=anime.banner %}{% endcapture %}
+{% capture kapak %}{% include anime-gorsel-url.html url=anime.kapak %}{% endcapture %}
+{% if banner == '' %}{% assign banner = kapak %}{% endif %}
+<div class="seri-icerik" data-kayit="{{ anime | jsonify | escape }}">
+  <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}" aria-labelledby="seri-baslik">
+{% if banner != '' %}
+    <div class="seri-sahne">
+      <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" src="{{ banner | strip }}" width="1600" height="900" alt="" decoding="async" fetchpriority="high">
+      <div class="seri-kor"></div>
+    </div>
+{% endif %}
+    <div class="seri-banner-yazi">
+      <h1 id="seri-baslik" data-dil-yok>{{ anime.ad | escape }}</h1>
+{% if anime.kisa_aciklama and anime.kisa_aciklama != '' %}
+      <p data-dil-yok>{{ anime.kisa_aciklama | escape }}</p>
+{% endif %}
+      <a class="anime-banner-dugme" href="#bolumler">Bölümlere git</a>
+    </div>
+  </section>
+
+  <div class="seri-yerlesim">
+    <aside class="seri-yan">
+      <section class="seri-panel" aria-labelledby="seri-izleme-baslik">
+        <h2 id="seri-izleme-baslik">İzleme durumum</h2>
+{% case anime.durum %}
+  {% when 'izliyorum' %}<p>İzliyorum</p>
+  {% when 'bitirdim' %}<p>Bitirdim</p>
+  {% when 'izleyecegim' %}<p>İzleyeceğim</p>
+{% endcase %}
+{% if anime.puan != nil and anime.puan != '' %}
+        <p class="seri-puan"><span>Puanım</span> <strong>{{ anime.puan | escape }}/10</strong></p>
+{% endif %}
+        <div id="seri-ilerleme" hidden>
+          <h3>Kaldığım yer</h3>
+          <p id="seri-ilerleme-metni"></p>
+          <a id="seri-ilerleme-baglanti" class="seri-baglanti" hidden>Kaldığım bölüme git</a>
+        </div>
+        <p class="seri-soluk" id="seri-izlenen-sayi" hidden></p>
+      </section>
+
+{% assign anime_begeni = anime.begendiklerim | default: '' | strip %}
+{% assign anime_genel_not = anime.not | default: '' | strip %}
+{% if anime_begeni != '' or anime_genel_not != '' %}
+      <section class="seri-panel" aria-labelledby="seri-notlar-baslik">
+        <h2 id="seri-notlar-baslik">Notlarım</h2>
+        {% assign alanlar = "begendiklerim,not" | split: "," %}
+        {% for alan in alanlar %}
+          {% assign metin = anime[alan] | default: '' | strip %}
+          {% if metin != '' %}
+            {% assign spoiler = alan | append: "_spoiler" %}
+        <div class="seri-not">
+            {% if alan == 'begendiklerim' %}<h3>Neleri beğendim</h3>{% else %}<h3>Genel notum</h3>{% endif %}
+            {% if anime[spoiler] %}<details><summary>Spoileri göster</summary>{% endif %}
+          <p class="seri-metin" data-dil-yok>{{ metin | escape }}</p>
+            {% if anime[spoiler] %}</details>{% endif %}
+        </div>
+          {% endif %}
+        {% endfor %}
+      </section>
+{% endif %}
+      <section class="seri-panel" id="seri-genel-replikler" hidden>
+        <h2>Sevdiğim replikler</h2>
+        <div></div>
+      </section>
+    </aside>
+
+    <section class="seri-bolumler" id="bolumler" aria-labelledby="seri-bolumler-baslik">
+      <h2 id="seri-bolumler-baslik">Bölüm listesi</h2>
+      <p class="seri-soluk" id="seri-bolum-yok" hidden>Henüz bölüm eklenmedi.</p>
+      <div id="seri-sezonlar"></div>
+    </section>
+  </div>
+
+{% if anime.wallpaperlar.size > 0 %}
+  <section class="seri-galeri" aria-labelledby="seri-galeri-baslik">
+    <h2 id="seri-galeri-baslik">Wallpaper galerisi</h2>
+    <div class="seri-galeri-izgara">
+      {% for resim in anime.wallpaperlar %}
+        {% capture gorsel %}{% include anime-gorsel-url.html url=resim.gorsel %}{% endcapture %}
+        {% if gorsel != '' %}
+      <a href="{{ gorsel | strip }}" aria-label="{{ resim.ad | default: anime.ad | escape }}" target="_blank" rel="noopener">
+        <img src="{{ gorsel | strip }}" width="640" height="360" alt="{{ resim.ad | escape }}" loading="lazy" decoding="async">
+      </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
+</div>

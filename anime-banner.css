@@ -1,0 +1,42 @@
+.anime-banner-gorsel {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.anime-odak-sol { object-position: left center; }
+.anime-odak-sag { object-position: right center; }
+.anime-odak-ust { object-position: center top; }
+.anime-odak-alt { object-position: center bottom; }
+
+.anime-banner-dugme {
+  display: inline-block;
+  border-radius: 8px;
+  padding: 9px 15px;
+  background: var(--vurgu);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.anime-banner-dugme:hover {
+  filter: brightness(1.12);
+}
+
+@media (min-width: 761px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .anime-vitrin-etkin .anime-banner-gorsel,
+  .anime-seri-banner .anime-banner-gorsel {
+    animation: anime-banner-kamera 22s ease-in-out infinite alternate;
+  }
+
+  .anime-vitrin-duraklatildi .anime-banner-gorsel {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes anime-banner-kamera {
+  from { transform: scale(1.025); }
+  to { transform: scale(1.13) translate(-1.3%, 1%); }
+}

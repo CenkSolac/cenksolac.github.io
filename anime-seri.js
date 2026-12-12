@@ -1,0 +1,217 @@
+(() => {
+  "use strict";
+
+  const ana = document.querySelector(".seri-ana");
+  let icerik = ana.querySelector(".seri-icerik");
+  if (!icerik) {
+    const secim = new URL(location.href).searchParams.get("seri");
+    const sablon = Array.from(ana.querySelectorAll("template[data-seri]"))
+      .find(aday => aday.dataset.seri === secim);
+    if (sablon) {
+      ana.prepend(sablon.content.cloneNode(true));
+      icerik = ana.querySelector(".seri-icerik");
+    }
+  }
+  if (!icerik) {
+    ana.querySelector(".seri-bulunamadi").hidden = false;
+    return;
+  }
+
+  const anime = JSON.parse(icerik.dataset.kayit);
+  document.title = anime.ad + " | CenkSolac";
+  const ingilizce = window.Dil?.dil === "en";
+  const metin = ingilizce ? {
+    episode: "Episode", special: "Special", season: "Season", seasonEpisode: "Season episode",
+    episodeCount: "episodes", watched: "watched", next: "Next episode",
+    status: {izlendi: "Watched", izliyorum: "Watching", izleyecegim: "Plan to watch"},
+    notes: "Notes", hasNotes: "Has notes", spoiler: "Show spoiler",
+    future: "Show notes beyond my progress", unassigned: "Notes without an episode"
+  } : {
+    episode: "Bölüm", special: "Özel bölüm", season: "Sezon", seasonEpisode: "Sezon içi bölüm",
+    episodeCount: "bölüm", watched: "izlendi", next: "Sıradaki bölüm",
+    status: {izlendi: "İzlendi", izliyorum: "İzliyorum", izleyecegim: "İzleyeceğim"},
+    notes: "Notlar", hasNotes: "Not var", spoiler: "Spoileri göster",
+    future: "Kaldığım yerden sonraki notları göster", unassigned: "Bölümü belirtilmeyen notlar"
+  };
+  const bolumler = [];
+  const sezonlar = [];
+  let normalSezon = 0;
+
+  for (const kayit of anime.sezonlar || []) {
+    const adet = Number(kayit.bolum_sayisi);
+    if (!Number.isSafeInteger(adet) || adet < 1) continue;
+    const sezon = {
+      numara: kayit.ozel ? 0 : ++normalSezon,
+      ad: kayit.ad,
+      ozel: Boolean(kayit.ozel),
+      baslangic: bolumler.length + 1,
+      bitis: bolumler.length + adet
+    };
+    sezonlar.push(sezon);
+    for (let no = 1; no <= adet; no++) {
+      bolumler.push({no: bolumler.length + 1, yerel: no, sezon, durum: "", notlar: [], replikler: []});
+    }
+  }
+
+  function bolumBul(konum) {
+    const no = Number(konum?.bolum);
+    if (!Number.isSafeInteger(no) || no < 1) return undefined;
+    const sezonNo = Number(konum.sezon);
+    if (!sezonNo) return bolumler[no - 1];
+    const sezon = sezonlar.find(s => s.numara === sezonNo);
+    if (!sezon) return undefined;
+    if (no <= sezon.bitis - sezon.baslangic + 1) return bolumler[sezon.baslangic + no - 2];
+    if (no >= sezon.baslangic && no <= sezon.bitis) return bolumler[no - 1];
+    return undefined;
+  }
+
+  const izlendiSon = Number(anime.izlendi_son) || 0;
+  for (const bolum of bolumler) {
+    if (bolum.no <= izlendiSon) bolum.durum = "izlendi";
+  }
+  for (const aralik of anime.durum_araliklari || []) {
+    const baslangic = Number(aralik.baslangic);
+    const bitis = Math.min(Number(aralik.bitis), bolumler.length);
+    if (!Number.isSafeInteger(baslangic) || !Number.isSafeInteger(bitis) ||
+      baslangic < 1 || bitis < baslangic || !Object.hasOwn(metin.status, aralik.durum)) continue;
+    for (let no = baslangic; no <= bitis; no++) bolumler[no - 1].durum = aralik.durum;
+  }
+
+  const genelNotlar = [];
+  for (const kayit of anime.bolumler || []) {
+    const bolum = bolumBul(kayit);
+    if (bolum && Object.hasOwn(metin.status, kayit.durum)) bolum.durum = kayit.durum;
+    if (kayit.baslik || kayit.not) (bolum ? bolum.notlar : genelNotlar).push(kayit);
+  }
+  const genelReplikler = [];
+  for (const replik of anime.replikler || []) {
+    if (!replik.soz) continue;
+    const bolum = bolumBul(replik);
+    (bolum ? bolum.replikler : genelReplikler).push(replik);
+  }
+
+  const devam = bolumBul(anime.ilerleme) || bolumler.find(b => b.durum === "izliyorum");
+  const sonraki = !devam && izlendiSon > 0
+    ? bolumler.find(b => b.no > izlendiSon && b.durum !== "izlendi")
+    : undefined;
+  const izlenen = bolumler.filter(b => b.durum === "izlendi").length;
+
+  function el(tur, sinif, yazi) {
+    const eleman = document.createElement(tur);
+    if (sinif) eleman.className = sinif;
+    if (yazi) eleman.textContent = yazi;
+    return eleman;
+  }
+
+  function acilir(baslik, sinif) {
+    const ayrinti = el("details", sinif);
+    ayrinti.append(el("summary", null, baslik));
+    return ayrinti;
+  }
+
+  function notGoster(hedef, kayit, replik = false) {
+    const alan = kayit.spoiler ? acilir(metin.spoiler, "seri-spoiler") : el("div", "seri-not");
+    if (replik) {
+      alan.append(el("blockquote", "seri-metin", kayit.soz));
+      if (kayit.karakter) alan.append(el("p", "seri-soluk", kayit.karakter));
+    } else {
+      if (kayit.baslik) alan.append(el("h4", null, kayit.baslik));
+      if (kayit.not) alan.append(el("p", "seri-metin", kayit.not));
+    }
+    alan.setAttribute("data-dil-yok", "");
+    hedef.append(alan);
+  }
+
+  function bolumSatiri(bolum) {
+    const satir = el("li", "seri-bolum");
+    satir.id = "bolum-" + bolum.no;
+    if (bolum === devam) satir.setAttribute("aria-current", "step");
+    const baslik = el("div", "seri-bolum-baslik");
+    baslik.append(el("strong", null, bolum.sezon.ozel ? metin.special + " " + bolum.yerel : metin.episode + " " + bolum.no));
+    if (bolum.durum) baslik.append(el("span", "seri-bolum-durum " + bolum.durum, metin.status[bolum.durum]));
+
+    if (!bolum.notlar.length && !bolum.replikler.length) {
+      satir.append(baslik);
+      return satir;
+    }
+
+    const ayrinti = el("details", "seri-bolum-notlari");
+    const ozet = el("summary");
+    baslik.append(el("span", "seri-bolum-not-isaret", metin.hasNotes));
+    ozet.append(baslik);
+    ayrinti.append(ozet);
+    const notlar = devam && bolum.no > devam.no ? acilir(metin.future, "seri-spoiler") : el("div");
+    notlar.classList.add("seri-bolum-not-icerik");
+    for (const kayit of bolum.notlar) notGoster(notlar, kayit);
+    for (const replik of bolum.replikler) notGoster(notlar, replik, true);
+    ayrinti.append(notlar);
+    satir.append(ayrinti);
+    return satir;
+  }
+
+  const sezonKutusu = icerik.querySelector("#seri-sezonlar");
+  sezonKutusu.setAttribute("data-dil-yok", "");
+  for (const sezon of sezonlar) {
+    const ayrinti = acilir(sezon.ad || (sezon.ozel ? metin.special : metin.season + " " + sezon.numara), "seri-sezon");
+    const secili = devam || sonraki;
+    ayrinti.open = secili ? secili.sezon === sezon : sezon === sezonlar[0];
+    ayrinti.firstElementChild.append(el("small", null, sezon.ozel
+      ? (sezon.bitis - sezon.baslangic + 1) + " " + metin.episodeCount
+      : metin.episode + " " + sezon.baslangic + "–" + sezon.bitis));
+    const liste = el("ol", "seri-bolum-izgara");
+    for (let no = sezon.baslangic; no <= sezon.bitis; no++) liste.append(bolumSatiri(bolumler[no - 1]));
+    ayrinti.append(liste);
+    sezonKutusu.append(ayrinti);
+  }
+  icerik.querySelector("#seri-bolum-yok").hidden = bolumler.length > 0;
+
+  const gosterilecek = devam || sonraki;
+  const zaman = anime.ilerleme?.zaman?.trim();
+  if (gosterilecek || zaman || anime.ilerleme?.sezon) {
+    const panel = icerik.querySelector("#seri-ilerleme");
+    panel.hidden = false;
+    if (sonraki) panel.querySelector("h3").textContent = metin.next;
+    const parcalar = [];
+    if (gosterilecek) {
+      if (gosterilecek.sezon.ad) parcalar.push(gosterilecek.sezon.ad);
+      parcalar.push((gosterilecek.sezon.ozel ? metin.special : metin.episode) + " " +
+        (gosterilecek.sezon.ozel ? gosterilecek.yerel : gosterilecek.no));
+      if (!gosterilecek.sezon.ozel && gosterilecek.no !== gosterilecek.yerel) {
+        parcalar.push(metin.seasonEpisode + " " + gosterilecek.yerel);
+      }
+      const baglanti = panel.querySelector("#seri-ilerleme-baglanti");
+      baglanti.href = "#bolum-" + gosterilecek.no;
+      baglanti.hidden = false;
+    } else if (anime.ilerleme?.sezon) {
+      parcalar.push(metin.season + " " + anime.ilerleme.sezon);
+    }
+    if (zaman && !sonraki) parcalar.push(zaman);
+    panel.querySelector("#seri-ilerleme-metni").textContent = parcalar.join(" · ");
+  }
+
+  if (izlenen) {
+    const sayac = icerik.querySelector("#seri-izlenen-sayi");
+    sayac.hidden = false;
+    sayac.textContent = izlenen + "/" + bolumler.length + " " + metin.watched;
+  }
+
+  if (genelReplikler.length || genelNotlar.length) {
+    const panel = icerik.querySelector("#seri-genel-replikler");
+    panel.hidden = false;
+    if (!genelReplikler.length) panel.querySelector("h2").textContent = metin.unassigned;
+    for (const replik of genelReplikler) notGoster(panel.lastElementChild, replik, true);
+    if (genelReplikler.length && genelNotlar.length) panel.lastElementChild.append(el("h3", null, metin.unassigned));
+    for (const kayit of genelNotlar) notGoster(panel.lastElementChild, kayit);
+  }
+
+  function bolumuAc() {
+    const hash = location.hash;
+    if (!/^#bolum-\d+$/.test(hash)) return;
+    const satir = document.getElementById(hash.slice(1));
+    if (!satir) return;
+    satir.closest(".seri-sezon").open = true;
+    satir.scrollIntoView({block: "nearest"});
+  }
+  window.addEventListener("hashchange", bolumuAc);
+  bolumuAc();
+})();
