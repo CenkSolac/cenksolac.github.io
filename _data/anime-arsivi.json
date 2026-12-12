@@ -90,6 +90,301 @@
           "ad": "Shiganshina"
         }
       ]
+    },
+    {
+      "id": "no-game-no-life",
+      "ad": "No Game No Life",
+      "kapak": "https://image.tmdb.org/t/p/w500/7l8nKzWZrhlGAWUubbw4UJaRlLH.jpg",
+      "puan": 10,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12
+        }
+      ]
+    },
+    {
+      "id": "mushoku-tensei",
+      "ad": "Mushoku Tensei: Jobless Reincarnation",
+      "kapak": "https://image.tmdb.org/t/p/original/z4rvmhoqQiGMnwuBHY1QcH3OqUo.jpg",
+      "puan": 10,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 23
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 24
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 14
+        }
+      ]
+    },
+    {
+      "id": "solo-leveling",
+      "ad": "Solo Leveling",
+      "kapak": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/4PZRUEG7GFDZNJNWHF73ZDORTI.png",
+      "puan": 9,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 13
+        }
+      ]
+    },
+    {
+      "id": "naruto",
+      "ad": "Naruto",
+      "kapak": "https://m.media-amazon.com/images/M/MV5BZmQ5NGFiNWEtMmMyMC00MDdiLTg4YjktOGY5Yzc2MDUxMTE1XkEyXkFqcGdeQXVyNTA4NzY1MzY%40._V1_FMjpg_UX1000_.jpg",
+      "puan": 6,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 35
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 48
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 48
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 48
+        },
+        {
+          "ad": "5. Sezon",
+          "bolum_sayisi": 41
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuden",
+      "ad": "Naruto: Shippuden",
+      "kapak": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p7842736_b_v8_ab.jpg",
+      "puan": 6,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 32
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 21
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 18
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 17
+        },
+        {
+          "ad": "5. Sezon",
+          "bolum_sayisi": 24
+        },
+        {
+          "ad": "6. Sezon",
+          "bolum_sayisi": 31
+        },
+        {
+          "ad": "7. Sezon",
+          "bolum_sayisi": 8
+        },
+        {
+          "ad": "8. Sezon",
+          "bolum_sayisi": 24
+        },
+        {
+          "ad": "9. Sezon",
+          "bolum_sayisi": 21
+        },
+        {
+          "ad": "10. Sezon",
+          "bolum_sayisi": 25
+        },
+        {
+          "ad": "11. Sezon",
+          "bolum_sayisi": 21
+        },
+        {
+          "ad": "12. Sezon",
+          "bolum_sayisi": 33
+        },
+        {
+          "ad": "13. Sezon",
+          "bolum_sayisi": 20
+        },
+        {
+          "ad": "14. Sezon",
+          "bolum_sayisi": 25
+        },
+        {
+          "ad": "15. Sezon",
+          "bolum_sayisi": 28
+        },
+        {
+          "ad": "16. Sezon",
+          "bolum_sayisi": 13
+        },
+        {
+          "ad": "17. Sezon",
+          "bolum_sayisi": 11
+        },
+        {
+          "ad": "18. Sezon",
+          "bolum_sayisi": 21
+        },
+        {
+          "ad": "19. Sezon",
+          "bolum_sayisi": 20
+        },
+        {
+          "ad": "20. Sezon",
+          "bolum_sayisi": 45
+        },
+        {
+          "ad": "21. Sezon",
+          "bolum_sayisi": 21
+        },
+        {
+          "ad": "22. Sezon",
+          "bolum_sayisi": 21
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ghoul",
+      "ad": "Tokyo Ghoul",
+      "kapak": "https://images.justwatch.com/poster/102012613/s718/tokyo-ghoul-2014.jpg",
+      "puan": 8,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12
+        },
+        {
+          "ad": "2. Sezon · √A",
+          "bolum_sayisi": 12
+        },
+        {
+          "ad": "3. Sezon · :re",
+          "bolum_sayisi": 24
+        }
+      ]
+    },
+    {
+      "id": "sword-art-online",
+      "ad": "Sword Art Online",
+      "kapak": "https://image.tmdb.org/t/p/w500/xMybvQFv4XOwqRTgkmvIrclPhD4.jpg",
+      "puan": 8,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 24
+        },
+        {
+          "ad": "3. Sezon · Alicization",
+          "bolum_sayisi": 47
+        }
+      ]
+    },
+    {
+      "id": "tensei-slime",
+      "ad": "That Time I Got Reincarnated as a Slime",
+      "kapak": "https://prcdn.freetls.fastly.net/release_image/1719/5521/1719-5521-c75d3e40d4326de660ef198148663253-1464x2073.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24,
+          "puan": 8
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 24,
+          "puan": 5
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 24,
+          "puan": 5
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 24,
+          "puan": 5
+        }
+      ]
+    },
+    {
+      "id": "re-zero",
+      "ad": "Re:ZERO -Starting Life in Another World-",
+      "kapak": "https://image.tmdb.org/t/p/w500/aRwmcX36r1ZpR5Xq5mmFcpUDQ8J.jpg",
+      "puan": 10,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 25
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 19
+        }
+      ]
+    },
+    {
+      "id": "akame-ga-kill",
+      "ad": "Akame ga Kill!",
+      "kapak": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/b6f82444-c32d-49d0-bde9-7cc4ea01210f/akamegakill-1040x1560.original.jpg",
+      "puan": 9,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24
+        }
+      ]
+    },
+    {
+      "id": "arifureta",
+      "ad": "Arifureta: From Commonplace to World's Strongest",
+      "kapak": "https://image.tmdb.org/t/p/w500/3Te6pYJNdh4YyWY1G7ANxNHpedi.jpg",
+      "puan": 6.5,
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16
+        }
+      ]
     }
   ]
 }

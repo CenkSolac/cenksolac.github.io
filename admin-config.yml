@@ -84,6 +84,7 @@ collections:
                 fields:
                   - {label: Sezon adı, name: ad, widget: string}
                   - {label: Bölüm sayısı, name: bolum_sayisi, widget: number, value_type: int, min: 1}
+                  - {label: Sezon puanım (10 üzerinden), name: puan, widget: number, value_type: float, min: 0, max: 10, step: 0.5, required: false}
                   - {label: Özel bölümler, name: ozel, widget: boolean, default: false, required: false}
               - {label: Bu bölüme kadar izlendi, name: izlendi_son, widget: number, value_type: int, min: 1, required: false, hint: "Arka arkaya izlediğin son bölümün seri numarasını gir. Örnek 29, ilk 29 bölümü izlendi işaretler."}
               - label: Toplu bölüm durumları

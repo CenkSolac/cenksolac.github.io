@@ -20,15 +20,20 @@
   const anime = JSON.parse(icerik.dataset.kayit);
   document.title = anime.ad + " | CenkSolac";
   const ingilizce = window.Dil?.dil === "en";
+  const puanBicimi = new Intl.NumberFormat(ingilizce ? "en" : "tr", {maximumFractionDigits: 1});
+  const genelPuan = icerik.querySelector(".seri-puan strong");
+  if (genelPuan && Number.isFinite(Number(anime.puan))) {
+    genelPuan.textContent = puanBicimi.format(Number(anime.puan)) + "/10";
+  }
   const metin = ingilizce ? {
     episode: "Episode", special: "Special", season: "Season", seasonEpisode: "Season episode",
-    episodeCount: "episodes", watched: "watched", next: "Next episode",
+    episodeCount: "episodes", watched: "watched", next: "Next episode", seasonRating: "Rating",
     status: {izlendi: "Watched", izliyorum: "Watching", izleyecegim: "Plan to watch"},
     notes: "Notes", hasNotes: "Has notes", spoiler: "Show spoiler",
     future: "Show notes beyond my progress", unassigned: "Notes without an episode"
   } : {
     episode: "Bölüm", special: "Özel bölüm", season: "Sezon", seasonEpisode: "Sezon içi bölüm",
-    episodeCount: "bölüm", watched: "izlendi", next: "Sıradaki bölüm",
+    episodeCount: "bölüm", watched: "izlendi", next: "Sıradaki bölüm", seasonRating: "Puanım",
     status: {izlendi: "İzlendi", izliyorum: "İzliyorum", izleyecegim: "İzleyeceğim"},
     notes: "Notlar", hasNotes: "Not var", spoiler: "Spoileri göster",
     future: "Kaldığım yerden sonraki notları göster", unassigned: "Bölümü belirtilmeyen notlar"
@@ -43,6 +48,7 @@
     const sezon = {
       numara: kayit.ozel ? 0 : ++normalSezon,
       ad: kayit.ad,
+      puan: kayit.puan,
       ozel: Boolean(kayit.ozel),
       baslangic: bolumler.length + 1,
       bitis: bolumler.length + adet
@@ -158,6 +164,10 @@
     ayrinti.firstElementChild.append(el("small", null, sezon.ozel
       ? (sezon.bitis - sezon.baslangic + 1) + " " + metin.episodeCount
       : metin.episode + " " + sezon.baslangic + "–" + sezon.bitis));
+    if (sezon.puan != null && sezon.puan !== "" && Number.isFinite(Number(sezon.puan))) {
+      ayrinti.firstElementChild.append(el("span", "seri-sezon-puan",
+        metin.seasonRating + " " + puanBicimi.format(Number(sezon.puan)) + "/10"));
+    }
     const liste = el("ol", "seri-bolum-izgara");
     for (let no = sezon.baslangic; no <= sezon.bitis; no++) liste.append(bolumSatiri(bolumler[no - 1]));
     ayrinti.append(liste);

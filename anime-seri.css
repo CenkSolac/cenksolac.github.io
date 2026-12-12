@@ -191,6 +191,13 @@
   font-weight: 400;
 }
 
+.seri-sezon-puan {
+  display: inline-block;
+  margin-inline-start: 9px;
+  color: var(--vurgu);
+  font-size: 14px;
+}
+
 .seri-sayfa summary:focus-visible {
   outline: 2px solid var(--vurgu);
   outline-offset: 2px;

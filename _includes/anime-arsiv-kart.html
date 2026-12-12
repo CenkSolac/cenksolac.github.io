@@ -17,7 +17,15 @@
               {% when 'bitirdim' %}<span>Bitirdim</span>
               {% when 'izleyecegim' %}<span>İzleyeceğim</span>
             {% endcase %}
-            {% if anime.puan != nil and anime.puan != '' %}<strong>{{ anime.puan | escape }}/10</strong>{% endif %}
+            {% if anime.puan != nil and anime.puan != '' %}
+              <strong>{{ anime.puan | replace: '.', ',' | escape }}/10</strong>
+            {% else %}
+              {% for sezon in anime.sezonlar %}
+                {% if sezon.puan != nil and sezon.puan != '' %}
+                  <span>Sezon puanları</span>{% break %}
+                {% endif %}
+              {% endfor %}
+            {% endif %}
           </div>
         </div>
       </a>
