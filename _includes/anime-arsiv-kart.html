@@ -1,4 +1,4 @@
-{% capture seri_adres %}{% include anime-seri-adres.html anime=include.anime %}{% endcapture %}
+{% capture seri_adres %}{% include anime-seri-adres.html anime=include.anime webtoon=include.webtoon %}{% endcapture %}
 {% capture kapak %}{% include anime-gorsel-url.html url=include.anime.kapak %}{% endcapture %}
 {% assign anime = include.anime %}
 {% assign sira = include.sira %}
@@ -16,9 +16,9 @@
           <{{ baslik_etiketi }} id="{{ kart_kumesi }}-ad-{{ sira }}" data-dil-yok>{{ anime.ad | escape }}</{{ baslik_etiketi }}>
           <div class="anime-etiketler">
             {% case anime.durum %}
-              {% when 'izliyorum' %}<span>İzliyorum</span>
+              {% when 'izliyorum' %}<span>{% if include.webtoon %}Okuyorum{% else %}İzliyorum{% endif %}</span>
               {% when 'bitirdim' %}<span>Bitirdim</span>
-              {% when 'izleyecegim' %}<span>İzleyeceğim</span>
+              {% when 'izleyecegim' %}<span>{% if include.webtoon %}Okuyacağım{% else %}İzleyeceğim{% endif %}</span>
             {% endcase %}
             {% if anime.puan != nil and anime.puan != '' %}
               <strong>{{ anime.puan | replace: '.', ',' | escape }}/10</strong>

@@ -1,0 +1,41 @@
+.webtoon-arsiv .anime-favori-sira .anime-kart {
+  flex-basis: clamp(170px, 39%, 400px);
+}
+
+.webtoon-arsiv .anime-favori-sira .anime-kapak {
+  aspect-ratio: 4 / 5;
+}
+
+@media (max-width: 600px) {
+  .webtoon-arsiv .anime-favori-sira .anime-kart {
+    flex-basis: max(150px, 55%);
+  }
+}
+
+@media (min-width: 761px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .webtoon-arsiv .anime-vitrin-hareket-acik .anime-vitrin-etkin:not(:has(.anime-vitrin-hazir)) > img:not(.anime-vitrin-hareket) {
+    animation: webtoon-kamera 14s ease-in-out infinite alternate;
+  }
+
+  .webtoon-arsiv .anime-vitrin-hareket-acik [data-webtoon-yagmur].anime-vitrin-etkin::after {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    content: "";
+    pointer-events: none;
+    background: repeating-linear-gradient(112deg, transparent 0 23px, #c9e9ff70 24px, transparent 25px 51px);
+    background-size: 190px 150px;
+    mask-image: linear-gradient(90deg, transparent, #000 72%);
+    opacity: .13;
+    animation: webtoon-yagmur .8s linear infinite;
+  }
+}
+
+@keyframes webtoon-kamera {
+  from { transform: scale(1); }
+  to { transform: scale(1.075); }
+}
+
+@keyframes webtoon-yagmur {
+  to { background-position: -190px 150px; }
+}

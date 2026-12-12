@@ -11,22 +11,24 @@
 <link rel="stylesheet" href="/anime-seri.css">
 <script src="/bakim.js"></script>
 <script src="/dil.js"></script>
-<script src="/anime-seri.js" defer></script>
+<script src="/anime-seri.js?v=20261213" defer></script>
 </head>
-<body class="seri-sayfa">
+{% assign kayitlar = site.data['anime-arsivi'].animeler %}
+{% if page.webtoon %}{% assign kayitlar = site.data['webtoon-arsivi'].seriler %}{% endif %}
+<body class="seri-sayfa"{% if page.webtoon %} data-webtoon{% endif %}>
 <header class="ust seri-ust">
   <a class="marka" href="/">CenkSolac</a>
-  <a class="seri-geri" href="/anime-arsivim"><span aria-hidden="true">←</span> <span>Anime Arşivim</span></a>
+  <a class="seri-geri" href="{% if page.webtoon %}/webtoon-arsivim{% else %}/anime-arsivim{% endif %}"><span aria-hidden="true">←</span> <span>{% if page.webtoon %}Webtoon Arşivim{% else %}Anime Arşivim{% endif %}</span></a>
 </header>
 <main class="seri-ana">
 {% if page.seri %}
-  {% assign anime = site.data['anime-arsivi'].animeler | where: 'id', page.seri | first %}
-  {% if anime %}{% include anime-seri-icerik.html anime=anime %}{% endif %}
+  {% assign anime = kayitlar | where: 'id', page.seri | first %}
+  {% if anime %}{% include anime-seri-icerik.html anime=anime webtoon=page.webtoon %}{% endif %}
 {% else %}
-  {% for anime in site.data['anime-arsivi'].animeler %}
+  {% for anime in kayitlar %}
     {% assign seri_id = anime.id | default: anime.ad | slugify %}
     <template data-seri="{{ seri_id | escape }}">
-      {% include anime-seri-icerik.html anime=anime %}
+      {% include anime-seri-icerik.html anime=anime webtoon=page.webtoon %}
     </template>
   {% endfor %}
 {% endif %}

@@ -1,4 +1,6 @@
-{% assign favoriler = site.data['anime-arsivi'].animeler | where: "favorim", true %}
+{% assign favori_kayitlari = site.data['anime-arsivi'].animeler %}
+{% if include.webtoon %}{% assign favori_kayitlari = site.data['webtoon-arsivi'].seriler %}{% endif %}
+{% assign favoriler = favori_kayitlari | where: 'favorim', true %}
 {% if favoriler.size > 0 %}
   <section class="anime-favori" aria-labelledby="anime-favori-baslik">
     <div class="anime-favori-ust">
@@ -12,7 +14,7 @@
     </div>
     <div class="anime-favori-sira" id="anime-favori-sira" role="group" aria-labelledby="anime-favori-baslik" tabindex="0">
       {% for anime in favoriler %}
-        {% include anime-arsiv-kart.html anime=anime sira=forloop.index kume="favori" %}
+        {% include anime-arsiv-kart.html anime=anime sira=forloop.index kume="favori" webtoon=include.webtoon %}
       {% endfor %}
     </div>
   </section>

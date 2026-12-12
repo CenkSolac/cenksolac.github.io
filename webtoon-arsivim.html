@@ -1,0 +1,79 @@
+---
+---
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webtoon Arşivim | CenkSolac</title>
+<meta name="description" content="Okuduğum webtoonlar, kaldığım bölümler, puanlarım ve favori repliklerim.">
+<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/arsiv.css">
+<link rel="stylesheet" href="/anime-arsivim.css?v=20261212.2">
+<link rel="stylesheet" href="/anime-banner.css">
+<link rel="stylesheet" href="/webtoon-arsivim.css">
+<link rel="preload" href="/fonts/outfit.woff" as="font" type="font/woff" crossorigin>
+<link rel="canonical" href="https://cenksolac.com/webtoon-arsivim">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:title" content="Webtoon Arşivim | CenkSolac">
+<meta property="og:description" content="CenkSolac’ın webtoon arşivi ve okuma notları.">
+<meta property="og:url" content="https://cenksolac.com/webtoon-arsivim">
+<meta property="og:image" content="https://cenksolac.com/og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<script src="/bakim.js"></script>
+<script src="/dil.js"></script>
+<script src="/arkaplan.js"></script>
+<script src="/anime-arsivim.js" defer></script>
+<script src="/anime-vitrin.js?v=20261213" defer></script>
+<script src="/anime-favori.js" defer></script>
+</head>
+<body>
+<header class="ust">
+  <a class="marka" href="/">CenkSolac</a>
+  <nav><a href="/novel">Novel</a><a href="/canliyayin">Canlı yayın</a><a href="/mobpazari">Mob Pazarı</a><a href="/gunluk">Günlük</a><a href="/minecraft">Minecraft</a><a href="/arsivlerim" aria-current="location">Arşivlerim</a></nav>
+</header>
+<main class="arsiv anime-arsiv webtoon-arsiv">
+  <h1 class="anime-arsiv-baslik">Webtoon Arşivim</h1>
+  <a class="btn" href="/arsivlerim"><span aria-hidden="true">←</span> Arşivlerime dön</a>
+  {% include anime-vitrin.html webtoon="true" %}
+  {% include anime-favori.html webtoon="true" %}
+{% assign seriler = site.data['webtoon-arsivi'].seriler | sort_natural: "ad" %}
+{% if seriler.size > 0 %}
+  <div class="arsiv-filtreler anime-filtreler" role="group" aria-label="Webtoon arşivini filtrele" hidden>
+    <label for="anime-ara">Ada göre ara
+      <input id="anime-ara" type="search" placeholder="Örn. Cyberpunk Chivalry" autocomplete="off">
+    </label>
+    <label for="anime-durum">Okuma durumu
+      <select id="anime-durum">
+        <option value="">Tüm durumlar</option>
+        <option value="izliyorum">Okuyorum</option>
+        <option value="bitirdim">Bitirdim</option>
+        <option value="izleyecegim">Okuyacağım</option>
+      </select>
+    </label>
+    <label for="anime-sirala">Sırala
+      <select id="anime-sirala">
+        <option value="ad">Ada göre</option>
+        <option value="puan">Puana göre</option>
+        <option value="son-izleme">Son okumaya göre</option>
+      </select>
+    </label>
+  </div>
+  <p id="anime-sonuc" class="arsiv-durum" role="status" hidden></p>
+  <div class="anime-izgara">
+{% for seri in seriler %}
+    {% include anime-arsiv-kart.html anime=seri sira=forloop.index webtoon="true" %}
+{% endfor %}
+  </div>
+{% else %}
+  <p class="alt">Henüz webtoon eklenmedi.</p>
+{% endif %}
+</main>
+<script src="/bildirim.js" defer></script>
+<script src="/uygulama.js" defer></script>
+</body>
+</html>

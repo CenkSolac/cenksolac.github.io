@@ -155,6 +155,75 @@ collections:
                   - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
                   - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
                   - {label: Spoiler içeriyor, name: spoiler, widget: boolean, default: false, required: false}
+      - name: webtoon_arsivim
+        label: Webtoon Arşivim
+        file: _data/webtoon-arsivi.json
+        format: json
+        fields:
+          - name: seriler
+            label: Webtoonlar
+            label_singular: seri
+            widget: list
+            required: false
+            collapsed: true
+            summary: "{{fields.ad}}"
+            thumbnail: kapak
+            hint: "Bölüm ilerlemeni, notlarını ve favorilerini yönet. Yayımladığın notlar ve replikler sitede herkese görünür. Spoiler işaretli içerikler tıklanınca açılır."
+            fields:
+              - {label: Seri adı, name: ad, widget: string}
+              - {label: Seri adres kodu, name: id, widget: string, required: false, pattern: ["^[a-z0-9-]+$", "Sadece küçük harf, rakam ve tire kullan."]}
+              - {label: Kapak, name: kapak, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/webtoon, public_folder: /arsiv-gorselleri/webtoon}
+              - {label: Geniş banner, name: banner, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/webtoon, public_folder: /arsiv-gorselleri/webtoon}
+              - {label: Banner kırpma odağı, name: banner_odagi, widget: select, required: false, options: [{label: Orta, value: orta}, {label: Sol, value: sol}, {label: Sağ, value: sag}, {label: Üst, value: ust}, {label: Alt, value: alt}]}
+              - {label: Kısa açıklama, name: kisa_aciklama, widget: text, required: false}
+              - {label: Resmî okuma bağlantısı, name: okuma_adresi, widget: string, required: false, pattern: ["^https://[^ ]+$", "HTTPS ile başlayan yayıncı bağlantısı gir."]}
+              - {label: Okuma bağlantısının dili, name: okuma_dili, widget: string, required: false}
+              - {label: Favorim sırasında göster, name: favorim, widget: boolean, default: false, required: false}
+              - {label: Vitrinde göster, name: vitrin, widget: boolean, default: false, required: false}
+              - {label: Vitrin sırası, name: vitrin_sira, widget: number, value_type: int, min: 1, required: false}
+              - {label: Vitrin videosu, name: vitrin_video, widget: file, required: false, choose_url: true, accept: "video/mp4,video/webm", media_folder: /arsiv-gorselleri/webtoon, public_folder: /arsiv-gorselleri/webtoon}
+              - {label: Vitrin GIF’i, name: vitrin_gif, widget: file, required: false, choose_url: true, accept: "image/gif", media_folder: /arsiv-gorselleri/webtoon, public_folder: /arsiv-gorselleri/webtoon}
+              - {label: Puanım (10 üzerinden), name: puan, widget: number, value_type: float, min: 0, max: 10, step: 0.5, required: false}
+              - {label: Bölüm sayısı, name: bolum_sayisi, widget: number, value_type: int, min: 1, required: false, hint: "Numaralı bölüm listesi bu sayıdan otomatik oluşturulur."}
+              - {label: Okuma durumu, name: durum, widget: select, required: false, options: [{label: Okuyorum, value: izliyorum}, {label: Bitirdim, value: bitirdim}, {label: Okuyacağım, value: izleyecegim}]}
+              - {label: Bu bölüme kadar okundu, name: izlendi_son, widget: number, value_type: int, min: 1, required: false, hint: "Örneğin 12 girersen ilk 12 bölüm Okundu olur ve 13 sıradaki bölüm olarak görünür."}
+              - label: Kaldığım yer
+                name: ilerleme
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - {label: Açık bıraktığım bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
+              - {label: Son okuma tarihi, name: son_izleme, widget: datetime, type: date, date_format: "YYYY-MM-DD", time_format: false, required: false}
+              - {label: Neleri beğendim, name: begendiklerim, widget: text, required: false}
+              - {label: Beğendiklerim spoiler içeriyor, name: begendiklerim_spoiler, widget: boolean, default: false, required: false}
+              - {label: Genel notum, name: not, widget: text, required: false}
+              - {label: Genel notum spoiler içeriyor, name: not_spoiler, widget: boolean, default: false, required: false}
+              - label: Bölüm durumları ve notlar
+                name: bolumler
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: bölüm
+                summary: "{{fields.bolum}}. Bölüm · {{fields.baslik}}"
+                fields:
+                  - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1}
+                  - {label: Bölüm durumu, name: durum, widget: select, required: false, options: [{label: Okuyacağım, value: izleyecegim}, {label: Okuyorum, value: izliyorum}, {label: Okundu, value: izlendi}]}
+                  - {label: Bölüm adı veya not başlığı, name: baslik, widget: string, required: false}
+                  - {label: Bölüm notum, name: not, widget: text, required: false}
+                  - {label: Başlık ve not spoiler içeriyor, name: spoiler, widget: boolean, default: false, required: false}
+              - label: Sevdiğim replikler
+                name: replikler
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: replik
+                summary: "{{fields.karakter}} · {{fields.soz}}"
+                fields:
+                  - {label: Replik, name: soz, widget: text}
+                  - {label: Karakter, name: karakter, widget: string, required: false}
+                  - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
+                  - {label: Spoiler içeriyor, name: spoiler, widget: boolean, default: false, required: false}
       - name: minecraft_modlarim
         label: Minecraft Modlarım
         file: _data/minecraft-arsivi.json

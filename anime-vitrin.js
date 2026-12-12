@@ -66,6 +66,7 @@
   }
 
   function medyayiGuncelle() {
+    vitrin.classList.toggle("anime-vitrin-hareket-acik", hareketAcik());
     medyalar.forEach((medya, i) => {
       const { video, gif } = medya;
       if (!gorunenMi(i)) {

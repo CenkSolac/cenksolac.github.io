@@ -18,6 +18,7 @@
   }
 
   const anime = JSON.parse(icerik.dataset.kayit);
+  const webtoon = document.body.hasAttribute("data-webtoon");
   document.title = anime.ad + " | CenkSolac";
   const ingilizce = window.Dil?.dil === "en";
   const puanBicimi = new Intl.NumberFormat(ingilizce ? "en" : "tr", {maximumFractionDigits: 1});
@@ -25,7 +26,7 @@
   if (genelPuan && Number.isFinite(Number(anime.puan))) {
     genelPuan.textContent = puanBicimi.format(Number(anime.puan)) + "/10";
   }
-  const metin = ingilizce ? {
+  const animeMetni = ingilizce ? {
     episode: "Episode", special: "Special", season: "Season", seasonEpisode: "Season episode",
     episodeCount: "episodes", watched: "watched", next: "Next episode", seasonRating: "Rating",
     status: {izlendi: "Watched", izliyorum: "Watching", izleyecegim: "Plan to watch"},
@@ -38,11 +39,25 @@
     notes: "Notlar", hasNotes: "Not var", spoiler: "Spoileri göster",
     future: "Kaldığım yerden sonraki notları göster", unassigned: "Bölümü belirtilmeyen notlar"
   };
+  const metin = webtoon ? {
+    ...animeMetni,
+    chapters: ingilizce ? "Chapters" : "Bölümler",
+    episode: ingilizce ? "Chapter" : "Bölüm",
+    watched: ingilizce ? "read" : "okundu",
+    lastRead: ingilizce ? "Last read" : "Son okuduğum",
+    next: ingilizce ? "Next chapter" : "Sıradaki bölüm",
+    status: ingilizce
+      ? {izlendi: "Read", izliyorum: "Reading", izleyecegim: "Plan to read"}
+      : {izlendi: "Okundu", izliyorum: "Okuyorum", izleyecegim: "Okuyacağım"}
+  } : animeMetni;
   const bolumler = [];
   const sezonlar = [];
   let normalSezon = 0;
 
-  for (const kayit of anime.sezonlar || []) {
+  const bolumGruplari = webtoon
+    ? [{ad: metin.chapters, bolum_sayisi: anime.bolum_sayisi}]
+    : anime.sezonlar || [];
+  for (const kayit of bolumGruplari) {
     const adet = Number(kayit.bolum_sayisi);
     if (!Number.isSafeInteger(adet) || adet < 1) continue;
     const sezon = {
@@ -97,10 +112,13 @@
   }
 
   const devam = bolumBul(anime.ilerleme) || bolumler.find(b => b.durum === "izliyorum");
-  const sonraki = !devam && izlendiSon > 0
-    ? bolumler.find(b => b.no > izlendiSon && b.durum !== "izlendi")
+  const izlenenBolumler = bolumler.filter(b => b.durum === "izlendi");
+  const sonOkunan = webtoon ? izlenenBolumler.at(-1) : undefined;
+  const sonTamamlanan = webtoon ? sonOkunan?.no : izlendiSon;
+  const sonraki = !devam && sonTamamlanan > 0
+    ? bolumler.find(b => b.no > sonTamamlanan && b.durum !== "izlendi")
     : undefined;
-  const izlenen = bolumler.filter(b => b.durum === "izlendi").length;
+  const izlenen = izlenenBolumler.length;
 
   function el(tur, sinif, yazi) {
     const eleman = document.createElement(tur);
@@ -177,13 +195,19 @@
 
   const gosterilecek = devam || sonraki;
   const zaman = anime.ilerleme?.zaman?.trim();
-  if (gosterilecek || zaman || anime.ilerleme?.sezon) {
+  if (gosterilecek || sonOkunan || zaman || anime.ilerleme?.sezon) {
     const panel = icerik.querySelector("#seri-ilerleme");
     panel.hidden = false;
     if (sonraki) panel.querySelector("h3").textContent = metin.next;
+    if (sonOkunan) {
+      const onceki = panel.querySelector("#seri-son-okunan");
+      onceki.hidden = false;
+      onceki.textContent = metin.lastRead + " · " + metin.episode + " " + sonOkunan.no;
+      if (!gosterilecek) panel.querySelector("h3").hidden = true;
+    }
     const parcalar = [];
     if (gosterilecek) {
-      if (gosterilecek.sezon.ad) parcalar.push(gosterilecek.sezon.ad);
+      if (!webtoon && gosterilecek.sezon.ad) parcalar.push(gosterilecek.sezon.ad);
       parcalar.push((gosterilecek.sezon.ozel ? metin.special : metin.episode) + " " +
         (gosterilecek.sezon.ozel ? gosterilecek.yerel : gosterilecek.no));
       if (!gosterilecek.sezon.ozel && gosterilecek.no !== gosterilecek.yerel) {
