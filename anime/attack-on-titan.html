@@ -5,6 +5,8 @@ permalink: /anime/attack-on-titan/
 {% assign sezonlar = site.data['attack-on-titan-bolumleri'].sezonlar %}
 {% capture ilerleme_no %}{% include attack-on-titan-bolum-no.html konum=anime.ilerleme %}{% endcapture %}
 {% assign ilerleme_no = ilerleme_no | plus: 0 %}
+{% assign ilerleme_sezonu = anime.ilerleme.sezon | default: 0 | plus: 0 %}
+{% assign ilerleme_zamani = anime.ilerleme.zaman | default: '' | strip %}
 {% assign hero = "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg" %}
 <!DOCTYPE html>
 <html lang="tr">
@@ -51,18 +53,25 @@ permalink: /anime/attack-on-titan/
     <aside class="titan-yan">
       <section class="titan-panel" aria-labelledby="ilerleme-baslik">
         <h2 id="ilerleme-baslik">Kaldığım yer</h2>
-{% if ilerleme_no > 0 %}
+{% if ilerleme_no > 0 or ilerleme_sezonu > 0 or ilerleme_zamani != '' %}
         <p class="titan-ilerleme">
 {% if ilerleme_no > 87 %}
           <span>Final özel bölüm</span> {{ ilerleme_no | minus: 87 }}
 {% else %}
+  {% if ilerleme_sezonu > 0 %}
+          <span>Sezon</span> {{ ilerleme_sezonu }}{% if ilerleme_no > 0 %} · {% endif %}
+  {% endif %}
+  {% if ilerleme_no > 0 %}
           <span>Bölüm</span> {{ ilerleme_no }}
+  {% endif %}
 {% endif %}
-{% if anime.ilerleme.zaman and anime.ilerleme.zaman != '' %}
-          <strong>{{ anime.ilerleme.zaman | escape }}</strong>
+{% if ilerleme_zamani != '' %}
+          <strong>{{ ilerleme_zamani | escape }}</strong>
 {% endif %}
         </p>
+{% if ilerleme_no > 0 %}
         <a class="titan-yer-baglanti" href="#bolum-{{ ilerleme_no }}">Kaldığım bölüme git</a>
+{% endif %}
 {% else %}
         <p class="titan-soluk">Henüz kaldığım bölümü kaydetmedim.</p>
 {% endif %}
