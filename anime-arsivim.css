@@ -1,0 +1,194 @@
+.anime-filtreler {
+  grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr));
+  margin-top: 24px;
+}
+
+.anime-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
+  align-items: start;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.anime-kart {
+  min-width: 0;
+  border: 1px solid var(--cizgi);
+  border-radius: 14px;
+  background: var(--yuzey);
+}
+
+.anime-ozet {
+  display: grid;
+  padding: 16px;
+  gap: 16px;
+}
+
+.anime-ozet-kapakli {
+  grid-template-columns: clamp(88px, 28%, 126px) minmax(0, 1fr);
+}
+
+.anime-kapak {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  align-self: start;
+  border-radius: 8px;
+  background: var(--koyu);
+}
+
+.anime-kimlik {
+  overflow-wrap: anywhere;
+}
+
+.anime-kimlik h2 {
+  margin: 0 0 8px;
+  font-size: clamp(19px, 3vw, 24px);
+  line-height: 1.2;
+}
+
+.anime-etiketler,
+.anime-konum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  color: var(--soluk);
+  font-size: 14px;
+}
+
+.anime-konum {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.anime-konum li + li::before {
+  content: "·";
+  margin-inline-end: 8px;
+}
+
+.anime-durum {
+  padding: 2px 8px;
+  border: 1px solid var(--cizgi);
+  border-radius: 6px;
+  background: var(--koyu);
+  color: var(--yazi);
+}
+
+.anime-puan strong,
+.anime-ilerleme h3 {
+  color: var(--yazi);
+}
+
+.anime-ilerleme {
+  margin-top: 10px;
+}
+
+.anime-ilerleme h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.anime-tarih {
+  margin: 8px 0 0;
+  color: var(--soluk);
+  font-size: 13px;
+}
+
+.anime-tarih time {
+  margin-inline-start: 4px;
+}
+
+.anime-kaynak {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 13px;
+  text-underline-offset: 3px;
+}
+
+.anime-ayrinti {
+  border-top: 1px solid var(--cizgi);
+}
+
+.anime-ayrinti > summary {
+  padding: 12px 16px;
+  cursor: pointer;
+  color: var(--vurgu);
+  font-weight: 600;
+}
+
+.anime-ayrinti-icerik {
+  display: grid;
+  gap: 14px;
+  padding: 2px 16px 16px;
+}
+
+.anime-notlar h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.anime-notlar p {
+  margin: 0;
+}
+
+.anime-metin {
+  color: var(--soluk);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.anime-kayitlar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.anime-kayitlar > li + li {
+  border-top: 1px solid var(--cizgi);
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+.anime-kayit-baslik {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.anime-kayitlar blockquote {
+  margin: 0;
+  padding-inline-start: 10px;
+  border-inline-start: 2px solid var(--vurgu);
+}
+
+.anime-kayitlar .anime-konum {
+  margin-top: 4px;
+}
+
+.anime-spoiler {
+  margin-top: 6px;
+}
+
+.anime-spoiler summary {
+  color: var(--vurgu);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.anime-ayrinti summary:focus-visible {
+  outline: 2px solid var(--vurgu);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .anime-filtreler {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .anime-filtreler label:first-child {
+    grid-column: 1 / -1;
+  }
+}

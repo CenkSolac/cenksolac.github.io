@@ -33,6 +33,123 @@ media_libraries:
         height: 1280
 
 collections:
+  # ---------------------------------------------------------------- ARŞİVLERİM
+  - name: arsivlerim
+    label: Arşivlerim
+    icon: collections_bookmark
+    files:
+      - name: anime_arsivim
+        label: Anime Arşivim
+        file: _data/anime-arsivi.json
+        format: json
+        description: "Anime ekle, izlediğin bölümleri ve kaldığın yeri güncelle. Buraya yazılan notlar ve replikler herkese açıktır. Spoiler işareti, ziyaretçi açana kadar metni gizler."
+        fields:
+          - name: animeler
+            label: Animeler
+            label_singular: anime
+            widget: list
+            required: false
+            collapsed: true
+            summary: "{{fields.ad}}"
+            thumbnail: kapak
+            fields:
+              - {label: Anime adı, name: ad, widget: string}
+              - {label: Kapak, name: kapak, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
+              - {label: Kapak kaynağı, name: kapak_kaynagi, widget: string, required: false, pattern: ["^https://[^\\s]+$", "Geçerli bir HTTPS bağlantısı gir."]}
+              - label: İzleme durumu
+                name: durum
+                widget: select
+                required: false
+                options:
+                  - {label: İzliyorum, value: izliyorum}
+                  - {label: Bitirdim, value: bitirdim}
+                  - {label: İzleyeceğim, value: izleyecegim}
+              - {label: Puanım (10 üzerinden), name: puan, widget: number, value_type: float, min: 0, max: 10, step: 0.5, required: false}
+              - label: Kaldığım yer
+                name: ilerleme
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
+                  - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
+                  - {label: Zaman damgası, name: zaman, widget: string, required: false, pattern: ["^[0-9]{1,3}:[0-5][0-9]$", "Dakika:saniye biçiminde gir. Örnek 14:20."]}
+              - {label: Son izleme tarihi, name: son_izleme, widget: datetime, type: date, date_format: "YYYY-MM-DD", time_format: false, required: false}
+              - {label: Neleri beğendim, name: begendiklerim, widget: text, required: false}
+              - {label: Beğendiklerim spoiler içeriyor, name: begendiklerim_spoiler, widget: boolean, default: false, required: false}
+              - {label: Genel notum, name: not, widget: text, required: false}
+              - {label: Genel notum spoiler içeriyor, name: not_spoiler, widget: boolean, default: false, required: false}
+              - label: İzlediğim bölümler
+                name: bolumler
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: bölüm
+                summary: "{{fields.bolum}}. Bölüm · {{fields.baslik}}"
+                fields:
+                  - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
+                  - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1}
+                  - {label: Bölüm adı, name: baslik, widget: string, required: false}
+                  - {label: Bölüm notum, name: not, widget: text, required: false}
+                  - {label: Bölüm adı ve not spoiler içeriyor, name: spoiler, widget: boolean, default: false, required: false}
+              - label: Sevdiğim replikler
+                name: replikler
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: replik
+                summary: "{{fields.karakter}} · {{fields.soz}}"
+                fields:
+                  - {label: Replik, name: soz, widget: text}
+                  - {label: Karakter, name: karakter, widget: string, required: false}
+                  - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
+                  - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
+                  - {label: Spoiler içeriyor, name: spoiler, widget: boolean, default: false, required: false}
+      - name: minecraft_modlarim
+        label: Minecraft Modlarım
+        file: _data/minecraft-arsivi.json
+        format: json
+        description: "Sitedeki mod, shader ve kütüphane kartlarını ekle, düzenle veya sırala."
+        fields:
+          - name: kartlar
+            label: Mod, shader ve kütüphane kartları
+            label_singular: kart
+            widget: list
+            required: false
+            collapsed: true
+            summary: "{{fields.ad}} · {{fields.surum}}"
+            thumbnail: gorsel
+            fields:
+              - {label: Ad, name: ad, widget: string}
+              - {label: Kart kimliği, name: id, widget: hidden, required: false}
+              - label: Kategori
+                name: kategori
+                widget: select
+                options:
+                  - {label: Performans, value: performans}
+                  - {label: Görsel, value: gorsel}
+                  - {label: Kullanım kolaylığı, value: kolaylik}
+                  - {label: Shader, value: shader}
+                  - {label: Kütüphane, value: kutuphane}
+              - {label: Arşiv sürümü, name: surum, widget: string, required: false}
+              - {label: Görsel, name: gorsel, widget: image, choose_url: true, media_folder: /arsiv-gorselleri/minecraft, public_folder: /arsiv-gorselleri/minecraft}
+              - {label: Görsel açıklaması, name: gorsel_aciklama, widget: string, required: false, hint: "Oyun içi ekran görüntüleri için alternatif açıklama."}
+              - {label: Ne işe yarıyor?, name: aciklama, widget: text}
+              - {label: Sürüm notu, name: surum_notu, widget: text, required: false}
+              - {label: İndirme sayfası, name: indirme, widget: string, pattern: ["^https://[^\\s]+$", "Geçerli bir HTTPS bağlantısı gir."], hint: "Modrinth sürüm sayfası veya geliştiricinin resmi indirme bağlantısı."}
+              - {label: İndirme düğmesi yazısı, name: indirme_yazisi, widget: string, required: false, hint: "Boş kalırsa Sürümleri gör yazılır."}
+              - {label: Proje galerisi, name: galeri, widget: string, required: false, pattern: ["^https://[^\\s]+$", "Geçerli bir HTTPS bağlantısı gir."]}
+              - label: Gereken modlar ve kütüphaneler
+                name: gerekenler
+                widget: list
+                required: false
+                collapsed: true
+                label_singular: bağımlılık
+                summary: "{{fields.ad}}"
+                fields:
+                  - {label: Ad, name: ad, widget: string}
+                  - {label: Bağlantı, name: baglanti, widget: string, pattern: ["^https://[^\\s]+$", "Geçerli bir HTTPS bağlantısı gir."]}
+
   # ---------------------------------------------------------------- KLİPLER (Canlı yayın sayfası)
   - name: klipler
     label: Klipler

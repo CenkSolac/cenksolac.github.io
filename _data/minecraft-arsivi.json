@@ -1,0 +1,396 @@
+{
+  "kartlar": [
+    {
+      "id": "appleskin",
+      "ad": "AppleSkin",
+      "kategori": "kolaylik",
+      "surum": "3.0.10",
+      "gorsel": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png",
+      "aciklama": "Açlık ve doygunluk değerlerini gösterir. Elindeki yiyeceğin ne kadar açlık dolduracağını önceden görebilirsin.",
+      "indirme": "https://modrinth.com/mod/appleskin/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "commandkeys",
+      "ad": "Command Keys",
+      "kategori": "kolaylik",
+      "surum": "3.104.2",
+      "gorsel": "https://cdn.modrinth.com/data/65UyswbY/d3b3bb722591aef4312e67efe4e93d91341e97a7_96.webp",
+      "aciklama": "Sık kullandığın komutları veya sohbet mesajlarını tuşlara atar ve birden fazla komutu sırayla çalıştırabilir.",
+      "indirme": "https://modrinth.com/mod/commandkeys/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "dynamic-fps",
+      "ad": "Dynamic FPS",
+      "kategori": "performans",
+      "surum": "3.11.10",
+      "gorsel": "https://cdn.modrinth.com/data/LQ3K71Q1/5056368d0d87c1a9f3efead0cb48ab39a4ea87bf_96.webp",
+      "aciklama": "Minecraft arka plandayken veya kullanılmadığında kare hızını düşürerek kaynak tasarrufu sağlar.",
+      "indirme": "https://modrinth.com/mod/dynamic-fps/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "entity-model-features",
+      "ad": "Entity Model Features (EMF)",
+      "kategori": "gorsel",
+      "surum": "3.3.15",
+      "gorsel": "https://cdn.modrinth.com/data/4I1XuqiY/6e5bbd0d06b1741bfdab6c0cfab6de8fdaf0064c_96.webp",
+      "aciklama": "Uyumlu kaynak paketlerinin yaratıklara özel modeller ve animasyonlar eklemesini sağlar.",
+      "indirme": "https://modrinth.com/mod/entity-model-features/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Entity Texture Features (ETF)",
+          "baglanti": "https://modrinth.com/mod/entitytexturefeatures/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "entitytexturefeatures",
+      "ad": "Entity Texture Features (ETF)",
+      "kategori": "gorsel",
+      "surum": "7.2.8",
+      "gorsel": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp",
+      "aciklama": "Uyumlu kaynak paketleriyle yaratıklara rastgele ve ışıldayan dokular gibi görsel özellikler ekler.",
+      "indirme": "https://modrinth.com/mod/entitytexturefeatures/versions?l=fabric"
+    },
+    {
+      "id": "entityculling",
+      "ad": "Entity Culling",
+      "kategori": "performans",
+      "surum": "1.12.2",
+      "gorsel": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp",
+      "aciklama": "Duvarların arkasında kalan varlıkları ve blok varlıklarını çizmeden kare hızını artırmaya yardımcı olur.",
+      "indirme": "https://modrinth.com/mod/entityculling/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "ferrite-core",
+      "ad": "FerriteCore",
+      "kategori": "performans",
+      "surum": "9.0.0",
+      "gorsel": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
+      "aciklama": "Minecraft’ın özellikle blok ve model verilerinde kullandığı belleği azaltır.",
+      "indirme": "https://modrinth.com/mod/ferrite-core/versions?l=fabric"
+    },
+    {
+      "id": "freecam",
+      "ad": "Freecam",
+      "kategori": "kolaylik",
+      "surum": "1.5.1",
+      "gorsel": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+      "aciklama": "Karakterin yerinde dururken kamerayı serbestçe hareket ettirerek çevreyi incelemeni sağlar.",
+      "indirme": "https://modrinth.com/mod/freecam/versions?l=fabric"
+    },
+    {
+      "id": "immediatelyfast",
+      "ad": "ImmediatelyFast",
+      "kategori": "performans",
+      "surum": "1.17.1",
+      "gorsel": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
+      "aciklama": "Arayüz, yazı ve parçacık gibi öğelerin çizimini daha verimli hâle getirir.",
+      "indirme": "https://modrinth.com/mod/immediatelyfast/versions?l=fabric"
+    },
+    {
+      "id": "iris",
+      "ad": "Iris Shaders",
+      "kategori": "gorsel",
+      "surum": "1.12.3",
+      "gorsel": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+      "aciklama": "Fabric kurulumunda shader paketlerini yükler ve oyun içinden seçmeni sağlar.",
+      "indirme": "https://modrinth.com/mod/iris/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Sodium",
+          "baglanti": "https://modrinth.com/mod/sodium/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "modernfix-mvus",
+      "ad": "ModernFix-mVUS",
+      "kategori": "performans",
+      "surum": "5.27.20-build.2",
+      "gorsel": "https://cdn.modrinth.com/data/TjSm1wrD/e1d2433476995be1b1a94ff1afaf6167752274ae_96.webp",
+      "aciklama": "Oyunun açılışını hızlandırmaya ve bellek kullanımını azaltmaya yönelik ModernFix iyileştirmelerini içerir.",
+      "indirme": "https://modrinth.com/mod/modernfix-mvus/versions?l=fabric"
+    },
+    {
+      "id": "modmenu",
+      "ad": "Mod Menu",
+      "kategori": "kolaylik",
+      "surum": "21.0.2",
+      "gorsel": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png",
+      "aciklama": "Yüklü Fabric modlarını listeler ve ayar ekranı sunan modlara ulaşmayı kolaylaştırır.",
+      "indirme": "https://modrinth.com/mod/modmenu/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        },
+        {
+          "ad": "Text Placeholder API",
+          "baglanti": "https://modrinth.com/mod/placeholder-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "moreculling",
+      "ad": "More Culling",
+      "kategori": "performans",
+      "surum": "1.9.2",
+      "gorsel": "https://cdn.modrinth.com/data/51shyZVL/c51b07193b56e952269ef50101d12aecba2b4747_96.webp",
+      "aciklama": "Görünmeyen blok yüzeylerinin çizimini azaltarak kare hızına yardımcı olur.",
+      "indirme": "https://modrinth.com/mod/moreculling/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Cloth Config API",
+          "baglanti": "https://modrinth.com/mod/cloth-config/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "mouse-tweaks",
+      "ad": "Mouse Tweaks",
+      "kategori": "kolaylik",
+      "surum": "2.31",
+      "gorsel": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+      "aciklama": "Fareyi sürükleyerek veya tekerleği kullanarak envanterdeki eşyaları hızlıca taşımana yardımcı olur.",
+      "indirme": "https://modrinth.com/mod/mouse-tweaks/versions?l=fabric"
+    },
+    {
+      "id": "show-the-lyrics",
+      "ad": "Show the Lyrics",
+      "kategori": "gorsel",
+      "surum": "2.2.2",
+      "gorsel": "https://media.forgecdn.net/attachments/2145/246/2026-11-04_04-13-02-png.png",
+      "aciklama": "Bilgisayarında çalan şarkının senkronize sözlerini oyun dünyasında gösterir.",
+      "indirme": "https://www.curseforge.com/minecraft/mc-mods/show-the-lyrics/files/all",
+      "gorsel_aciklama": "Show the Lyrics oyun içi görünümü",
+      "indirme_yazisi": "CurseForge’da sürümleri gör",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "3dskinlayers",
+      "ad": "3D Skin Layers",
+      "kategori": "gorsel",
+      "surum": "1.11.4",
+      "gorsel": "https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp",
+      "aciklama": "Şapka, kol ve ceket gibi dış skin katmanlarını üç boyutlu hâle getirir.",
+      "indirme": "https://modrinth.com/mod/3dskinlayers/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "sodium-extra",
+      "ad": "Sodium Extra",
+      "kategori": "gorsel",
+      "surum": "0.9.7",
+      "gorsel": "https://cdn.modrinth.com/data/PtjYWJkn/0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp",
+      "aciklama": "Sodium’a parçacıklar, animasyonlar ve başka görsel ayrıntılar için ek ayarlar ekler.",
+      "indirme": "https://modrinth.com/mod/sodium-extra/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Sodium",
+          "baglanti": "https://modrinth.com/mod/sodium/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "sodium",
+      "ad": "Sodium",
+      "kategori": "performans",
+      "surum": "0.9.4",
+      "gorsel": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+      "aciklama": "Minecraft’ın görüntü işleme motorunu daha verimli bir sürümle değiştirerek kare hızını artırmaya ve takılmaları azaltmaya yardımcı olur.",
+      "indirme": "https://modrinth.com/mod/sodium/versions?l=fabric"
+    },
+    {
+      "id": "take-your-stream-chat",
+      "ad": "Take Your Stream Chat",
+      "kategori": "kolaylik",
+      "surum": "2.2.2",
+      "gorsel": "https://cdn.modrinth.com/data/wK5BN6Ju/72c61ff18f61c02e02f83cf2a01bf171fd967664.png",
+      "aciklama": "Twitch, YouTube, Kick ve TikTok sohbetini Minecraft’ta ekran üstü panel veya dünya içi pano olarak gösterir.",
+      "indirme": "https://modrinth.com/mod/take-your-stream-chat/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "zoomify",
+      "ad": "Zoomify",
+      "kategori": "kolaylik",
+      "surum": "2.17.1",
+      "gorsel": "https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp",
+      "aciklama": "Uzak noktaları görmek için ayarlanabilir ve yumuşak geçişli bir yakınlaştırma ekler.",
+      "indirme": "https://modrinth.com/mod/zoomify/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        },
+        {
+          "ad": "Fabric Language Kotlin",
+          "baglanti": "https://modrinth.com/mod/fabric-language-kotlin/versions?l=fabric"
+        },
+        {
+          "ad": "YetAnotherConfigLib (YACL)",
+          "baglanti": "https://modrinth.com/mod/yacl/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "bliss-shader",
+      "ad": "Bliss Shaders",
+      "kategori": "shader",
+      "surum": "2.1.2",
+      "gorsel": "https://cdn.modrinth.com/data/ZvMtQlho/images/5551fc80b83c97dab65e45231ac7060f26dbbfa8_350.webp",
+      "aciklama": "Değişken hava, hacimsel bulutlar ve renkli ışıklarla daha atmosferik manzaralar oluşturur.",
+      "indirme": "https://modrinth.com/shader/bliss-shader/versions",
+      "gorsel_aciklama": "Bliss Shaders oyun içi görünümü",
+      "galeri": "https://modrinth.com/shader/bliss-shader/gallery",
+      "gerekenler": [
+        {
+          "ad": "Iris Shaders",
+          "baglanti": "https://modrinth.com/mod/iris/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "complementary-reimagined",
+      "ad": "Complementary Reimagined",
+      "kategori": "shader",
+      "surum": "r5.10.1",
+      "gorsel": "https://cdn.modrinth.com/data/HVnmMxH1/images/111e76bfa966c68b3581a93f7322588e642ce4db_350.webp",
+      "aciklama": "Minecraft’ın bloklu görünümünü korurken aydınlatmayı, gölgeleri, suyu ve gökyüzünü zenginleştirir.",
+      "indirme": "https://modrinth.com/shader/complementary-reimagined/versions",
+      "gorsel_aciklama": "Complementary Reimagined oyun içi görünümü",
+      "galeri": "https://modrinth.com/shader/complementary-reimagined/gallery",
+      "gerekenler": [
+        {
+          "ad": "Iris Shaders",
+          "baglanti": "https://modrinth.com/mod/iris/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "mellow",
+      "ad": "Mellow",
+      "kategori": "shader",
+      "surum": "3.5",
+      "gorsel": "https://cdn.modrinth.com/data/BUxf36AP/images/df1fcff4703e11d9f45c49658699068ba6478362_350.webp",
+      "aciklama": "Yumuşak ışığı ve renk paletiyle oyuna tabloyu andıran bir görünüm verir.",
+      "indirme": "https://modrinth.com/shader/mellow/versions",
+      "gorsel_aciklama": "Mellow oyun içi görünümü",
+      "galeri": "https://modrinth.com/shader/mellow/gallery",
+      "gerekenler": [
+        {
+          "ad": "Iris Shaders",
+          "baglanti": "https://modrinth.com/mod/iris/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "solas-shader",
+      "ad": "Solas Shader",
+      "kategori": "shader",
+      "surum": "3.9",
+      "gorsel": "https://cdn.modrinth.com/data/EpQFjzrQ/images/b87a4f77d7858c6b8fb9ecc40301f9d189a52c44_350.webp",
+      "aciklama": "Hacimsel ışık, renkli gökyüzü ve yansımalarla özellikle gün doğumu ve gece manzaralarını değiştirir.",
+      "indirme": "https://modrinth.com/shader/solas-shader/versions",
+      "gorsel_aciklama": "Solas Shader oyun içi görünümü",
+      "galeri": "https://modrinth.com/shader/solas-shader/gallery",
+      "gerekenler": [
+        {
+          "ad": "Iris Shaders",
+          "baglanti": "https://modrinth.com/mod/iris/versions?l=fabric"
+        }
+      ]
+    },
+    {
+      "id": "cloth-config",
+      "ad": "Cloth Config API",
+      "kategori": "kutuphane",
+      "surum": "26.3.158",
+      "gorsel": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+      "aciklama": "Mod geliştiricilerinin oyun içi ayar ekranları oluşturmasını sağlar.",
+      "indirme": "https://modrinth.com/mod/cloth-config/versions?l=fabric"
+    },
+    {
+      "id": "fabric-api",
+      "ad": "Fabric API",
+      "kategori": "kutuphane",
+      "surum": "0.168.0",
+      "gorsel": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+      "aciklama": "Fabric modlarının oyunla etkileşim kurmak için kullandığı ortak araçları sağlar.",
+      "indirme": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+    },
+    {
+      "id": "fabric-language-kotlin",
+      "ad": "Fabric Language Kotlin",
+      "kategori": "kutuphane",
+      "surum": "1.14.4 (Kotlin 2.5.0)",
+      "gorsel": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+      "aciklama": "Kotlin ile yazılmış Fabric modlarının çalışması için gerekli dil desteğini sağlar.",
+      "indirme": "https://modrinth.com/mod/fabric-language-kotlin/versions?l=fabric"
+    },
+    {
+      "id": "placeholder-api",
+      "ad": "Text Placeholder API",
+      "kategori": "kutuphane",
+      "surum": "3.1.0-beta.1+26.2",
+      "gorsel": "https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png",
+      "aciklama": "Modların metin içinde oyuncu adı gibi değişken bilgileri göstermesine yarayan bir kütüphane.",
+      "indirme": "https://modrinth.com/mod/placeholder-api/versions?l=fabric",
+      "surum_notu": "Dosya etiketinde Minecraft 26.2 yazıyor. 26.3 kurulumu için sürüm sayfasından uyumlu bir dosya seç."
+    },
+    {
+      "id": "yacl",
+      "ad": "YetAnotherConfigLib (YACL)",
+      "kategori": "kutuphane",
+      "surum": "3.9.7",
+      "gorsel": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+      "aciklama": "Fabric modlarına oyun içi ayar menüleri oluşturmak için araçlar sağlar.",
+      "indirme": "https://modrinth.com/mod/yacl/versions?l=fabric",
+      "gerekenler": [
+        {
+          "ad": "Fabric API",
+          "baglanti": "https://modrinth.com/mod/fabric-api/versions?l=fabric"
+        }
+      ]
+    }
+  ]
+}

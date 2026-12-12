@@ -1,12 +1,15 @@
+---
+---
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anime Arşivim | CenkSolac</title>
-<meta name="description" content="CenkSolac’ın anime arşivi hazırlanıyor.">
+<meta name="description" content="İzlediğim animeler, kaldığım bölümler, puanlarım ve favori repliklerim.">
 <link rel="stylesheet" href="/style.css?v=4">
 <link rel="stylesheet" href="/arsiv.css">
+<link rel="stylesheet" href="/anime-arsivim.css">
 <link rel="preload" href="/fonts/outfit.woff" as="font" type="font/woff" crossorigin>
 <link rel="canonical" href="https://cenksolac.com/anime-arsivim">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
@@ -22,6 +25,7 @@
 <script src="/bakim.js"></script>
 <script src="/dil.js"></script>
 <script src="/arkaplan.js"></script>
+<script src="/anime-arsivim.js" defer></script>
 </head>
 <body>
 <header class="ust">
@@ -31,7 +35,37 @@
 <main class="arsiv">
   <a class="arsiv-geri" href="/arsivlerim">Arşivlerime dön</a>
   <h1>Anime Arşivim</h1>
-  <p class="alt">Hazırlanıyor</p>
+{% assign animeler = site.data['anime-arsivi'].animeler | sort_natural: "ad" %}
+{% if animeler.size > 0 %}
+  <div class="arsiv-filtreler anime-filtreler" role="group" aria-label="Anime arşivini filtrele" hidden>
+    <label for="anime-ara">Ada göre ara
+      <input id="anime-ara" type="search" placeholder="Örn. Code Geass" autocomplete="off">
+    </label>
+    <label for="anime-durum">İzleme durumu
+      <select id="anime-durum">
+        <option value="">Tüm durumlar</option>
+        <option value="izliyorum">İzliyorum</option>
+        <option value="bitirdim">Bitirdim</option>
+        <option value="izleyecegim">İzleyeceğim</option>
+      </select>
+    </label>
+    <label for="anime-sirala">Sırala
+      <select id="anime-sirala">
+        <option value="ad">Ada göre</option>
+        <option value="puan">Puana göre</option>
+        <option value="son-izleme">Son izlemeye göre</option>
+      </select>
+    </label>
+  </div>
+  <p id="anime-sonuc" class="arsiv-durum" role="status" hidden></p>
+  <div class="anime-izgara">
+{% for anime in animeler %}
+    {% include anime-arsiv-kart.html anime=anime sira=forloop.index %}
+{% endfor %}
+  </div>
+{% else %}
+  <p class="alt">Henüz anime eklenmedi.</p>
+{% endif %}
 </main>
 <script src="/bildirim.js" defer></script>
 <script src="/uygulama.js" defer></script>
