@@ -50,7 +50,6 @@
     "Puanım":"My rating",
     "Kaldığım yer":"Where I left off",
     "Son izleme":"Last watched",
-    "Kapak kaynağı":"Cover source",
     "İzleme notları ve replikler":"Viewing notes and quotes",
     "Neleri beğendim":"What I liked",
     "Genel notum":"My notes",

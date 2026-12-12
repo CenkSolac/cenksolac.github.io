@@ -9,7 +9,6 @@
     {% assign kapak = '' %}
   {% endif %}
 {% endif %}
-{% assign kaynak_baslangic = anime.kapak_kaynagi | slice: 0, 8 %}
 {% assign son_izleme = '' %}
 {% if anime.son_izleme and anime.son_izleme != '' %}
   {% assign son_izleme = anime.son_izleme | date: "%Y-%m-%d" %}
@@ -59,9 +58,6 @@
 {% endif %}
 {% if son_izleme != '' %}
           <p class="anime-tarih"><span>Son izleme</span> <time datetime="{{ son_izleme | escape }}">{{ anime.son_izleme | date: "%d.%m.%Y" }}</time></p>
-{% endif %}
-{% if kapak != '' and kaynak_baslangic == 'https://' %}
-          <a class="anime-kaynak" href="{{ anime.kapak_kaynagi | escape }}">Kapak kaynağı</a>
 {% endif %}
         </div>
       </div>

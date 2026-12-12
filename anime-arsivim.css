@@ -102,13 +102,6 @@
   margin-inline-start: 4px;
 }
 
-.anime-kaynak {
-  display: inline-block;
-  margin-top: 8px;
-  font-size: 13px;
-  text-underline-offset: 3px;
-}
-
 .anime-ayrinti {
   border-top: 1px solid var(--cizgi);
 }
