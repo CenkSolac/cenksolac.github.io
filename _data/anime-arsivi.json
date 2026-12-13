@@ -1980,12 +1980,16 @@
       "ad": "Ling Long: Incarnation (Ling Cage)",
       "id": "ling-long",
       "kapak": "https://image.tmdb.org/t/p/original/sBcg8KOHFOYGIlXlv34Hg8T9Fe9.jpg",
-      "banner": "https://p1.toutiaoimg.com/origin/tos-cn-i-qvj2lq49k0/f6dd6acc87f643dbbf1ee8c946e2f95e.jpg",
+      "banner": "https://image.tmdb.org/t/p/w1280/cfugnMhtD79pkkb3Qd5gkIckB8h.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Yeryüzü yaşanmaz hâle gelince hayatta kalanlar, havadaki Deniz Feneri’ne sığınır. Mark ve ekibi kaynak bulmak için yeniden yüzeye iner.",
       "vitrin": false,
       "favorim": false,
       "wallpaperlar": [
+        {
+          "ad": "Deniz Feneri’nin altında",
+          "gorsel": "https://image.tmdb.org/t/p/w1280/cfugnMhtD79pkkb3Qd5gkIckB8h.jpg"
+        },
         {
           "ad": "Deniz Feneri ekibi",
           "gorsel": "https://p1.toutiaoimg.com/origin/tos-cn-i-qvj2lq49k0/f6dd6acc87f643dbbf1ee8c946e2f95e.jpg"
@@ -2000,19 +2004,22 @@
           "ad": "1. Sezon",
           "bolum_sayisi": 14,
           "puan": 10,
-          "ozel": false
+          "ozel": false,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w185/mEYJWjyCEF7suf55uUVl7jVATL2.jpg"
         },
         {
           "ad": "2. Sezon",
           "bolum_sayisi": 12,
           "puan": 7,
-          "ozel": false
+          "ozel": false,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w185/1Uv2lzIf8kyd3X5ripSIuRAkOjD.jpg"
         },
         {
           "ad": "1. Sezon özel bölümü",
           "bolum_sayisi": 1,
           "puan": null,
-          "ozel": true
+          "ozel": true,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w185/mEYJWjyCEF7suf55uUVl7jVATL2.jpg"
         }
       ],
       "izlendi_son": 17,
@@ -2026,12 +2033,172 @@
       "son_izleme": "",
       "bolumler": [
         {
+          "sezon": 1,
+          "bolum": 1,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/1",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/h3qReK3EYxU1Sb3VrPPNqoYh4t9.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 2,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/2",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/cgn3bBj9dyMAAPiHqp1YZUpOb9D.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 3,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/3",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/vYRPyqee7ojFJv4P7tU2jqQvNfk.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 4,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/4",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/c6IznvSUSHjyQQf2enjU4frM6By.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 5,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/5",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/lhZu0ITQSRFB2BlDVwxZ1plIcp1.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 6,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/6",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/4j3B5hyFdXvZrgv5CbeQSBQozcK.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 7,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/7",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/zeGJHYKKJqEY6vlaiR4lbIeCSf7.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 8,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/8",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/2tMksvuLUKufkRcvB9KFMw0vJp8.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 9,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/9",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/fuJxUqkGSYL10vDwA6P72KPGXiO.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 10,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/10",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/j89wbFUlKd2v2lcqOZ32JAB6AZ4.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 11,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/11",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/14ek3EcTQhnM4osnIFTHAByXvHc.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 12,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/12",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/9FZQJwPa5mLFuPtU6V1k19SiWwY.jpg"
+        },
+        {
+          "sezon": 1,
+          "bolum": 13,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/14",
+          "kart_adi": "Final · 1. Kısım"
+        },
+        {
+          "sezon": 1,
+          "bolum": 14,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/15",
+          "kart_adi": "Final · 2. Kısım"
+        },
+        {
+          "sezon": 2,
+          "bolum": 1,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/1",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/4CWYbmHTuwFoHqbuLLkcgT1X58I.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 2,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/2",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/5EcoSA2ZRjj3kejeY5HzIyjuge0.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 3,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/3",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/a8vubY5KgtwtYHJiUfbo4LkWfpG.jpg"
+        },
+        {
           "sezon": 2,
           "bolum": 4,
-          "durum": "izliyorum"
+          "durum": "izliyorum",
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/4",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/2NJKj2UJVyLdTJTKWu8NAao5oOv.jpg",
+          "izleme_adresi": "https://www.youtube.com/watch?v=frxmGl3HN8U"
+        },
+        {
+          "sezon": 2,
+          "bolum": 5,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/5",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/3Ll41VE8ctOUkXXbS076HFmWSsD.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 6,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/6",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/fxLCtnOaGoLMiZEFGuF6n5MHbqS.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 7,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/7",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/tCqSFBPaNT1EhUxcf28fkZe7pDK.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 8,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/8",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/os3nDX5GjxFvRspqVNMiU3oPRI3.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 9,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/9",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/pYmsiUJOTntFfI8xi8zv7UEy8yS.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 10,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/10",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/t1oNqsxSlvdJSkvAQv5nRkkNggR.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 11,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/11",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/3v0AZPmzxAyKG0GxYRoO3SPb3T1.jpg"
+        },
+        {
+          "sezon": 2,
+          "bolum": 12,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/12",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/9u9dNQa4yFzDrNRIHOn4EsI8IIT.jpg"
+        },
+        {
+          "bolum": 27,
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/16"
         }
       ],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "bolum_kartlari": true,
+      "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation"
     },
     {
       "ad": "Made in Abyss",

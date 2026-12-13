@@ -357,3 +357,227 @@
   from { transform: translate(-1%, 5%); opacity: .25; }
   to { transform: translate(1%, -9%); opacity: .75; }
 }
+
+/* Sezon seçicili seri sayfası */
+:root:has(.seri-sezonlu) { background: #11161d; }
+
+.seri-sayfa:has(.seri-sezonlu) {
+  --bg: #11161d;
+  --yuzey: #19222a;
+  --koyu: #141b22;
+  --cizgi: #34434e;
+  --yazi: #f0f5f7;
+  --soluk: #b4c1c9;
+  --vurgu: #b4e2db;
+}
+
+.seri-sezonlu .anime-seri-banner {
+  min-height: clamp(370px, 43vw, 480px);
+}
+
+.seri-sezonlu .seri-sahne::after {
+  background: linear-gradient(0deg, #11161dfc, #11161d91 51%, #11161d11 91%),
+    linear-gradient(90deg, #11161d88, transparent 80%);
+}
+
+.seri-sezonlu .seri-kor { display: none; }
+
+.seri-sezonlu .seri-banner-yazi {
+  display: flex;
+  gap: clamp(18px, 4vw, 34px);
+  align-items: end;
+  padding: clamp(20px, 4vw, 44px);
+}
+
+.seri-kahraman-kapak {
+  flex: 0 0 auto;
+  width: clamp(84px, 14vw, 144px);
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border: 1px solid var(--cizgi);
+  border-radius: 12px;
+}
+
+.seri-sezonlu .seri-banner-yazi h1 {
+  max-width: 19ch;
+  font-size: clamp(28px, 5vw, 64px);
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.seri-sezonlu .seri-banner-yazi p { max-width: 56ch; }
+
+.seri-sezonlu .seri-banner-ilerleme {
+  color: var(--vurgu);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.seri-sezonlu .seri-devam-dugmesi {
+  max-width: 100%;
+  color: var(--koyu);
+  background: var(--vurgu);
+}
+
+.seri-sezonlu .seri-yerlesim {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.seri-sezonlu .seri-yan,
+.seri-sezonlu .seri-bolumler { width: 100%; }
+
+.seri-sezonlu .seri-yan { order: 1; }
+
+.seri-sezonlu .seri-izleme-panel,
+.seri-sezonlu .seri-yan:not(:has(> .seri-panel:not(.seri-izleme-panel):not([hidden]))) { display: none; }
+
+.seri-sezon-secici {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(218px, 100%), 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.seri-sezon-secim {
+  display: flex;
+  min-width: 0;
+  min-height: 74px;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  text-align: start;
+  font: inherit;
+  color: var(--yazi);
+  background: var(--koyu);
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.seri-sezon-secim[aria-pressed="true"] {
+  background: var(--yuzey);
+  border-color: var(--vurgu);
+}
+
+.seri-sezon-secim:focus-visible {
+  outline: 2px solid var(--vurgu);
+  outline-offset: 2px;
+}
+
+.seri-sezon-kapagi {
+  width: 36px;
+  height: 54px;
+  flex: 0 0 auto;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.seri-sezon-secim-bilgi {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+}
+
+.seri-sezon-secim-adi { font-weight: 700; }
+
+.seri-sezon-secim-bilgi small {
+  color: var(--soluk);
+  font-size: 12px;
+}
+
+.seri-sezon-secim-puan {
+  color: var(--vurgu);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.seri-bolum-satirlari {
+  display: grid;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.seri-bolum-satirlari .seri-bolum-baslik {
+  display: flex;
+  flex-wrap: nowrap;
+  min-height: 65px;
+  gap: 12px;
+  padding: 6px 12px;
+}
+
+.seri-bolum-gorseli {
+  width: clamp(78px, 14vw, 124px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  flex: 0 0 auto;
+  object-fit: cover;
+  border-radius: 5px;
+  background: var(--yuzey);
+}
+
+.seri-bolum-satir-adi {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  gap: 2px;
+}
+
+.seri-bolum-satir-adi small { color: var(--soluk); }
+
+.seri-bolum-satirlari .seri-bolum-durum {
+  flex: 0 1 auto;
+  text-align: end;
+}
+
+.seri-bolum-baglantilar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.seri-bolume-atla { display: flex; gap: 8px; margin: 0 0 12px; }
+
+.seri-bolume-atla input,
+.seri-bolume-atla button {
+  color: var(--yazi);
+  background: var(--koyu);
+  border: 1px solid var(--cizgi);
+  border-radius: 6px;
+  font: inherit;
+  padding: 8px;
+}
+
+.seri-bolume-atla input { width: 7ch; }
+
+@media (max-width: 600px) {
+  .seri-sezonlu .anime-seri-banner { min-height: 0; }
+  .seri-sezonlu .seri-sahne { aspect-ratio: 16 / 9; }
+  .seri-sezonlu .seri-banner-yazi { align-items: start; gap: 12px; padding: 15px; }
+  .seri-sezonlu .seri-kahraman-kapak { width: 66px; }
+  .seri-sezonlu .seri-banner-yazi h1 { font-size: clamp(23px, 6.2vw, 32px); }
+  .seri-sezonlu .seri-banner-yazi p { font-size: 13px; }
+  .seri-sezonlu .seri-devam-dugmesi { font-size: 12px; }
+  .seri-sezonlu .seri-sezon-secici { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .seri-sezonlu .seri-sezon-secim { flex-wrap: wrap; gap: 6px; }
+  .seri-sezonlu .seri-sezon-kapagi { width: 26px; height: 39px; }
+  .seri-sezonlu .seri-sezon-secim-puan { margin-inline-start: auto; }
+}
+
+@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+  .seri-sezonlu .seri-sahne img {
+    animation: seri-banner-hareketi 19s ease-in-out infinite alternate;
+    transform-origin: 57% 50%;
+  }
+}
+
+@keyframes seri-banner-hareketi {
+  from { transform: scale(1); }
+  to { transform: scale(1.09); }
+}

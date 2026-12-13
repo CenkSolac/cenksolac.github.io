@@ -76,6 +76,7 @@ collections:
                 fields:
                   - {label: Görsel, name: gorsel, widget: image, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
                   - {label: Görsel adı, name: ad, widget: string, required: false}
+              - {label: Sezon seçicili seri düzeni, name: sezonlu_duzen, widget: boolean, default: false, required: false, hint: "Sezonları kart, bölümleri küçük resimli satır olarak gösterir."}
               - {label: Açılır bölüm kartları, name: bolum_kartlari, widget: boolean, default: false, required: false}
               - {label: Animecix seri bağlantısı, name: animecix_adresi, widget: string, required: false, hint: "Açılır bölüm kartlarında, bölüm bağlantısı yoksa bu adres kullanılır."}
               - label: Sezonlar
@@ -91,6 +92,7 @@ collections:
                   - {label: Bölüm sayısı, name: bolum_sayisi, widget: number, value_type: int, min: 1}
                   - {label: Sezon puanım (10 üzerinden), name: puan, widget: number, value_type: float, min: 0, max: 10, step: 0.5, required: false}
                   - {label: Özel bölümler, name: ozel, widget: boolean, default: false, required: false}
+                  - {label: Sezon kartı görseli, name: kart_gorseli, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
               - {label: Bu bölüme kadar izlendi, name: izlendi_son, widget: number, value_type: int, min: 1, required: false, hint: "Arka arkaya izlediğin son bölümün seri numarasını gir. Örnek 29, ilk 29 bölümü izlendi işaretler."}
               - label: Toplu bölüm durumları
                 name: durum_araliklari
@@ -142,6 +144,8 @@ collections:
                   - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1}
                   - {label: Bölüm durumu, name: durum, widget: select, options: [{label: İzleyeceğim, value: izleyecegim}, {label: İzliyorum, value: izliyorum}, {label: İzlendi, value: izlendi}, {label: İzlemedim, value: izlemedim}], required: false}
                   - {label: Karttaki bölüm adı, name: kart_adi, widget: string, required: false}
+                  - {label: Bölüm küçük resmi, name: kart_gorseli, widget: image, required: false, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
+                  - {label: Resmî bölüm izleme bağlantısı, name: izleme_adresi, widget: string, required: false}
                   - {label: Animecix bölüm bağlantısı, name: animecix_adresi, widget: string, required: false, hint: "Animecix’teki bölüm sayfasının https ile başlayan adresi."}
                   - {label: Kaldığım dakika, name: zaman, widget: string, required: false, pattern: ["^[0-9]{1,3}:[0-5][0-9]$", "Dakika:saniye biçiminde gir. Örnek 14:20."]}
                   - {label: Not başlığı, name: baslik, widget: string, required: false}

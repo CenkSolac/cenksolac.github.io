@@ -3,7 +3,9 @@
 {% capture kapak %}{% include anime-gorsel-url.html url=anime.kapak %}{% endcapture %}
 {% if banner == '' %}{% assign banner = kapak %}{% endif %}
 {% if include.webtoon %}{% capture okuma_adresi %}{% include anime-gorsel-url.html url=anime.okuma_adresi %}{% endcapture %}{% endif %}
-<div class="seri-icerik" data-kayit="{{ anime | jsonify | escape }}">
+{% assign sezonlu_duzen = false %}
+{% if anime.sezonlu_duzen and include.webtoon != true %}{% assign sezonlu_duzen = true %}{% endif %}
+<div class="seri-icerik{% if sezonlu_duzen %} seri-sezonlu{% endif %}" data-kayit="{{ anime | jsonify | escape }}">
   <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}{% if include.webtoon %}{% case anime.banner_yerlesimi %}{% when 'portre' %} webtoon-banner-portre{% when 'sigdir' %} webtoon-banner-tam{% endcase %}{% endif %}" aria-labelledby="seri-baslik">
 {% if banner != '' %}
     <div class="seri-sahne">
@@ -12,17 +14,25 @@
     </div>
 {% endif %}
     <div class="seri-banner-yazi">
-      <h1 id="seri-baslik" data-dil-yok>{{ anime.ad | escape }}</h1>
-{% if anime.kisa_aciklama and anime.kisa_aciklama != '' %}
-      <p data-dil-yok>{{ anime.kisa_aciklama | escape }}</p>
+{% if sezonlu_duzen and kapak != '' %}
+      <img class="seri-kahraman-kapak" src="{{ kapak | strip }}" width="150" height="225" alt="" decoding="async">
 {% endif %}
-      <a class="anime-banner-dugme" href="#bolumler">Bölümlere git</a>
+{% if sezonlu_duzen %}      <div>{% endif %}
+        <h1 id="seri-baslik" data-dil-yok>{{ anime.ad | escape }}</h1>
+{% if sezonlu_duzen %}
+        <p class="seri-banner-ilerleme" hidden data-dil-yok></p>
+{% endif %}
+{% if anime.kisa_aciklama and anime.kisa_aciklama != '' %}
+        <p data-dil-yok>{{ anime.kisa_aciklama | escape }}</p>
+{% endif %}
+        <a class="anime-banner-dugme{% if sezonlu_duzen %} seri-devam-dugmesi{% endif %}" href="#bolumler"{% if sezonlu_duzen %} data-dil-yok{% endif %}>Bölümlere git</a>
+{% if sezonlu_duzen %}      </div>{% endif %}
     </div>
   </section>
 
   <div class="seri-yerlesim">
     <aside class="seri-yan">
-      <section class="seri-panel" aria-labelledby="seri-izleme-baslik">
+      <section class="seri-panel{% if sezonlu_duzen %} seri-izleme-panel{% endif %}" aria-labelledby="seri-izleme-baslik">
         <h2 id="seri-izleme-baslik">{% if include.webtoon %}Okuma durumum{% else %}İzleme durumum{% endif %}</h2>
 {% case anime.durum %}
   {% when 'izliyorum' %}<p>{% if include.webtoon %}Okuyorum{% else %}İzliyorum{% endif %}</p>
@@ -48,7 +58,7 @@
 {% assign anime_genel_not = anime.not | default: '' | strip %}
 {% if anime_begeni != '' or anime_genel_not != '' %}
       <section class="seri-panel" aria-labelledby="seri-notlar-baslik">
-        <h2 id="seri-notlar-baslik">Notlarım</h2>
+        <h2 id="seri-notlar-baslik">{% if sezonlu_duzen %}Genel notlarım{% else %}Notlarım{% endif %}</h2>
         {% assign alanlar = "begendiklerim,not" | split: "," %}
         {% for alan in alanlar %}
           {% assign metin = anime[alan] | default: '' | strip %}
@@ -71,7 +81,7 @@
     </aside>
 
     <section class="seri-bolumler" id="bolumler" aria-labelledby="seri-bolumler-baslik">
-      <h2 id="seri-bolumler-baslik">Bölüm listesi</h2>
+      <h2 id="seri-bolumler-baslik">{% if sezonlu_duzen %}Bölümler{% else %}Bölüm listesi{% endif %}</h2>
       <p class="seri-soluk" id="seri-bolum-yok" hidden>Henüz bölüm eklenmedi.</p>
       <div id="seri-sezonlar"></div>
     </section>
@@ -79,7 +89,7 @@
 
 {% if anime.wallpaperlar.size > 0 %}
   <section class="seri-galeri" aria-labelledby="seri-galeri-baslik">
-    <h2 id="seri-galeri-baslik">Wallpaper galerisi</h2>
+    <h2 id="seri-galeri-baslik">{% if sezonlu_duzen %}Görseller{% else %}Wallpaper galerisi{% endif %}</h2>
     <div class="seri-galeri-izgara">
       {% for resim in anime.wallpaperlar %}
         {% capture gorsel %}{% include anime-gorsel-url.html url=resim.gorsel %}{% endcapture %}
