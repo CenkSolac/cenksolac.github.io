@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destekçiler | CenkSolac</title>
+<meta name="description" content="CenkSolac'ın TikTok canlı yayınlarında hediye gönderen, beğenen, takip eden ve paylaşan izleyicilerin kalıcı listesi.">
+<link rel="stylesheet" href="style.css?v=4">
+<link rel="preload" href="/fonts/outfit.woff" as="font" type="font/woff" crossorigin>
+<!-- arama-ayarlari -->
+<link rel="canonical" href="https://cenksolac.com/destekciler">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="/manifest.webmanifest">
+<script src="/bakim.js"></script>
+<script src="/dil.js"></script>
+<script src="/arkaplan.js"></script>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CenkSolac">
+<meta property="og:site_name" content="CenkSolac">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Destekçiler | CenkSolac">
+<meta property="og:description" content="TikTok canlı yayınlarımda beni destekleyen izleyicilerin kalıcı listesi.">
+<meta property="og:url" content="https://cenksolac.com/destekciler">
+<meta property="og:image" content="https://cenksolac.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CenkSolac: Mob Pazarı, web novel ve canlı yayın">
+<meta name="twitter:image" content="https://cenksolac.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.ds-toplam{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px;margin:0 0 26px}
+.ds-toplam div{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;padding:12px 14px}
+.ds-toplam b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+.ds-toplam span{color:var(--soluk);font-size:14px}
+.ds-arac{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px}
+.ds-arac input,.ds-arac select{font:inherit;color:var(--yazi);background:var(--yuzey);border:1px solid var(--cizgi);border-radius:10px;padding:8px 12px}
+.ds-arac input{flex:1 1 180px;min-width:0}
+.ds-tablo td,.ds-tablo th{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ds-tablo td:nth-child(2),.ds-tablo th:nth-child(2){text-align:left;white-space:normal}
+.ds-tablo td:first-child,.ds-tablo th:first-child{text-align:left;color:var(--soluk);width:2.5em}
+.ds-tablo small{display:block;color:var(--soluk);font-size:13px}
+.ds-tablo a{color:inherit;text-decoration:none}
+.ds-tablo a:hover small{color:var(--vurgu)}
+.ds-ilk td:nth-child(2){font-weight:700}
+.ds-kucuk{color:var(--soluk);font-size:14px}
+@media (max-width:560px){.ds-gizle{display:none}}
+</style>
+</head>
+<body>
+<header class="ust">
+  <a class="marka" href="/">CenkSolac</a>
+  <nav><a href="novel">Novel</a><a href="canliyayin">Canlı yayın</a><a href="mobpazari">Mob Pazarı</a><a href="gunluk">Günlük</a><a href="minecraft">Minecraft</a><a href="destekciler" aria-current="page">Destekçiler</a></nav>
+</header>
+<main id="app"><p class="bos">Yükleniyor...</p><noscript><p class="bos">Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</p></noscript></main>
+<script>
+(function(){
+const EN=(window.Dil&&Dil.dil)==="en";
+const T=(tr,en)=>EN?en:tr;
+const app=document.getElementById("app");
+function e(t,c,x){const n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=x;return n}
+const say=n=>Number(n||0).toLocaleString(EN?"en-US":"tr-TR");
+const AY=EN?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]:["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const tarih=t=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(t||"");return m?(+m[3])+" "+AY[m[2]-1]+" "+m[1]:""};
+const TIKTOK=/^[A-Za-z0-9._]{1,40}$/;
+
+app.replaceChildren(e("h1",null,T("Destekçiler","Supporters")),
+  e("p","alt",T("TikTok canlı yayınlarımda hediye gönderen, beğenen, takip eden ve paylaşan herkes. Liste yayın sırasında ve yayın bitince kendiliğinden güncellenir. Hepinize teşekkürler!",
+    "Everyone who sent gifts, liked, followed or shared during my TikTok LIVE streams. The list updates by itself during and after each stream. Thank you all!")));
+
+fetch("/veri/destekciler.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(ciz).catch(()=>{
+  app.append(e("p","bos",T("Henüz kayıt yok. İlk yayından sonra burada görünecek.","No records yet. They will show up here after the first stream.")));
+});
+
+function ciz(d){
+  const t=d.toplam||{};
+  const kutu=e("div","ds-toplam");
+  [[t.kisi,T("destekçi","supporters")],[t.jeton,T("jeton hediye","coins gifted")],[t.begeni,T("beğeni","likes")],[t.takip,T("takipçi","followers")],[t.paylasim,T("paylaşım","shares")],[t.yayin,T("yayın","streams")]]
+    .forEach(([n,ad])=>{const k=e("div");k.append(e("b",null,say(n)),e("span",null,ad));kutu.append(k)});
+  app.append(kutu);
+
+  const sekmeler=e("div","sekmeler");
+  const son=d.son_yayin&&d.son_yayin.kisiler&&d.son_yayin.kisiler.length?d.son_yayin:null;
+  const listeler=[{ad:T("Tüm zamanlar","All time"),kisiler:d.kisiler||[],tum:true}];
+  if(son)listeler.push({ad:(son.bitti?T("Son yayın","Last stream"):T("Şu anki yayın","Current stream"))+" · "+tarih(son.tarih),kisiler:son.kisiler,tum:false});
+  let aktif=listeler[0];
+  const arac=e("div","ds-arac");
+  const ara=e("input");ara.type="search";ara.placeholder=T("İsim ara","Search name");ara.setAttribute("aria-label",ara.placeholder);
+  const sira=e("select");sira.setAttribute("aria-label",T("Sıralama","Sort by"));
+  [["jeton",T("En çok jeton","Most coins")],["begeni",T("En çok beğeni","Most likes")],["paylasim",T("En çok paylaşım","Most shares")]].forEach(([v,a])=>{const o=e("option",null,a);o.value=v;sira.append(o)});
+  arac.append(ara,sira);
+  const tablo=e("table","ds-tablo"),govde=e("tbody");
+  tablo.append(e("thead"),govde);
+  listeler.forEach(l=>{const b=e("button","sekme"+(l===aktif?" aktif":""),l.ad);b.type="button";b.onclick=()=>{aktif=l;[...sekmeler.children].forEach(x=>x.classList.toggle("aktif",x===b));yenile()};sekmeler.append(b)});
+  if(listeler.length>1)app.append(sekmeler);
+  app.append(arac,tablo);
+  const not=e("p","ds-kucuk");
+  not.textContent=T("Son güncelleme: ","Last update: ")+(d.guncelleme?new Date(d.guncelleme).toLocaleString(EN?"en-GB":"tr-TR",{dateStyle:"medium",timeStyle:"short"}):"-")+T(". Listede görünmek istemiyorsan Discord'dan yazman yeterli.",". If you'd rather not be listed, just message me on Discord.");
+  app.append(not);
+  ara.oninput=yenile;sira.onchange=yenile;
+  yenile();
+
+  function yenile(){
+    const s=sira.value,q=ara.value.trim().toLocaleLowerCase("tr");
+    const tr=e("tr");
+    ["#",T("İzleyici","Viewer"),T("Jeton","Coins"),T("Beğeni","Likes"),T("Paylaşım","Shares"),T("Takip","Follow")].forEach((h,i)=>{const th=e("th",i===4?"ds-gizle":null,h);tr.append(th)});
+    tablo.tHead.replaceChildren(tr);
+    const sirali=aktif.kisiler.slice().sort((a,b)=>(b[s]||0)-(a[s]||0)||(b.jeton||0)-(a.jeton||0)||(b.begeni||0)-(a.begeni||0));
+    const sonuc=sirali.map((k,i)=>[k,i+1]).filter(([k])=>!q||String(k.ad||"").toLocaleLowerCase("tr").includes(q)||String(k.kullanici||"").toLowerCase().includes(q)).slice(0,300);
+    govde.replaceChildren();
+    if(!sonuc.length){const r=e("tr"),c=e("td",null,T("Kimse bulunamadı.","Nobody found."));c.colSpan=6;r.append(c);govde.append(r);return}
+    sonuc.forEach(([k,n])=>{
+      const r=e("tr",n<=3?"ds-ilk":null);
+      r.append(e("td",null,n<=3?["🥇","🥈","🥉"][n-1]:String(n)));
+      const ad=e("td");
+      const icerik=e("span");icerik.append(document.createTextNode(k.ad||k.kullanici||"?"));
+      if(k.kullanici&&k.kullanici!==k.ad)icerik.append(e("small",null,"@"+k.kullanici));
+      if(aktif.tum&&k.en_cok_hediye)icerik.append(e("small",null,T("En sevdiği hediye: ","Favorite gift: ")+k.en_cok_hediye));
+      if(k.kullanici&&TIKTOK.test(k.kullanici)){const a=e("a");a.href="https://www.tiktok.com/@"+k.kullanici;a.target="_blank";a.rel="noopener noreferrer nofollow";a.append(icerik);ad.append(a)}else ad.append(icerik);
+      r.append(ad,e("td",null,say(k.jeton)),e("td",null,say(k.begeni)),e("td","ds-gizle",say(k.paylasim)),e("td",null,k.takip?"✓":""));
+      govde.append(r);
+    });
+  }
+}
+})();
+</script>
+<script src="/bildirim.js" defer></script>
+<script src="/uygulama.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9599270e81e478da7f01f26d0834670"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
