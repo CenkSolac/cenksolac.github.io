@@ -180,12 +180,547 @@
       "begendiklerim_spoiler": false,
       "not": "MÜq",
       "not_spoiler": false,
-      "bolumler": [],
+      "bolumler": [
+        {
+          "sezon": 1,
+          "bolum": 1,
+          "kart_adi": "Günümüzden 2000 Yıl Sonraki Sana",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/1"
+        },
+        {
+          "sezon": 1,
+          "bolum": 2,
+          "kart_adi": "O Gün",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/2"
+        },
+        {
+          "sezon": 1,
+          "bolum": 3,
+          "kart_adi": "Umutsuzluğun Ortasında Belirsiz Bir Işık",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/3"
+        },
+        {
+          "sezon": 1,
+          "bolum": 4,
+          "kart_adi": "Mezuniyet Gecesi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/4"
+        },
+        {
+          "sezon": 1,
+          "bolum": 5,
+          "kart_adi": "İlk Muharebe",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/5"
+        },
+        {
+          "sezon": 1,
+          "bolum": 6,
+          "kart_adi": "Kızın Gözünden Dünya",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/6"
+        },
+        {
+          "sezon": 1,
+          "bolum": 7,
+          "kart_adi": "Küçük Bir Kılıç",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/7"
+        },
+        {
+          "sezon": 1,
+          "bolum": 8,
+          "kart_adi": "Onun Kalp Atışını Duyabilirim",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/8"
+        },
+        {
+          "sezon": 1,
+          "bolum": 9,
+          "kart_adi": "Sol Kol Nerede",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/9"
+        },
+        {
+          "sezon": 1,
+          "bolum": 10,
+          "kart_adi": "Cevap",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/10"
+        },
+        {
+          "sezon": 1,
+          "bolum": 11,
+          "kart_adi": "Simge",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/11"
+        },
+        {
+          "sezon": 1,
+          "bolum": 12,
+          "kart_adi": "Yara",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/12"
+        },
+        {
+          "sezon": 1,
+          "bolum": 13,
+          "kart_adi": "Temel İhtiyaçlar",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/13"
+        },
+        {
+          "sezon": 1,
+          "bolum": 14,
+          "kart_adi": "Gözlerinin İçine Bakamazsın",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/14"
+        },
+        {
+          "sezon": 1,
+          "bolum": 15,
+          "kart_adi": "Özel Harekat Bölüğü",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/15"
+        },
+        {
+          "sezon": 1,
+          "bolum": 16,
+          "kart_adi": "Şimdi Ne Yapmalı?",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/16"
+        },
+        {
+          "sezon": 1,
+          "bolum": 17,
+          "kart_adi": "Dişi Dev",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/17"
+        },
+        {
+          "sezon": 1,
+          "bolum": 18,
+          "kart_adi": "Dev Ağaçlar Ormanı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/18"
+        },
+        {
+          "sezon": 1,
+          "bolum": 19,
+          "kart_adi": "Isırık",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/19"
+        },
+        {
+          "sezon": 1,
+          "bolum": 20,
+          "kart_adi": "Erwin Smith",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/20"
+        },
+        {
+          "sezon": 1,
+          "bolum": 21,
+          "kart_adi": "Bitirici Darbe",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/21"
+        },
+        {
+          "sezon": 1,
+          "bolum": 22,
+          "kart_adi": "Mağlup Edilmiş",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/22"
+        },
+        {
+          "sezon": 1,
+          "bolum": 23,
+          "kart_adi": "Gülümseme",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/23"
+        },
+        {
+          "sezon": 1,
+          "bolum": 24,
+          "kart_adi": "Merhamet",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/24"
+        },
+        {
+          "sezon": 1,
+          "bolum": 25,
+          "kart_adi": "Sur",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/25"
+        },
+        {
+          "sezon": 2,
+          "bolum": 1,
+          "kart_adi": "Canavar Dev",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/1"
+        },
+        {
+          "sezon": 2,
+          "bolum": 2,
+          "kart_adi": "Ben Geldim",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/2"
+        },
+        {
+          "sezon": 2,
+          "bolum": 3,
+          "kart_adi": "Güneybatıya Doğru",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/3"
+        },
+        {
+          "sezon": 2,
+          "bolum": 4,
+          "kart_adi": "Asker",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/4"
+        },
+        {
+          "sezon": 2,
+          "bolum": 5,
+          "kart_adi": "Historia",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/5"
+        },
+        {
+          "sezon": 2,
+          "bolum": 6,
+          "kart_adi": "Savaşçı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/6"
+        },
+        {
+          "sezon": 2,
+          "bolum": 7,
+          "kart_adi": "Yakın Dövüş",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/7"
+        },
+        {
+          "sezon": 2,
+          "bolum": 8,
+          "kart_adi": "Avcılar",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/8"
+        },
+        {
+          "sezon": 2,
+          "bolum": 9,
+          "kart_adi": "Gedik",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/9"
+        },
+        {
+          "sezon": 2,
+          "bolum": 10,
+          "kart_adi": "Çocuklar",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/10"
+        },
+        {
+          "sezon": 2,
+          "bolum": 11,
+          "kart_adi": "Hücum",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/11"
+        },
+        {
+          "sezon": 2,
+          "bolum": 12,
+          "kart_adi": "Çığlık",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/12"
+        },
+        {
+          "sezon": 3,
+          "bolum": 1,
+          "kart_adi": "Duman İşareti",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/1"
+        },
+        {
+          "sezon": 3,
+          "bolum": 2,
+          "kart_adi": "Acı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/2"
+        },
+        {
+          "sezon": 3,
+          "bolum": 3,
+          "kart_adi": "Eski Hikâye",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/3"
+        },
+        {
+          "sezon": 3,
+          "bolum": 4,
+          "kart_adi": "Güven",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/4"
+        },
+        {
+          "sezon": 3,
+          "bolum": 5,
+          "kart_adi": "Yanıt",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/5"
+        },
+        {
+          "sezon": 3,
+          "bolum": 6,
+          "kart_adi": "Günah",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/6"
+        },
+        {
+          "sezon": 3,
+          "bolum": 7,
+          "kart_adi": "İstek",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/7"
+        },
+        {
+          "sezon": 3,
+          "bolum": 8,
+          "kart_adi": "Orvud Bölgesi Surlarının Dışı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/8"
+        },
+        {
+          "sezon": 3,
+          "bolum": 9,
+          "kart_adi": "Surların Hâkimi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/9"
+        },
+        {
+          "sezon": 3,
+          "bolum": 10,
+          "kart_adi": "Dostlar",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/10"
+        },
+        {
+          "sezon": 3,
+          "bolum": 11,
+          "kart_adi": "Seyirci",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/11"
+        },
+        {
+          "sezon": 3,
+          "bolum": 12,
+          "kart_adi": "Suru Geri Alma Operasyonu Gecesi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/12"
+        },
+        {
+          "sezon": 3,
+          "bolum": 13,
+          "kart_adi": "Her Şeyin Başladığı Şehir",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/13"
+        },
+        {
+          "sezon": 3,
+          "bolum": 14,
+          "kart_adi": "Yıldırım Mızrağı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/14"
+        },
+        {
+          "sezon": 3,
+          "bolum": 15,
+          "kart_adi": "Düşüş",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/15"
+        },
+        {
+          "sezon": 3,
+          "bolum": 16,
+          "kart_adi": "Mükemmel Oyun",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/16"
+        },
+        {
+          "sezon": 3,
+          "bolum": 17,
+          "kart_adi": "Kahraman",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/17"
+        },
+        {
+          "sezon": 3,
+          "bolum": 18,
+          "kart_adi": "Gece Yarısı Güneşi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/18"
+        },
+        {
+          "sezon": 3,
+          "bolum": 19,
+          "kart_adi": "Bodrum Kat",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/19"
+        },
+        {
+          "sezon": 3,
+          "bolum": 20,
+          "kart_adi": "O Gün",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/20"
+        },
+        {
+          "sezon": 3,
+          "bolum": 21,
+          "kart_adi": "Saldırı Devi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/21"
+        },
+        {
+          "sezon": 3,
+          "bolum": 22,
+          "kart_adi": "Surların Ötesi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/22"
+        },
+        {
+          "sezon": 4,
+          "bolum": 1,
+          "kart_adi": "Denizin Ötesi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/1"
+        },
+        {
+          "sezon": 4,
+          "bolum": 2,
+          "kart_adi": "Gece Yarısı Treni",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/2"
+        },
+        {
+          "sezon": 4,
+          "bolum": 3,
+          "kart_adi": "Umut Kapısı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/3"
+        },
+        {
+          "sezon": 4,
+          "bolum": 4,
+          "kart_adi": "Elden Ele",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/4"
+        },
+        {
+          "sezon": 4,
+          "bolum": 5,
+          "kart_adi": "Savaş İlanı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/5"
+        },
+        {
+          "sezon": 4,
+          "bolum": 6,
+          "kart_adi": "Savaş Çekiçli Dev",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/6"
+        },
+        {
+          "sezon": 4,
+          "bolum": 7,
+          "kart_adi": "Saldırı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/7"
+        },
+        {
+          "sezon": 4,
+          "bolum": 8,
+          "kart_adi": "Suikast Kurşunu",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/8"
+        },
+        {
+          "sezon": 4,
+          "bolum": 9,
+          "kart_adi": "Gönüllü Askerler",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/9"
+        },
+        {
+          "sezon": 4,
+          "bolum": 10,
+          "kart_adi": "Sert Tartışma",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/10"
+        },
+        {
+          "sezon": 4,
+          "bolum": 11,
+          "kart_adi": "Sahtekâr",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/11"
+        },
+        {
+          "sezon": 4,
+          "bolum": 12,
+          "kart_adi": "Yol Gösterenler",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/12"
+        },
+        {
+          "sezon": 4,
+          "bolum": 13,
+          "kart_adi": "Ormanın Çocukları",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/13"
+        },
+        {
+          "sezon": 4,
+          "bolum": 14,
+          "kart_adi": "Hiddet",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/14"
+        },
+        {
+          "sezon": 4,
+          "bolum": 15,
+          "kart_adi": "Yegâne Kurtuluş",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/15"
+        },
+        {
+          "sezon": 4,
+          "bolum": 16,
+          "kart_adi": "Yer ve Gök",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/16"
+        },
+        {
+          "sezon": 4,
+          "bolum": 17,
+          "kart_adi": "Yargı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/17"
+        },
+        {
+          "sezon": 4,
+          "bolum": 18,
+          "kart_adi": "Oyuna Getirmek",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/18"
+        },
+        {
+          "sezon": 4,
+          "bolum": 19,
+          "kart_adi": "Ağabey ve Erkek Kardeş",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/19"
+        },
+        {
+          "sezon": 4,
+          "bolum": 20,
+          "kart_adi": "Geleceğin Anıları",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/20"
+        },
+        {
+          "sezon": 4,
+          "bolum": 21,
+          "kart_adi": "Günümüzden 2000 Yıl Önceki Senden",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/21"
+        },
+        {
+          "sezon": 4,
+          "bolum": 22,
+          "kart_adi": "Çözünme",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/22"
+        },
+        {
+          "sezon": 4,
+          "bolum": 23,
+          "kart_adi": "Gün Batımı Kızıllığı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/23"
+        },
+        {
+          "sezon": 4,
+          "bolum": 24,
+          "kart_adi": "Haysiyet",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/24"
+        },
+        {
+          "sezon": 4,
+          "bolum": 25,
+          "kart_adi": "Sonun Gecesi",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/25"
+        },
+        {
+          "sezon": 4,
+          "bolum": 26,
+          "kart_adi": "Hain",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/26"
+        },
+        {
+          "sezon": 4,
+          "bolum": 27,
+          "kart_adi": "Geçmişe Dair",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/27"
+        },
+        {
+          "sezon": 4,
+          "bolum": 28,
+          "kart_adi": "İnsanlığın Şafağı",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/28"
+        },
+        {
+          "bolum": 88,
+          "kart_adi": "Final Sezonu 3. Kısım",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/29"
+        },
+        {
+          "bolum": 89,
+          "kart_adi": "Final Sezonu 4. Kısım",
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/30"
+        }
+      ],
       "replikler": [],
       "kapak_kaynagi": "https://www.empireposter.de/Attack-on-Titan-Poster-Key-Art",
       "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l4FGJNp2v7ZKs5oVW",
       "favorim": true,
-      "bolum_puani": 10
+      "bolum_puani": 10,
+      "bolum_kartlari": true,
+      "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin"
     },
     {
       "ad": "No Game No Life",

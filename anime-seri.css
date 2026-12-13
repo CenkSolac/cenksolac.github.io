@@ -263,6 +263,75 @@
 .seri-bolum-durum.izlendi { color: #a9e5c3; }
 .seri-bolum-durum.izliyorum { color: #ffd08c; }
 
+.seri-bolum-kartlari {
+  grid-template-columns: repeat(auto-fill, minmax(min(178px, 100%), 1fr));
+}
+
+.seri-bolum-karti > summary {
+  position: relative;
+  border-radius: 7px;
+}
+
+.seri-bolum-karti > summary::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 17px;
+  inset-inline-end: 15px;
+  width: 6px;
+  height: 6px;
+  border: solid var(--vurgu);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.seri-bolum-karti[open] > summary::after { transform: rotate(225deg); }
+
+.seri-bolum-karti > summary .seri-bolum-baslik {
+  min-height: 44px;
+  padding: 10px 34px 10px 12px;
+}
+
+.seri-bolum-numara {
+  flex-basis: 100%;
+  color: var(--vurgu);
+  font-size: 12px;
+}
+
+.seri-bolum-adi {
+  flex-basis: 100%;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.seri-bolum-panel {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--cizgi);
+}
+
+.seri-bolum-panel h4 { margin: 0; }
+
+.seri-animecix {
+  justify-self: start;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding-inline: 13px;
+  border-radius: 8px;
+  background: var(--vurgu);
+  color: var(--koyu);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.seri-animecix:hover { text-decoration: underline; }
+
+.seri-animecix:focus-visible {
+  outline: 2px solid var(--vurgu);
+  outline-offset: 3px;
+}
+
 .seri-galeri {
   margin-top: 28px;
 }
