@@ -1217,6 +1217,279 @@
       "son_izleme": "",
       "bolumler": [],
       "replikler": []
+    },
+    {
+      "ad": "The Rising of the Shield Hero (Tate no Yuusha no Nariagari)",
+      "id": "the-rising-of-the-shield-hero",
+      "kapak": "https://images.justwatch.com/poster/241519566/s718/season-1.jpg",
+      "banner": "https://wallpapercat.com/w/middle-retina/c/d/d/1646519-3840x2160-desktop-4k-the-rising-of-the-shield-hero-wallpaper.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Başka bir dünyaya çağrılan Naofumi, Kalkan Kahramanı olarak Raphtalia ve Filo’yla birlikte yaklaşan Dalgalar’a karşı koyar.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Naofumi ve Raphtalia",
+          "gorsel": "https://wallpapercat.com/w/middle-retina/c/d/d/1646519-3840x2160-desktop-4k-the-rising-of-the-shield-hero-wallpaper.jpg"
+        },
+        {
+          "ad": "Kalkan Kahramanı ve ekibi",
+          "gorsel": "https://www.baltana.com/files/wallpapers-26/The-Rising-of-The-Shield-Hero-Anime-Novel-HQ-Background-Wallpaper-83725.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25,
+          "puan": 10,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 13,
+          "puan": 4,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": null,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "The Amazing Digital Circus (TADC)",
+      "id": "the-amazing-digital-circus",
+      "kapak": "https://m.media-amazon.com/images/M/MV5BZDRhZDU1NDItMDhmZi00ODI2LWFhZmEtYzVhMzQ4OGM0ZjhmXkEyXkFqcGc%40._V1_.jpg",
+      "banner": "https://static.wixstatic.com/media/84ed6a_e3bac825d5c140a4a665ba898b3ff51b~mv2.png",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Pomni, Caine’in yönettiği tuhaf bir dijital sirkte mahsur kalır ve oradan çıkmanın bir yolunu arar.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Sirkin ekibi",
+          "gorsel": "https://static.wixstatic.com/media/84ed6a_e3bac825d5c140a4a665ba898b3ff51b~mv2.png"
+        },
+        {
+          "ad": "Sirkin sahnesi",
+          "gorsel": "https://static.wixstatic.com/media/84ed6a_81e08fbb05a948ab9528be205a147792~mv2.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 9,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 10,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Lord of Mysteries",
+      "id": "lord-of-mysteries",
+      "kapak": "https://image.tmdb.org/t/p/original/dkY73BH8fM37NZpYtsJayuxFUZu.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/1KFT9OWPSehLkUuq6W5x2ji4aMp.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Gizemli bir dünyada Klein Moretti olarak uyanan Zhou Mingrui, okült güçlerin ve gizli cemiyetlerin izini sürer.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Klein Moretti",
+          "gorsel": "https://image.tmdb.org/t/p/original/1KFT9OWPSehLkUuq6W5x2ji4aMp.jpg"
+        },
+        {
+          "ad": "Dikey seri görseli",
+          "gorsel": "https://static.wikia.nocookie.net/lord-of-the-mystery/images/d/de/Donghua_Key_Visual_Episode_13.jpeg/revision/latest/scale-to-width-down/1200?cb=20250913032757"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Özel bölümler",
+          "bolum_sayisi": 3,
+          "puan": null,
+          "ozel": true
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 7,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "To Your Eternity (Fumetsu no Anata e)",
+      "id": "to-your-eternity",
+      "kapak": "https://image.tmdb.org/t/p/original/bDhrpciTXfzOO1m2F7dyWskC1yK.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/bR95oAEjGFITq7gJrskNSeGqZnX.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Biçim değiştirebilen ölümsüz Fushi, yolculuğunda tanıştığı insanlardan bağ kurmayı ve kayıpla yaşamayı öğrenir.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Fushi ve açık gökyüzü",
+          "gorsel": "https://image.tmdb.org/t/p/original/bR95oAEjGFITq7gJrskNSeGqZnX.jpg"
+        },
+        {
+          "ad": "Ormanın içindeki karşılaşma",
+          "gorsel": "https://store.crunchyroll.com/on/demandware.static/-/Sites-crunchyroll-master-catalog/default/dw34e40652/images/7630017516817_7630017518262-screenshot-3_5.png"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 20,
+          "puan": 8,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 20,
+          "puan": 8,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 22,
+          "puan": 5,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": null,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Tunshi Xingkong (Swallowed Star)",
+      "id": "tunshi-xingkong",
+      "kapak": "https://images.justwatch.com/poster/309834475/s718/staffel-1.jpg",
+      "banner": "https://q6.itc.cn/images01/20251105/2283eebacdee47578cafc9295e17d146.jpeg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Luo Feng, canavarların tehdit ettiği Dünya’da savaşçı olur ve yolculuğu uzaya kadar uzanır.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Luo Feng’in zırhı",
+          "gorsel": "https://q6.itc.cn/images01/20251105/2283eebacdee47578cafc9295e17d146.jpeg"
+        },
+        {
+          "ad": "Luo Feng ve ateş",
+          "gorsel": "https://pic.bstarstatic.com/ugc/3bcf220591c0e8ef4b0cc8398dd8525b.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "Ana seri",
+          "bolum_sayisi": 253,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": 165,
+      "durum_araliklari": [],
+      "durum": "izliyorum",
+      "puan": 9.5,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Ling Long: Incarnation (Ling Cage)",
+      "id": "ling-long",
+      "kapak": "https://image.tmdb.org/t/p/original/sBcg8KOHFOYGIlXlv34Hg8T9Fe9.jpg",
+      "banner": "https://p1.toutiaoimg.com/origin/tos-cn-i-qvj2lq49k0/f6dd6acc87f643dbbf1ee8c946e2f95e.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Yeryüzü yaşanmaz hâle gelince hayatta kalanlar, havadaki Deniz Feneri’ne sığınır. Mark ve ekibi kaynak bulmak için yeniden yüzeye iner.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Deniz Feneri ekibi",
+          "gorsel": "https://p1.toutiaoimg.com/origin/tos-cn-i-qvj2lq49k0/f6dd6acc87f643dbbf1ee8c946e2f95e.jpg"
+        },
+        {
+          "ad": "Bai Yuekui",
+          "gorsel": "https://i0.hdslb.com/bfs/bangumi/image/e8b82ecc0fbd7c69a1e0a84a0f74c1da7bc85cfd.png"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 14,
+          "puan": 10,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": 7,
+          "ozel": false
+        },
+        {
+          "ad": "1. Sezon özel bölümü",
+          "bolum_sayisi": 1,
+          "puan": null,
+          "ozel": true
+        }
+      ],
+      "izlendi_son": 17,
+      "durum_araliklari": [],
+      "durum": "izliyorum",
+      "puan": null,
+      "ilerleme": {
+        "sezon": 2,
+        "bolum": 4
+      },
+      "son_izleme": "",
+      "bolumler": [
+        {
+          "sezon": 2,
+          "bolum": 4,
+          "durum": "izliyorum"
+        }
+      ],
+      "replikler": []
     }
   ]
 }
