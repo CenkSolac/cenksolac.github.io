@@ -90,6 +90,8 @@
     "Sezon":"Season",
     "Bölüm":"Episode",
     "Arşivlerim":"My Archives",
+    "Destekçiler":"Supporters",
+    "Yayınlarımda hediye atan, beğenen ve takip eden herkes.":"Everyone who sends gifts, likes and follows during my streams.",
     "Anime Arşivim":"My Anime Archive",
     "Webtoon Arşivim":"My Webtoon Archive",
     "Webtoon arşivini filtrele":"Filter the webtoon archive",
