@@ -896,6 +896,51 @@
       "not_spoiler": false,
       "bolumler": [],
       "replikler": []
+    },
+    {
+      "ad": "Cyberpunk: Edgerunners",
+      "id": "cyberpunk-edgerunners",
+      "kapak": "https://images.ctfassets.net/4cd45et68cgf/3LfPVphxVrIvcBhiEUIGHm/3e63ab3145c0eda39d75c0861f5268e3/JA_CyberpunkE_S1_Main_Vertical_27x40_RGB_PRE.jpg",
+      "banner": "https://truth.bahamut.com.tw/s01/202209/ec1c120662f6213bf61319e53f01055b.JPG",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "David Martinez, Night City’de hayatta kalmak için bir edgerunner ekibine katılır. İkinci sezon aynı şehre yeni karakterlerle döner.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "David Martinez · Night City",
+          "gorsel": "https://truth.bahamut.com.tw/s01/202209/ec1c120662f6213bf61319e53f01055b.JPG"
+        },
+        {
+          "ad": "Lucy · Ay ışığı",
+          "gorsel": "https://www.gamesider.com/sites/websites_frgsg/files/styles/1200x675/public/article/pop-culture/netflix/cyberpunk-edgerunners-saison-2.webp?itok=nnw-jewY"
+        },
+        {
+          "ad": "Cyberpunk: Edgerunners 2 · Tanıtım karesi",
+          "gorsel": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQbirCsWVCI6KteFKAH_UhTt01voBeIQQz6-2QMSBCOgMcm7no90b3Xb-29-QcikHbBGLH_SDblhMOCA7c3YU1W9aBqSEvrCDo_wiQrXdJNavjuYwDh8_6A3PCupIPeXVpIMq1I-F7-p-N866KDjAht5N.jpg?r=2b4"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 10,
+          "puan": 9,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 10,
+          "puan": 7,
+          "ozel": false
+        }
+      ],
+      "puan": null,
+      "durum": "",
+      "izlendi_son": null,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
     }
   ]
 }
