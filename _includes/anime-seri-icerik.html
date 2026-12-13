@@ -5,7 +5,9 @@
 {% if include.webtoon %}{% capture okuma_adresi %}{% include anime-gorsel-url.html url=anime.okuma_adresi %}{% endcapture %}{% endif %}
 {% assign sezonlu_duzen = false %}
 {% if anime.sezonlu_duzen and include.webtoon != true %}{% assign sezonlu_duzen = true %}{% endif %}
-<div class="seri-icerik{% if sezonlu_duzen %} seri-sezonlu{% endif %}" data-kayit="{{ anime | jsonify | escape }}">
+{% assign tam_genis_banner = false %}
+{% if sezonlu_duzen and anime.tam_genis_banner %}{% assign tam_genis_banner = true %}{% endif %}
+<div class="seri-icerik{% if sezonlu_duzen %} seri-sezonlu{% endif %}{% if tam_genis_banner %} seri-tam-banner{% endif %}" data-kayit="{{ anime | jsonify | escape }}">
   <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}{% if include.webtoon %}{% case anime.banner_yerlesimi %}{% when 'portre' %} webtoon-banner-portre{% when 'sigdir' %} webtoon-banner-tam{% endcase %}{% endif %}" aria-labelledby="seri-baslik">
 {% if banner != '' %}
     <div class="seri-sahne">
@@ -18,14 +20,34 @@
       <img class="seri-kahraman-kapak" src="{{ kapak | strip }}" width="150" height="225" alt="" decoding="async">
 {% endif %}
 {% if sezonlu_duzen %}      <div>{% endif %}
+{% if tam_genis_banner %}
+        <h1 id="seri-baslik" data-dil-yok>{{ anime.seri_basligi | default: anime.ad | escape }}</h1>
+{% assign alternatif_ad = anime.alternatif_ad | default: '' | strip %}
+{% if alternatif_ad != '' %}
+        <p class="seri-alternatif-ad" data-dil-yok>{{ alternatif_ad | escape }}</p>
+{% endif %}
+        <div class="seri-degerlendirme">
+          <p class="seri-genel-puan"><span>Genel puanım</span> <strong>{% if anime.puan != nil and anime.puan != '' %}{{ anime.puan | replace: '.', ',' | escape }}/10{% else %}—{% endif %}</strong></p>
+{% assign kisa_yorum = anime.kisa_yorum | default: '' | strip %}
+{% if kisa_yorum != '' %}
+          <p class="seri-kisa-yorum" data-dil-yok>{{ kisa_yorum | escape }}</p>
+{% endif %}
+        </div>
+{% else %}
         <h1 id="seri-baslik" data-dil-yok>{{ anime.ad | escape }}</h1>
+{% endif %}
 {% if sezonlu_duzen %}
         <p class="seri-banner-ilerleme" hidden data-dil-yok></p>
 {% endif %}
-{% if anime.kisa_aciklama and anime.kisa_aciklama != '' %}
-        <p data-dil-yok>{{ anime.kisa_aciklama | escape }}</p>
+{% if tam_genis_banner %}
+        <a class="anime-banner-dugme seri-devam-dugmesi" href="#bolumler" data-dil-yok>Bölümlere git</a>
 {% endif %}
+{% if anime.kisa_aciklama and anime.kisa_aciklama != '' %}
+        <p{% if tam_genis_banner %} class="seri-tanitim-ozeti"{% endif %} data-dil-yok>{{ anime.kisa_aciklama | escape }}</p>
+{% endif %}
+{% unless tam_genis_banner %}
         <a class="anime-banner-dugme{% if sezonlu_duzen %} seri-devam-dugmesi{% endif %}" href="#bolumler"{% if sezonlu_duzen %} data-dil-yok{% endif %}>Bölümlere git</a>
+{% endunless %}
 {% if sezonlu_duzen %}      </div>{% endif %}
     </div>
   </section>

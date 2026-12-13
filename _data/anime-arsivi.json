@@ -1980,7 +1980,7 @@
       "ad": "Ling Long: Incarnation (Ling Cage)",
       "id": "ling-long",
       "kapak": "https://image.tmdb.org/t/p/original/sBcg8KOHFOYGIlXlv34Hg8T9Fe9.jpg",
-      "banner": "https://image.tmdb.org/t/p/w1280/cfugnMhtD79pkkb3Qd5gkIckB8h.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/cfugnMhtD79pkkb3Qd5gkIckB8h.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Yeryüzü yaşanmaz hâle gelince hayatta kalanlar, havadaki Deniz Feneri’ne sığınır. Mark ve ekibi kaynak bulmak için yeniden yüzeye iner.",
       "vitrin": false,
@@ -2198,7 +2198,10 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "bolum_kartlari": true,
-      "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation"
+      "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation",
+      "tam_genis_banner": true,
+      "seri_basligi": "Ling Long: Incarnation",
+      "alternatif_ad": "Ling Cage"
     },
     {
       "ad": "Made in Abyss",

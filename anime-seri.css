@@ -581,3 +581,161 @@
   from { transform: scale(1); }
   to { transform: scale(1.09); }
 }
+
+/* Tam genişlikte seri bannerı */
+.seri-sayfa:has(.seri-tam-banner) {
+  --seri-genislik: 1152px;
+  --seri-yan-bosluk: clamp(16px, 4vw, 32px);
+}
+
+.seri-sayfa:has(.seri-tam-banner) > .seri-ust {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  max-width: var(--seri-genislik);
+  width: 100%;
+  box-sizing: border-box;
+  margin-inline: auto;
+  padding-inline: var(--seri-yan-bosluk);
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  text-shadow: 0 1px 9px #080e14;
+}
+
+.seri-sayfa:has(.seri-tam-banner) > .seri-ust .seri-geri { color: var(--yazi); }
+
+.seri-ana:has(> .seri-tam-banner) {
+  max-width: none;
+  padding-inline: 0;
+}
+
+.seri-tam-banner > .seri-yerlesim,
+.seri-tam-banner > .seri-galeri,
+.seri-tam-banner .seri-banner-yazi {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--seri-genislik);
+  margin-inline: auto;
+  padding-inline: var(--seri-yan-bosluk);
+}
+
+.seri-tam-banner .anime-seri-banner {
+  --seri-sahne-boy: clamp(312px, 39vw, 550px);
+  display: block;
+  min-height: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.seri-tam-banner .seri-sahne {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--seri-sahne-boy);
+  aspect-ratio: auto;
+  pointer-events: none;
+}
+
+.seri-tam-banner .seri-sahne::after {
+  background: linear-gradient(180deg, #11161daf 0%, #11161d18 27%, #11161d00 58%),
+    linear-gradient(180deg, #11161d00 35%, #11161d2b 64%, #11161db3 86%, #11161d 100%);
+}
+
+.seri-tam-banner .seri-banner-yazi {
+  display: grid;
+  grid-template-columns: clamp(122px, 15vw, 184px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(18px, 4vw, 38px);
+  padding-top: calc(var(--seri-sahne-boy) - clamp(60px, 8vw, 116px));
+  padding-bottom: 0;
+}
+
+.seri-tam-banner .seri-banner-yazi:not(:has(.seri-kahraman-kapak)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.seri-tam-banner .seri-gorselsiz .seri-banner-yazi { padding-top: 100px; }
+
+.seri-tam-banner .seri-kahraman-kapak {
+  width: 100%;
+  box-shadow: 0 14px 34px #080e145e;
+}
+
+.seri-tam-banner .seri-banner-yazi > div {
+  min-width: 0;
+  padding-top: clamp(20px, 4.4vw, 58px);
+}
+
+.seri-tam-banner .seri-banner-yazi h1 {
+  max-width: none;
+  margin-bottom: 4px;
+  font-size: clamp(28px, 5vw, 60px);
+  text-wrap: unset;
+  text-shadow: 0 2px 18px #0a1019;
+}
+
+.seri-tam-banner .seri-alternatif-ad {
+  margin-bottom: 9px;
+  font-size: 15px;
+}
+
+.seri-degerlendirme {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  margin-bottom: 10px;
+}
+
+.seri-tam-banner .seri-genel-puan,
+.seri-tam-banner .seri-kisa-yorum {
+  margin: 0;
+  font-size: 14px;
+}
+
+.seri-genel-puan {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--cizgi);
+  border-radius: 6px;
+  background: var(--koyu);
+}
+
+.seri-genel-puan strong {
+  color: var(--vurgu);
+  font-variant-numeric: tabular-nums;
+}
+
+.seri-kisa-yorum { overflow-wrap: anywhere; }
+
+.seri-tam-banner .seri-tanitim-ozeti { margin: 11px 0 0; }
+
+@media (max-width: 600px) {
+  .seri-sayfa:has(.seri-tam-banner) > .seri-ust {
+    padding-block: 12px;
+  }
+
+  .seri-tam-banner .anime-seri-banner {
+    --seri-sahne-boy: clamp(220px, 68vw, 312px);
+  }
+
+  .seri-tam-banner .seri-banner-yazi {
+    grid-template-columns: clamp(72px, 22vw, 100px) minmax(0, 1fr);
+    gap: 12px;
+    padding-top: calc(var(--seri-sahne-boy) - 52px);
+  }
+
+  .seri-tam-banner .seri-banner-yazi > div { padding-top: 14px; }
+
+  .seri-tam-banner .seri-banner-yazi h1 {
+    font-size: clamp(23px, 6.5vw, 32px);
+  }
+
+  .seri-tam-banner .seri-alternatif-ad { margin-bottom: 7px; }
+  .seri-tam-banner .seri-genel-puan,
+  .seri-tam-banner .seri-kisa-yorum { font-size: 12px; }
+}

@@ -20,15 +20,19 @@
   const anime = JSON.parse(icerik.dataset.kayit);
   const webtoon = document.body.hasAttribute("data-webtoon");
   const sezonluDuzen = !webtoon && anime.sezonlu_duzen === true;
+  const tamGenisBanner = sezonluDuzen && anime.tam_genis_banner === true;
   const bolumKartlari = !webtoon && (sezonluDuzen || anime.bolum_kartlari === true);
   const seriAnimecixAdresi = bolumKartlari ? animecixAdresi(anime.animecix_adresi) : "";
   document.title = anime.ad + " | CenkSolac";
   const ingilizce = window.Dil?.dil === "en";
   const puanBicimi = new Intl.NumberFormat(ingilizce ? "en" : "tr", {maximumFractionDigits: webtoon ? 1 : 2});
-  const genelPuan = icerik.querySelector(".seri-puan strong");
+  const genelPuan = icerik.querySelector(tamGenisBanner ? ".seri-genel-puan strong" : ".seri-puan strong");
   const bolumPuani = anime.bolum_puani == null || anime.bolum_puani === "" ? NaN : Number(anime.bolum_puani);
-  if (genelPuan && Number.isFinite(Number(anime.puan))) {
+  if (genelPuan && anime.puan != null && anime.puan !== "" && Number.isFinite(Number(anime.puan))) {
     genelPuan.textContent = puanBicimi.format(Number(anime.puan)) + "/10";
+  }
+  if (tamGenisBanner && ingilizce) {
+    icerik.querySelector(".seri-genel-puan span").textContent = "My overall rating";
   }
   const animeMetni = ingilizce ? {
     episode: "Episode", special: "Special", season: "Season", seasonEpisode: "Season episode",
@@ -401,7 +405,11 @@
     if (gosterilecek) {
       const sezon = gosterilecek.sezon.ad || metin.season + " " + gosterilecek.sezon.numara;
       bannerDugmesi.href = "#bolum-" + gosterilecek.no;
-      bannerDugmesi.textContent = sezon + " " + bolumEtiketi(gosterilecek, true) + " · " + metin.continueAt;
+      if (tamGenisBanner && !ingilizce && !gosterilecek.sezon.ozel) {
+        bannerDugmesi.textContent = sezon + " " + gosterilecek.yerel + ". Bölüme Devam Et";
+      } else {
+        bannerDugmesi.textContent = sezon + " " + bolumEtiketi(gosterilecek, true) + " · " + metin.continueAt;
+      }
       bannerDugmesi.addEventListener("click", () => {
         if (location.hash === bannerDugmesi.hash) bolumuAc();
       });
