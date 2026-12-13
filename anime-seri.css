@@ -645,7 +645,7 @@
 
 .seri-tam-banner .seri-banner-yazi {
   display: grid;
-  grid-template-columns: clamp(122px, 15vw, 184px) minmax(0, 1fr);
+  grid-template-columns: clamp(136px, 19vw, 240px) minmax(0, 1fr);
   align-items: start;
   gap: clamp(18px, 4vw, 38px);
   padding-top: calc(var(--seri-sahne-boy) - clamp(60px, 8vw, 116px));
@@ -724,7 +724,7 @@
   }
 
   .seri-tam-banner .seri-banner-yazi {
-    grid-template-columns: clamp(72px, 22vw, 100px) minmax(0, 1fr);
+    grid-template-columns: clamp(82px, 24vw, 108px) minmax(0, 1fr);
     gap: 12px;
     padding-top: calc(var(--seri-sahne-boy) - 52px);
   }
