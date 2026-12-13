@@ -176,11 +176,7 @@
     satir.id = "bolum-" + bolum.no;
     if (bolum === devam) satir.setAttribute("aria-current", "step");
     const baslik = el("div", "seri-bolum-baslik");
-    const numara = bolumKartlari || bolum.sezon.ozel ? bolum.yerel : bolum.no;
-    const bolumEtiketi = bolum.sezon.ozel ? metin.special + " " + numara
-      : bolumKartlari && !ingilizce ? numara + ". " + metin.episode : metin.episode + " " + numara;
-    baslik.append(el("strong", bolumKartlari ? "seri-bolum-numara" : null, bolumEtiketi));
-    if (bolum.kartAdi) baslik.append(el("span", "seri-bolum-adi", bolum.kartAdi));
+    baslik.append(el("strong", null, bolum.sezon.ozel ? metin.special + " " + bolum.yerel : metin.episode + " " + bolum.no));
     if (bolum.durum) baslik.append(el("span", "seri-bolum-durum " + bolum.durum, metin.status[bolum.durum]));
     if (Number.isFinite(bolumPuani) && bolumPuani >= 0 && bolumPuani <= 10) {
       baslik.append(el("span", "seri-bolum-durum seri-bolum-puan", metin.seasonRating + " " + puanBicimi.format(bolumPuani) + "/10"));
@@ -204,6 +200,11 @@
 
     if (bolumKartlari) {
       const panel = el("div", "seri-bolum-panel");
+      if (bolum.kartAdi) {
+        const kisaKonum = bolum.sezon.ozel ? metin.special + " " + bolum.yerel
+          : (bolum.sezon.ad || metin.season + " " + bolum.sezon.numara) + " · " + metin.episode + " " + bolum.yerel;
+        panel.append(el("p", "seri-bolum-durum", kisaKonum), el("h3", "seri-bolum-adi", bolum.kartAdi));
+      }
       panel.append(el("h4", null, metin.episodeNotes));
       if (notVar) panel.append(notlar);
       else panel.append(el("p", "seri-soluk", metin.emptyEpisodeNotes));
@@ -245,7 +246,7 @@
     if (sezonBolumleri.every(bolum => bolum.durum === "izlemedim")) {
       ayrinti.firstElementChild.append(el("small", "seri-sezon-durum", metin.status.izlemedim));
     }
-    const liste = el("ol", bolumKartlari ? "seri-bolum-izgara seri-bolum-kartlari" : "seri-bolum-izgara");
+    const liste = el("ol", "seri-bolum-izgara");
     for (const bolum of sezonBolumleri) liste.append(bolumSatiri(bolum));
     ayrinti.append(liste);
     sezonKutusu.append(ayrinti);
