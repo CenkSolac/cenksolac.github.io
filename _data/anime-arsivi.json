@@ -1,6 +1,77 @@
 {
   "animeler": [
     {
+      "ad": "Da Wang Rao Ming",
+      "id": "da-wang-rao-ming",
+      "kapak": "/arsiv-gorselleri/anime/da-wang-rao-ming/kapak.webp",
+      "banner": "https://image.tmdb.org/t/p/original/gJajZzDG2JZS1zQOWw9coGT9JgC.jpg",
+      "banner_odagi": "ust",
+      "kisa_aciklama": "Lü Shu, insanların olumsuz duygularını güce dönüştürebildiğini keşfeder. Lü Xiaoyu’yla birlikte ruhsal enerjinin yeniden uyandığı bir dünyada yolunu bulmaya çalışır.",
+      "vitrin_video": "https://media.tenor.com/KfDlpKBv0q8AAAPo/spare-me-great-lord-spare-me-great-lord-anime-opening2.mp4",
+      "vitrin": true,
+      "vitrin_sira": 1,
+      "favorim": true,
+      "wallpaperlar": [
+        {
+          "ad": "Açılış · Altın ışık",
+          "gorsel": "https://areajugones.sport.es/wp-content/uploads/2022/03/image-33-1560x880.jpg"
+        },
+        {
+          "ad": "Açılış · Mürekkep ve altın",
+          "gorsel": "https://areajugones.sport.es/wp-content/uploads/2022/03/spare-me-great-lord-1.jpg"
+        },
+        {
+          "ad": "Lü Shu ve Lü Xiaoyu · 1. sezon 1. bölüm",
+          "gorsel": "https://image.tmdb.org/t/p/original/cndzKpSxBG0rINNi85eHcK7YYqp.jpg"
+        },
+        {
+          "ad": "Lü Shu · 1. sezon 5. bölüm",
+          "gorsel": "https://image.tmdb.org/t/p/original/e2VgBkcCU2AAoKAtpI4j52Z1sN8.jpg"
+        },
+        {
+          "ad": "Alevler içindeki Lü Shu · 1. sezon 7. bölüm",
+          "gorsel": "https://image.tmdb.org/t/p/original/gJajZzDG2JZS1zQOWw9coGT9JgC.jpg"
+        },
+        {
+          "ad": "Lü Shu ve ekibi · Tanıtım görseli",
+          "gorsel": "https://image.tmdb.org/t/p/original/xvW4vt825iB1cRKfNcQ8ilEDtdM.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 10,
+      "ilerleme": null,
+      "son_izleme": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "not": "",
+      "not_spoiler": false,
+      "bolumler": [],
+      "replikler": [],
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/spare-me-great-lord-spare-me-great-lord-anime-opening2-spare-me-great-lord-anime-gif-24583528"
+    },
+    {
       "ad": "Code Geass: Lelouch of the Rebellion",
       "id": "code-geass",
       "kapak": "https://image.tmdb.org/t/p/w500/2cBDhzbP7KOLbWtTzxS4WIDLh70.jpg",
@@ -10,7 +81,7 @@
       "vitrin_video": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.mp4",
       "vitrin_gif": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.gif",
       "vitrin": true,
-      "vitrin_sira": 2,
+      "vitrin_sira": 3,
       "wallpaperlar": [
         {
           "gorsel": "https://images7.alphacoders.com/846/thumb-1920-846276.jpg",
@@ -56,7 +127,7 @@
       "vitrin_video": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.mp4",
       "vitrin_gif": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.gif",
       "vitrin": true,
-      "vitrin_sira": 1,
+      "vitrin_sira": 2,
       "wallpaperlar": [
         {
           "gorsel": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
@@ -125,7 +196,7 @@
       "vitrin_video": "",
       "vitrin_gif": "https://media1.tenor.com/m/5dprh004PB0AAAAd/ngnl-no-game-no-life.gif",
       "vitrin": true,
-      "vitrin_sira": 6,
+      "vitrin_sira": 7,
       "wallpaperlar": [
         {
           "ad": "Sora ve Shiro · Gün batımı",
@@ -169,7 +240,7 @@
       "vitrin_video": "",
       "vitrin_gif": "https://media1.tenor.com/m/GPdGxMp4I-IAAAAd/mushoku-tensei.gif",
       "vitrin": true,
-      "vitrin_sira": 7,
+      "vitrin_sira": 8,
       "wallpaperlar": [
         {
           "ad": "Vadide yolculuk",
@@ -225,7 +296,7 @@
       "vitrin_video": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.mp4",
       "vitrin_gif": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.gif",
       "vitrin": true,
-      "vitrin_sira": 3,
+      "vitrin_sira": 4,
       "wallpaperlar": [
         {
           "ad": "2. sezon tanıtım görseli",
@@ -340,7 +411,7 @@
       "vitrin_video": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.mp4",
       "vitrin_gif": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.gif",
       "vitrin": true,
-      "vitrin_sira": 5,
+      "vitrin_sira": 6,
       "wallpaperlar": [
         {
           "ad": "Naruto: Shippuden tanıtım görseli",
@@ -509,7 +580,7 @@
       "vitrin_video": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.mp4",
       "vitrin_gif": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.gif",
       "vitrin": true,
-      "vitrin_sira": 8,
+      "vitrin_sira": 9,
       "wallpaperlar": [
         {
           "ad": "Ken Kaneki",
@@ -678,7 +749,7 @@
       "vitrin_video": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.mp4",
       "vitrin_gif": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.gif",
       "vitrin": true,
-      "vitrin_sira": 4,
+      "vitrin_sira": 5,
       "wallpaperlar": [
         {
           "ad": "Re:ZERO tanıtım görseli",

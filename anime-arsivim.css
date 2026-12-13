@@ -225,6 +225,16 @@
   }
 }
 
+@media (max-width: 420px) {
+  .anime-vitrin-kontroller button {
+    width: 28px;
+  }
+
+  .anime-vitrin-noktalar button {
+    width: 21px;
+  }
+}
+
 @media (max-width: 760px), (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
   .anime-vitrin-kart .anime-vitrin-hareket {
     display: none;
