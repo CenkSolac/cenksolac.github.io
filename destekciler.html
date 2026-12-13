@@ -6,6 +6,7 @@
 <title>Destekçiler | CenkSolac</title>
 <meta name="description" content="CenkSolac'ın TikTok canlı yayınlarında hediye gönderen, beğenen, takip eden ve paylaşan izleyicilerin kalıcı listesi.">
 <link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="/destekciler.css?v=1">
 <link rel="preload" href="/fonts/outfit.woff" as="font" type="font/woff" crossorigin>
 <!-- arama-ayarlari -->
 <link rel="canonical" href="https://cenksolac.com/destekciler">
@@ -31,162 +32,43 @@
 <meta property="og:image:alt" content="CenkSolac: Mob Pazarı, web novel ve canlı yayın">
 <meta name="twitter:image" content="https://cenksolac.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-.ds-donem{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
-.ds-listeler{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:0 0 40px}
-.ds-kart{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:14px;padding:16px 16px 10px;min-width:0}
-.ds-kart h2{font-size:19px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
-.ds-satir{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--cizgi);min-height:52px}
-.ds-satir:first-of-type{border-top:0}
-.ds-sira{width:1.8em;text-align:center;color:var(--soluk);flex:none;font-variant-numeric:tabular-nums}
-.ds-resim{width:36px;height:36px;border-radius:50%;flex:none;object-fit:cover;background:var(--koyu);border:1px solid var(--cizgi);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--vurgu);font-size:15px;overflow:hidden}
-.ds-resim.bos{border-style:dashed;color:var(--soluk)}
-.ds-ad{flex:1;min-width:0;line-height:1.25}
-.ds-ad b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ds-ad small{display:block;color:var(--soluk);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ds-ad a{color:inherit;text-decoration:none}
-.ds-ad a:hover small{color:var(--vurgu)}
-.ds-deger{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.ds-satir.bos .ds-ad,.ds-satir.bos .ds-deger{color:var(--soluk);font-weight:400}
-.ds-daha{font:inherit;font-size:14px;color:var(--vurgu);background:none;border:0;padding:8px 0;cursor:pointer}
-.ds-toplam-baslik{font-size:23px;margin:0 0 4px}
-.ds-toplam{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 18px}
-.ds-toplam>div{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;padding:12px 14px;min-width:0}
-.ds-toplam b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
-.ds-toplam span{color:var(--soluk);font-size:14px}
-.ds-enCok{display:flex;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid var(--cizgi);font-size:14px;min-width:0}
-.ds-enCok .ds-resim{width:26px;height:26px;font-size:12px}
-.ds-enCok em{font-style:normal;color:var(--soluk);display:block;font-size:12px}
-.ds-enCok strong{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ds-enCok>span{min-width:0;color:var(--yazi);font-size:14px}
-.ds-kucuk{color:var(--soluk);font-size:14px}
-@media (max-width:560px){.ds-toplam{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
 </head>
 <body>
 <header class="ust">
   <a class="marka" href="/">CenkSolac</a>
   <nav><a href="novel">Novel</a><a href="canliyayin">Canlı yayın</a><a href="mobpazari">Mob Pazarı</a><a href="gunluk">Günlük</a><a href="minecraft">Minecraft</a><a href="destekciler" aria-current="page">Destekçiler</a><a href="/arsivlerim">Arşivlerim</a></nav>
 </header>
-<main id="app"><p class="bos">Yükleniyor...</p><noscript><p class="bos">Bu sayfanın çalışması için tarayıcında JavaScript açık olmalı.</p></noscript></main>
-<script>
-(function(){
-const EN=(window.Dil&&Dil.dil)==="en";
-const T=(tr,en)=>EN?en:tr;
-const app=document.getElementById("app");
-function e(t,c,x){const n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=x;return n}
-const say=n=>Number(n||0).toLocaleString(EN?"en-US":"tr-TR");
-const AY=EN?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]:["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
-const tarih=t=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(t||"");return m?(+m[3])+" "+AY[m[2]-1]+" "+m[1]:""};
-const TIKTOK=/^[A-Za-z0-9._]{1,40}$/, RESIM=/^destekciler\/resim\/[a-z0-9._]+\.(jpg|png|webp)$/;
-const BOS={toplam:{},kisiler:[],son_yayin:null};
-const LISTELER=[
-  {alan:"jeton",ikon:"🎁",baslik:T("En çok jeton","Most coins"),birim:T("jeton","coins")},
-  {alan:"begeni",ikon:"❤️",baslik:T("En çok beğeni","Most likes"),birim:T("beğeni","likes")},
-  {alan:"paylasim",ikon:"🔁",baslik:T("En çok paylaşım","Most shares"),birim:T("paylaşım","shares")}
-];
-const ILK=10,EN_FAZLA=50;
-
-app.replaceChildren(e("h1",null,T("Destekçiler","Supporters")),
-  e("p","alt",T("TikTok canlı yayınlarımda hediye gönderen, beğenen, takip eden ve paylaşan herkes. Liste yayın sırasında ve yayın bitince kendiliğinden güncellenir. Hepinize teşekkürler!",
-    "Everyone who sent gifts, liked, followed or shared during my TikTok LIVE streams. The list updates by itself during and after each stream. Thank you all!")));
-
-fetch("/veri/destekciler.json",{cache:"no-cache"}).then(r=>r.ok?r.json():BOS).catch(()=>BOS).then(ciz);
-
-// Profil resmi; yoksa ya da yuklenemezse ismin ilk harfi
-function resim(k){
-  const harf=(String((k&&(k.ad||k.kullanici))||"").trim().match(/[\p{L}\p{N}]/u)||["?"])[0].toLocaleUpperCase("tr");
-  const yedek=()=>{const s=e("span","ds-resim"+(k?"":" bos"),k?harf:"");s.setAttribute("aria-hidden","true");return s};
-  if(!k||!RESIM.test(k.resim||""))return yedek();
-  const i=e("img","ds-resim");i.src="/"+k.resim;i.alt="";i.loading="lazy";i.width=36;i.height=36;
-  i.onerror=()=>i.replaceWith(yedek());return i;
-}
-function isim(k){
-  const kutu=e("span");
-  kutu.append(e("b",null,k.ad||k.kullanici||"?"));
-  if(k.kullanici&&k.kullanici!==k.ad)kutu.append(e("small",null,"@"+k.kullanici));
-  if(k.kullanici&&TIKTOK.test(k.kullanici)){const a=e("a");a.href="https://www.tiktok.com/@"+k.kullanici;a.target="_blank";a.rel="noopener noreferrer nofollow";a.append(kutu);return a}
-  return kutu;
-}
-
-function ciz(d){
-  d=d&&typeof d==="object"?d:BOS;
-  const tum=Array.isArray(d.kisiler)?d.kisiler:[];
-  const son=d.son_yayin&&Array.isArray(d.son_yayin.kisiler)?d.son_yayin:null;
-
-  // ---- Donem secimi (iki secenek her zaman gorunur)
-  const donemler=[{ad:T("Tüm zamanlar","All time"),kisiler:tum},
-    {ad:son?(son.bitti?T("Son yayın","Last stream"):T("Şu anki yayın","Current stream"))+(son.tarih?" · "+tarih(son.tarih):""):T("Son yayın","Last stream"),kisiler:son?son.kisiler:[]}];
-  let aktif=donemler[0];
-  const donemKutu=e("div","ds-donem");
-  donemler.forEach(x=>{const b=e("button","sekme"+(x===aktif?" aktif":""),x.ad);b.type="button";b.setAttribute("aria-pressed",x===aktif);
-    b.onclick=()=>{aktif=x;[...donemKutu.children].forEach(c=>{c.classList.toggle("aktif",c===b);c.setAttribute("aria-pressed",c===b)});listeleriCiz()};donemKutu.append(b)});
-
-  // ---- Uc liste
-  const listeKutu=e("div","ds-listeler");
-  app.append(donemKutu,listeKutu);
-  function listeleriCiz(){
-    listeKutu.replaceChildren(...LISTELER.map(L=>{
-      const kart=e("section","ds-kart");
-      const h=e("h2");h.append(e("span",null,L.ikon),document.createTextNode(L.baslik));kart.append(h);
-      const sirali=aktif.kisiler.filter(k=>(k[L.alan]||0)>0).sort((a,b)=>(b[L.alan]||0)-(a[L.alan]||0)).slice(0,EN_FAZLA);
-      const govde=e("div");kart.append(govde);
-      let acik=false;
-      const ciz2=()=>{
-        govde.replaceChildren();
-        const goster=acik?sirali:sirali.slice(0,ILK);
-        goster.forEach((k,i)=>{
-          const s=e("div","ds-satir");
-          s.append(e("span","ds-sira",i<3?["🥇","🥈","🥉"][i]:String(i+1)),resim(k));
-          const ad=e("div","ds-ad");ad.append(isim(k));s.append(ad,e("span","ds-deger",say(k[L.alan])));govde.append(s);
-        });
-        // Bos yerler: ilk 3 her zaman gorunsun
-        for(let i=goster.length;i<3;i++){
-          const s=e("div","ds-satir bos");
-          s.append(e("span","ds-sira",["🥇","🥈","🥉"][i]),resim(null),e("span","ds-ad",i===0&&!goster.length?T("Henüz kimse yok, ilk sen ol!","Nobody yet, be the first!"):"—"),e("span","ds-deger","0"));
-          govde.append(s);
-        }
-        if(sirali.length>ILK){const b=e("button","ds-daha",acik?T("Daha az göster","Show less"):T("Tümünü göster","Show all")+" ("+sirali.length+")");b.type="button";b.onclick=()=>{acik=!acik;ciz2()};govde.append(b)}
-      };
-      ciz2();
-      return kart;
-    }));
-  }
-  listeleriCiz();
-
-  // ---- En altta: simdiye kadarki toplam
-  const t=d.toplam||{};
-  const enCok=a=>tum.filter(k=>(k[a]||0)>0).sort((x,y)=>(y[a]||0)-(x[a]||0))[0];
-  const kisiSatiri=(etiket,k,deger)=>{
-    const r=e("div","ds-enCok");r.append(resim(k||null));
-    const y=e("span");y.append(e("em",null,etiket),e("strong",null,k?(k.ad||k.kullanici):"—"));if(deger)y.append(e("em",null,deger));
-    r.append(y);return r;
-  };
-  const kutular=[
-    {n:t.jeton,ad:T("jeton hediye","coins gifted"),k:enCok("jeton"),alan:"jeton"},
-    {n:t.begeni,ad:T("beğeni","likes"),k:enCok("begeni"),alan:"begeni"},
-    {n:t.paylasim,ad:T("paylaşım","shares"),k:enCok("paylasim"),alan:"paylasim"},
-    {n:t.takip,ad:T("yeni takipçi","new followers"),son:t.son_takip||null},
-    {n:t.kisi,ad:T("destekçi","supporters")},
-    {n:t.yayin,ad:T("yayın","streams")}
-  ];
-  const toplamKutu=e("div","ds-toplam");
-  kutular.forEach(x=>{
-    const k=e("div");k.append(e("b",null,say(x.n)),e("span",null,x.ad));
-    if(x.alan)k.append(kisiSatiri(T("En çok","Top"),x.k,x.k?say(x.k[x.alan]):""));
-    else if("son" in x)k.append(kisiSatiri(T("Son takip eden","Latest follower"),x.son?(tum.find(p=>p.kullanici&&p.kullanici===x.son.kullanici)||x.son):null));
-    toplamKutu.append(k);
-  });
-  app.append(e("h2","ds-toplam-baslik",T("Toplam","All-time totals")),
-    e("p","ds-kucuk",T("İlk yayından bugüne kadar her şey.","Everything since the first stream.")),toplamKutu);
-
-  const not=e("p","ds-kucuk");
-  not.textContent=(d.guncelleme?T("Son güncelleme: ","Last update: ")+new Date(d.guncelleme).toLocaleString(EN?"en-GB":"tr-TR",{dateStyle:"medium",timeStyle:"short"})+". ":"")
-    +T("Listede görünmek istemiyorsan Discord'dan yazman yeterli.","If you'd rather not be listed, just message me on Discord.");
-  app.append(not);
-}
-})();
-</script>
+<main id="app" class="ds-sayfa" data-dil-yok>
+  <section class="ds-baslik" aria-labelledby="ds-baslik">
+    <div>
+      <h1 id="ds-baslik">Destekçiler</h1>
+      <p id="ds-tesekkur">Yayınlarıma destek olan herkese teşekkürler.</p>
+    </div>
+    <div class="ds-yayin">
+      <span class="ds-durum" id="ds-durum" role="status">Yayın bilgisi yok</span>
+      <time class="ds-guncelleme" id="ds-guncelleme" hidden></time>
+    </div>
+  </section>
+  <section class="ds-panel" id="ds-panel" aria-labelledby="ds-siralama" hidden>
+    <div class="ds-panel-ust">
+      <h2 id="ds-siralama">Sıralama</h2>
+      <div class="ds-donem" id="ds-donem" role="group" aria-label="Dönem">
+        <button type="button" class="ds-dugme" data-donem="yayin" aria-pressed="false">Son yayın</button>
+        <button type="button" class="ds-dugme" data-donem="tum" aria-pressed="true">Tüm zamanlar</button>
+      </div>
+    </div>
+    <div class="ds-kategoriler" id="ds-kategoriler" role="group" aria-label="Destek türü">
+      <button type="button" class="ds-dugme" data-kategori="jeton" aria-pressed="true">Hediyeler</button>
+      <button type="button" class="ds-dugme" data-kategori="begeni" aria-pressed="false">Beğeniler</button>
+      <button type="button" class="ds-dugme" data-kategori="paylasim" aria-pressed="false">Paylaşımlar</button>
+    </div>
+    <ol class="ds-liste" id="ds-liste" role="list" aria-label="Destek sıralaması"></ol>
+    <p class="ds-bos" id="ds-bos" role="status" hidden>Bu kategoride henüz kayıt yok.</p>
+    <button type="button" class="ds-daha" id="ds-daha" aria-expanded="false" aria-controls="ds-liste" hidden>Daha fazla göster</button>
+  </section>
+  <p class="ds-not" id="ds-not" hidden><a href="https://discord.gg/HTfT5xQAFj">Listede görünmek istemiyorum</a></p>
+</main>
+<script src="/destekciler.js?v=1" defer></script>
 <script src="/bildirim.js" defer></script>
 <script src="/uygulama.js" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a9599270e81e478da7f01f26d0834670"}'></script><!-- End Cloudflare Web Analytics -->
