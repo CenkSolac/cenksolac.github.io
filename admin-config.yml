@@ -101,7 +101,7 @@ collections:
                 fields:
                   - {label: İlk bölüm, name: baslangic, widget: number, value_type: int, min: 1}
                   - {label: Son bölüm, name: bitis, widget: number, value_type: int, min: 1}
-                  - {label: Durum, name: durum, widget: select, options: [{label: İzleyeceğim, value: izleyecegim}, {label: İzliyorum, value: izliyorum}, {label: İzlendi, value: izlendi}]}
+                  - {label: Durum, name: durum, widget: select, options: [{label: İzleyeceğim, value: izleyecegim}, {label: İzliyorum, value: izliyorum}, {label: İzlendi, value: izlendi}, {label: İzlemedim, value: izlemedim}]}
               - label: İzleme durumu
                 name: durum
                 widget: select
@@ -110,7 +110,8 @@ collections:
                   - {label: İzliyorum, value: izliyorum}
                   - {label: Bitirdim, value: bitirdim}
                   - {label: İzleyeceğim, value: izleyecegim}
-              - {label: Puanım (10 üzerinden), name: puan, widget: number, value_type: float, min: 0, max: 10, step: 0.5, required: false}
+              - {label: Puanım (10 üzerinden), name: puan, widget: number, value_type: float, min: 0, max: 10, step: 0.01, required: false}
+              - {label: Tüm bölümlere verdiğim puan (10 üzerinden), name: bolum_puani, widget: number, value_type: float, min: 0, max: 10, step: 0.01, required: false}
               - label: Kaldığım yer
                 name: ilerleme
                 widget: object
@@ -137,7 +138,7 @@ collections:
                 fields:
                   - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
                   - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1}
-                  - {label: Bölüm durumu, name: durum, widget: select, options: [{label: İzleyeceğim, value: izleyecegim}, {label: İzliyorum, value: izliyorum}, {label: İzlendi, value: izlendi}], required: false}
+                  - {label: Bölüm durumu, name: durum, widget: select, options: [{label: İzleyeceğim, value: izleyecegim}, {label: İzliyorum, value: izliyorum}, {label: İzlendi, value: izlendi}, {label: İzlemedim, value: izlemedim}], required: false}
                   - {label: Bölüm adı, name: baslik, widget: string, required: false}
                   - {label: Bölüm notum, name: not, widget: text, required: false}
                   - {label: Bölüm adı ve not spoiler içeriyor, name: spoiler, widget: boolean, default: false, required: false}

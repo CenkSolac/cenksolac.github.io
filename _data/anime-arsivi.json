@@ -41,19 +41,19 @@
         {
           "ad": "1. Sezon",
           "bolum_sayisi": 12,
-          "puan": null,
+          "puan": 10,
           "ozel": false
         },
         {
           "ad": "2. Sezon",
           "bolum_sayisi": 12,
-          "puan": null,
+          "puan": 10,
           "ozel": false
         },
         {
           "ad": "3. Sezon",
           "bolum_sayisi": 16,
-          "puan": null,
+          "puan": 10,
           "ozel": false
         }
       ],
@@ -184,7 +184,8 @@
       "replikler": [],
       "kapak_kaynagi": "https://www.empireposter.de/Attack-on-Titan-Poster-Key-Art",
       "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l4FGJNp2v7ZKs5oVW",
-      "favorim": true
+      "favorim": true,
+      "bolum_puani": 10
     },
     {
       "ad": "No Game No Life",
@@ -215,9 +216,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 12,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bitirdim",
       "puan": 10,
       "ilerleme": null,
       "son_izleme": "",
@@ -716,18 +717,24 @@
         {
           "ad": "3. Sezon",
           "bolum_sayisi": 24,
-          "puan": 5,
+          "puan": null,
           "ozel": false
         },
         {
           "ad": "4. Sezon",
           "bolum_sayisi": 24,
-          "puan": 5,
+          "puan": null,
           "ozel": false
         }
       ],
       "izlendi_son": null,
-      "durum_araliklari": [],
+      "durum_araliklari": [
+        {
+          "baslangic": 49,
+          "bitis": 96,
+          "durum": "izlemedim"
+        }
+      ],
       "durum": "",
       "puan": null,
       "ilerleme": null,
@@ -830,9 +837,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 24,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bitirdim",
       "puan": 9,
       "ilerleme": null,
       "son_izleme": "",
@@ -935,8 +942,8 @@
         }
       ],
       "puan": null,
-      "durum": "",
-      "izlendi_son": null,
+      "durum": "bitirdim",
+      "izlendi_son": 20,
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
@@ -1489,6 +1496,90 @@
           "durum": "izliyorum"
         }
       ],
+      "replikler": []
+    },
+    {
+      "ad": "Made in Abyss",
+      "id": "made-in-abyss",
+      "kapak": "https://m.media-amazon.com/images/M/MV5BZjM4ODA5YTktNjliMC00NzI5LTk3ZTctZWYyYWEyNTJhMmQzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYTA2NGRlZjYtMzVhOS00M2MwLWE5ZjMtMzhlN2JhYTRmMjIxXkEyXkFqcGc%40._V1_.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Riko ve robot çocuk Reg, Riko’nun annesini aramak için Abyss’in keşfedilmemiş katmanlarına iner.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Riko ve Reg uçurumun başında",
+          "gorsel": "https://d1fwgdbfuvd4ew.cloudfront.net/wp-content/uploads/2022/10/ANI-06_AB_-thumb-765xauto-3178.jpg"
+        },
+        {
+          "ad": "Abyss’in şelaleleri",
+          "gorsel": "https://wallpaper.forfun.com/fetch/09/093c2f4b3cea16976fc0d219c9182ac7.jpeg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Dawn of the Deep Soul (film)",
+          "bolum_sayisi": 1,
+          "puan": null,
+          "ozel": true
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 8.75,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "GATE: Thus the JSDF Fought There!",
+      "id": "gate",
+      "kapak": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bCuJkIUg1n9etSYrrQKlQuSrigE.jpg",
+      "banner": "https://picfiles.alphacoders.com/159/thumb-1920-159946.png",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Tokyo’da başka bir dünyaya açılan bir geçit ortaya çıkınca Yōji Itami ve ekibi, geçidin ardındaki toprakları keşfe çıkar.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Itami, Rory, Lelei ve Tuka",
+          "gorsel": "https://picfiles.alphacoders.com/159/thumb-1920-159946.png"
+        },
+        {
+          "ad": "GATE tanıtım görseli",
+          "gorsel": "https://is1-ssl.mzstatic.com/image/thumb/Xy1U88H4zplqGgknNnD8nw/1200x675.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 8,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
       "replikler": []
     }
   ]

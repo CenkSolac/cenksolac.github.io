@@ -21,21 +21,22 @@
   const webtoon = document.body.hasAttribute("data-webtoon");
   document.title = anime.ad + " | CenkSolac";
   const ingilizce = window.Dil?.dil === "en";
-  const puanBicimi = new Intl.NumberFormat(ingilizce ? "en" : "tr", {maximumFractionDigits: 1});
+  const puanBicimi = new Intl.NumberFormat(ingilizce ? "en" : "tr", {maximumFractionDigits: webtoon ? 1 : 2});
   const genelPuan = icerik.querySelector(".seri-puan strong");
+  const bolumPuani = anime.bolum_puani == null || anime.bolum_puani === "" ? NaN : Number(anime.bolum_puani);
   if (genelPuan && Number.isFinite(Number(anime.puan))) {
     genelPuan.textContent = puanBicimi.format(Number(anime.puan)) + "/10";
   }
   const animeMetni = ingilizce ? {
     episode: "Episode", special: "Special", season: "Season", seasonEpisode: "Season episode",
     episodeCount: "episodes", watched: "watched", next: "Next episode", seasonRating: "Rating",
-    status: {izlendi: "Watched", izliyorum: "Watching", izleyecegim: "Plan to watch"},
+    status: {izlendi: "Watched", izliyorum: "Watching", izleyecegim: "Plan to watch", izlemedim: "Not watched"},
     notes: "Notes", hasNotes: "Has notes", spoiler: "Show spoiler",
     future: "Show notes beyond my progress", unassigned: "Notes without an episode"
   } : {
     episode: "Bölüm", special: "Özel bölüm", season: "Sezon", seasonEpisode: "Sezon içi bölüm",
     episodeCount: "bölüm", watched: "izlendi", next: "Sıradaki bölüm", seasonRating: "Puanım",
-    status: {izlendi: "İzlendi", izliyorum: "İzliyorum", izleyecegim: "İzleyeceğim"},
+    status: {izlendi: "İzlendi", izliyorum: "İzliyorum", izleyecegim: "İzleyeceğim", izlemedim: "İzlemedim"},
     notes: "Notlar", hasNotes: "Not var", spoiler: "Spoileri göster",
     future: "Kaldığım yerden sonraki notları göster", unassigned: "Bölümü belirtilmeyen notlar"
   };
@@ -153,6 +154,9 @@
     const baslik = el("div", "seri-bolum-baslik");
     baslik.append(el("strong", null, bolum.sezon.ozel ? metin.special + " " + bolum.yerel : metin.episode + " " + bolum.no));
     if (bolum.durum) baslik.append(el("span", "seri-bolum-durum " + bolum.durum, metin.status[bolum.durum]));
+    if (Number.isFinite(bolumPuani) && bolumPuani >= 0 && bolumPuani <= 10) {
+      baslik.append(el("span", "seri-bolum-durum seri-bolum-puan", metin.seasonRating + " " + puanBicimi.format(bolumPuani) + "/10"));
+    }
 
     if (!bolum.notlar.length && !bolum.replikler.length) {
       satir.append(baslik);
@@ -186,8 +190,12 @@
       ayrinti.firstElementChild.append(el("span", "seri-sezon-puan",
         metin.seasonRating + " " + puanBicimi.format(Number(sezon.puan)) + "/10"));
     }
+    const sezonBolumleri = bolumler.slice(sezon.baslangic - 1, sezon.bitis);
+    if (sezonBolumleri.every(bolum => bolum.durum === "izlemedim")) {
+      ayrinti.firstElementChild.append(el("small", "seri-sezon-durum", metin.status.izlemedim));
+    }
     const liste = el("ol", "seri-bolum-izgara");
-    for (let no = sezon.baslangic; no <= sezon.bitis; no++) liste.append(bolumSatiri(bolumler[no - 1]));
+    for (const bolum of sezonBolumleri) liste.append(bolumSatiri(bolum));
     ayrinti.append(liste);
     sezonKutusu.append(ayrinti);
   }
