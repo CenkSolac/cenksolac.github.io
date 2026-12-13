@@ -941,6 +941,282 @@
       "son_izleme": "",
       "bolumler": [],
       "replikler": []
+    },
+    {
+      "ad": "Neon Genesis Evangelion",
+      "id": "neon-genesis-evangelion",
+      "kapak": "https://image.tmdb.org/t/p/w440_and_h660_face/eGHqXcIWGbkWd4cGmZRooAdDk81.jpg",
+      "banner": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2019/06/eva-1-e1561068576500.png",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Shinji Ikari, Tokyo-3’ü Melekler’e karşı savunmak için Evangelion Unit-01’in pilotu olur.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Unit-01 · Tokyo-3",
+          "gorsel": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2019/06/eva-1-e1561068576500.png"
+        },
+        {
+          "ad": "Unit-01 · Hangar",
+          "gorsel": "https://m.media-amazon.com/images/M/MV5BNjJhYjU1Y2UtMDVlZC00YjE3LWI1ZTMtODM3Y2QwYTgxMTNiXkEyXkFqcGc%40._V1_.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 26,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 9,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Jigokuraku (Hell’s Paradise)",
+      "id": "jigokuraku",
+      "kapak": "https://image.tmdb.org/t/p/original/q4C2ie1sqbLUX2eppOdf1C1QTs4.jpg",
+      "banner": "https://images.everyeye.it/img-notizie/hell-s-paradise-stagione-2-regista-makita-spiega-rapporto-gabimaru-sagiri-v3-854667.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Gabimaru ve Yamada Asaemon Sagiri, ölümsüzlük iksirini bulmak için Shinsenkyo adasına gider.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Gabimaru ve Sagiri · Shinsenkyo",
+          "gorsel": "https://images.everyeye.it/img-notizie/hell-s-paradise-stagione-2-regista-makita-spiega-rapporto-gabimaru-sagiri-v3-854667.jpg"
+        },
+        {
+          "ad": "Gabimaru ve Sagiri · Karşılaşma",
+          "gorsel": "https://a.storyblok.com/f/178900/1920x1080/f00c94ba3e/hell-s-paradise.jpg/m/filters%3Aquality%2895%29format%28webp%29"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 9,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "One Piece",
+      "id": "one-piece",
+      "kapak": "https://canvas-lb.tubitv.com/opts/ks5QHsbBEy4lMw%3D%3D/82cc1979-dc3b-4ee0-b96b-8714c0ab8708/CJgDEMcEOgUxLjEuOA%3D%3D",
+      "banner": "https://assets.st-note.com/production/uploads/images/207917988/rectangle_large_type_2_013576c7499f4d104305c88d1fe92b12.jpg?width=1280",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Monkey D. Luffy ve Hasır Şapka Korsanları, One Piece hazinesinin peşinde denizlere açılır.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Luffy · Deniz ufku",
+          "gorsel": "https://assets.st-note.com/production/uploads/images/207917988/rectangle_large_type_2_013576c7499f4d104305c88d1fe92b12.jpg?width=1280"
+        },
+        {
+          "ad": "Hasır Şapka Korsanları · Egghead",
+          "gorsel": "https://m.economictimes.com/thumb/msid-107784296%2Cwidth-1600%2Cheight-900%2Cresizemode-4%2Cimgsize-121680/one-piece-episode-1094-delving-into-egghead-islands-enigma-and-kumas-past.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "East Blue",
+          "bolum_sayisi": 61,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Alabasta",
+          "bolum_sayisi": 74,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Sky Island",
+          "bolum_sayisi": 71,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Water 7",
+          "bolum_sayisi": 119,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Thriller Bark",
+          "bolum_sayisi": 59,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Summit War",
+          "bolum_sayisi": 132,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Fish-Man Island",
+          "bolum_sayisi": 58,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Dressrosa",
+          "bolum_sayisi": 172,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Whole Cake Island",
+          "bolum_sayisi": 143,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Wano Country",
+          "bolum_sayisi": 199,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Egghead",
+          "bolum_sayisi": 67,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Elbaph",
+          "bolum_sayisi": 25,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 3,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Horimiya",
+      "id": "horimiya",
+      "kapak": "https://pics.filmaffinity.com/horimiya_hori_san_to_miyamura_kun-449536772-large.jpg",
+      "banner": "https://a.storyblok.com/f/178900/753x424/b3f7c940d5/5613020fd810987f648dd1a2abebe55c1613407065_main.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Kyōko Hori ve Izumi Miyamura, okul dışında birbirlerinin farklı yönlerini tanıdıkça yakınlaşır.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Hori ve Miyamura · İlkbahar",
+          "gorsel": "https://a.storyblok.com/f/178900/753x424/b3f7c940d5/5613020fd810987f648dd1a2abebe55c1613407065_main.jpg/m/filters%3Aquality%2895%29format%28webp%29"
+        },
+        {
+          "ad": "Hori ve Miyamura · Tanıtım görseli",
+          "gorsel": "https://media.senscritique.com/media/000019993146/0/horimiya.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 8,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Demon Slayer: Kimetsu no Yaiba",
+      "id": "demon-slayer",
+      "kapak": "https://image.tmdb.org/t/p/original/aQQAHlq2ktt2cqNfKfRSVRCQZn2.jpg",
+      "banner": "https://image.tmdb.org/t/p/original/frMxATi8pteVphmPbMk2sueTORj.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Tanjirō Kamado, kız kardeşi Nezuko’yu yeniden insan yapmanın yolunu ararken iblis avcılarına katılır.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Tanjirō ve Nezuko · Gece",
+          "gorsel": "https://image.tmdb.org/t/p/original/frMxATi8pteVphmPbMk2sueTORj.jpg"
+        },
+        {
+          "ad": "Tanjirō ve Nezuko · Ay ışığı",
+          "gorsel": "https://akm-img-a-in.tosshub.com/sites/itgaming/resources/202505/image-2025-05-10t162129485100525043720.jpeg?size=1200%3A675"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 26,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Mugen Train",
+          "bolum_sayisi": 7,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Entertainment District",
+          "bolum_sayisi": 11,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Swordsmith Village",
+          "bolum_sayisi": 11,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "Hashira Training",
+          "bolum_sayisi": 8,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": null,
+      "durum_araliklari": [],
+      "durum": "",
+      "puan": 7,
+      "ilerleme": null,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
     }
   ]
 }
