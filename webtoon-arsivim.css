@@ -82,7 +82,8 @@
     min-width: 0;
     aspect-ratio: auto;
     align-items: start;
-    grid-template-rows: clamp(200px, 58vw, 290px) 1fr;
+    --vitrin-resim: clamp(200px, 58vw, 290px);
+    grid-template-rows: var(--vitrin-resim) 1fr;
   }
   .webtoon-arsiv .anime-vitrin-yazi {
     grid-row: 2;
@@ -100,22 +101,23 @@
     background: linear-gradient(to top, #090b13 0%, #090b13de 36%, transparent 69%);
   }
   .webtoon-arsiv .anime-vitrin-kart .anime-banner-gorsel {
-    grid-row: 1;
-    inset: 0;
-    margin: auto;
+    inset: 0 0 auto;
+    height: var(--vitrin-resim);
+    margin: 0 auto;
     object-position: center;
   }
   .webtoon-arsiv .anime-vitrin-kart:not(.anime-vitrin-kart.webtoon-banner-portre) .anime-banner-gorsel {
-    mask-image: linear-gradient(black 78%, transparent);
+    object-fit: contain;
+    mask-image: linear-gradient(black 88%, transparent);
   }
   .webtoon-arsiv .anime-vitrin-kart.webtoon-banner-portre {
     background: #10121c;
   }
   .webtoon-arsiv .anime-vitrin-kart.webtoon-banner-portre .anime-banner-gorsel {
-    inset: 0;
-    margin: auto;
+    inset: 12px 0 auto;
+    margin: 0 auto;
     max-width: 92%;
-    height: 94%;
+    height: calc(var(--vitrin-resim) - 16px);
   }
 
   .webtoon-arsiv .anime-vitrin-kontroller {
