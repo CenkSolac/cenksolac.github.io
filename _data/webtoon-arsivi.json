@@ -14,12 +14,16 @@
       "vitrin": true,
       "vitrin_sira": 1,
       "favorim": true,
-      "durum": "",
+      "durum": "izliyorum",
       "son_izleme": "",
       "bolumler": [],
       "replikler": [],
       "vitrin_hareket_kaynagi": "https://pixabay.com/videos/anime-cyberpunk-futuristic-267761/",
-      "vitrin_video": "https://cdn.pixabay.com/video/2025/03/26/267761_tiny.mp4"
+      "vitrin_video": "https://cdn.pixabay.com/video/2025/03/26/267761_tiny.mp4",
+      "izlendi_son": 13,
+      "ilerleme": {
+        "bolum": 14
+      }
     },
     {
       "ad": "Space Marines Now Have a Status Window",
@@ -55,11 +59,15 @@
       "vitrin": true,
       "vitrin_sira": 3,
       "favorim": true,
-      "durum": "",
+      "durum": "izliyorum",
       "son_izleme": "",
       "bolumler": [],
       "replikler": [],
-      "banner_yerlesimi": "portre"
+      "banner_yerlesimi": "portre",
+      "izlendi_son": 23,
+      "ilerleme": {
+        "bolum": 24
+      }
     },
     {
       "ad": "I Became the Patron of Villains",
@@ -94,10 +102,11 @@
       "vitrin": true,
       "vitrin_sira": 2,
       "favorim": true,
-      "durum": "",
+      "durum": "bitirdim",
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "izlendi_son": 222
     },
     {
       "ad": "Pick Me Up, Infinite Gacha",
