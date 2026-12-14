@@ -739,3 +739,20 @@
   .seri-tam-banner .seri-genel-puan,
   .seri-tam-banner .seri-kisa-yorum { font-size: 12px; }
 }
+
+.seri-sezon-secici-coklu {
+  position: relative;
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: min(240px, 72%);
+  overflow-x: auto;
+  padding: 3px 3px 9px;
+  scroll-snap-type: x proximity;
+  scrollbar-color: var(--cizgi) transparent;
+}
+
+.seri-sezon-secici-coklu .seri-sezon-secim { scroll-snap-align: start; }
+
+@media (max-width: 600px) {
+  .seri-sezonlu .seri-sezon-secici-coklu { grid-template-columns: none; }
+}

@@ -76,8 +76,8 @@ collections:
                 fields:
                   - {label: Görsel, name: gorsel, widget: image, choose_url: true, media_folder: /arsiv-gorselleri/anime, public_folder: /arsiv-gorselleri/anime}
                   - {label: Görsel adı, name: ad, widget: string, required: false}
-              - {label: Sezon seçicili seri düzeni, name: sezonlu_duzen, widget: boolean, default: false, required: false, hint: "Sezonları kart, bölümleri küçük resimli satır olarak gösterir."}
-              - {label: Tam genişlikte banner, name: tam_genis_banner, widget: boolean, default: false, required: false, hint: "Sezon seçicili düzenin bannerını menünün arkasına kadar uzatır."}
+              - {label: Sezon seçicili seri düzeni, name: sezonlu_duzen, widget: boolean, default: true, required: false, hint: "Sezonları kart, bölümleri küçük resimli satır olarak gösterir."}
+              - {label: Tam genişlikte banner, name: tam_genis_banner, widget: boolean, default: true, required: false, hint: "Sezon seçicili düzenin bannerını menünün arkasına kadar uzatır."}
               - {label: Banner başlığı, name: seri_basligi, widget: string, required: false}
               - {label: Alternatif ad, name: alternatif_ad, widget: string, required: false}
               - {label: Genel puanın yanındaki kısa yorum, name: kisa_yorum, widget: string, required: false, hint: "Tam genişlikte bannera bir cümlelik yorum ekler."}

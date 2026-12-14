@@ -69,7 +69,10 @@
       "not_spoiler": false,
       "bolumler": [],
       "replikler": [],
-      "vitrin_hareket_kaynagi": "https://tenor.com/view/spare-me-great-lord-spare-me-great-lord-anime-opening2-spare-me-great-lord-anime-gif-24583528"
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/spare-me-great-lord-spare-me-great-lord-anime-opening2-spare-me-great-lord-anime-gif-24583528",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/9938/da-wang-rao-ming"
     },
     {
       "ad": "Code Geass: Lelouch of the Rebellion",
@@ -102,7 +105,7 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 50,
       "durum_araliklari": [],
       "durum": "bitirdim",
       "puan": 9,
@@ -115,7 +118,10 @@
       "bolumler": [],
       "replikler": [],
       "kapak_kaynagi": "https://kinobaza.com.ua/titles/code-geass-lelouch-of-the-rebellion",
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4"
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/7257/code-geass-hangyaku-no-lelouch"
     },
     {
       "ad": "Attack on Titan",
@@ -170,7 +176,7 @@
           "ozel": true
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 89,
       "durum_araliklari": [],
       "durum": "bitirdim",
       "puan": 10,
@@ -720,7 +726,9 @@
       "favorim": true,
       "bolum_puani": 10,
       "bolum_kartlari": true,
-      "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin"
+      "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "No Game No Life",
@@ -764,7 +772,9 @@
       "bolumler": [],
       "replikler": [],
       "vitrin_hareket_kaynagi": "https://tenor.com/view/ngnl-no-game-no-life-shiro-sora-anime-gif-17083390",
-      "favorim": true
+      "favorim": true,
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Mushoku Tensei: Jobless Reincarnation",
@@ -820,7 +830,10 @@
       "bolumler": [],
       "replikler": [],
       "vitrin_hareket_kaynagi": "https://tenor.com/view/mushoku-tensei-gif-19911826",
-      "favorim": true
+      "favorim": true,
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/7350/mushoku-tensei-jobless-reincarnation"
     },
     {
       "ad": "Solo Leveling",
@@ -869,7 +882,9 @@
       "not_spoiler": false,
       "bolumler": [],
       "replikler": [],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/solo-leveling-sololeveling-sungjinwoo-oslvSrWto7YdaJ8seR"
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/solo-leveling-sololeveling-sungjinwoo-oslvSrWto7YdaJ8seR",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Naruto",
@@ -935,7 +950,9 @@
       "not": "",
       "not_spoiler": false,
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Naruto: Shippuden",
@@ -1104,7 +1121,9 @@
       "not_spoiler": false,
       "bolumler": [],
       "replikler": [],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO"
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Tokyo Ghoul",
@@ -1159,7 +1178,9 @@
       "not_spoiler": false,
       "bolumler": [],
       "replikler": [],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-tokyo-ghoul-kaneki-4EEV2sRFfQiPfoITqA"
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-tokyo-ghoul-kaneki-4EEV2sRFfQiPfoITqA",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Sword Art Online",
@@ -1213,7 +1234,10 @@
       "not": "",
       "not_spoiler": false,
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/60/sword-art-online"
     },
     {
       "ad": "That Time I Got Reincarnated as a Slime",
@@ -1279,7 +1303,9 @@
       "not": "",
       "not_spoiler": false,
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Re:ZERO -Starting Life in Another World-",
@@ -1341,7 +1367,10 @@
       "bolumler": [],
       "replikler": [],
       "vitrin_hareket_kaynagi": "https://giphy.com/gifs/crunchyroll-anime-emilia-rezero-oUiNHDuAilCZreysVH",
-      "favorim": true
+      "favorim": true,
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/7325/rezero-kara-hajimeru-isekai-seikatsu"
     },
     {
       "ad": "Akame ga Kill!",
@@ -1383,7 +1412,9 @@
       "not": "",
       "not_spoiler": false,
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Arifureta: From Commonplace to World's Strongest",
@@ -1437,7 +1468,9 @@
       "not": "",
       "not_spoiler": false,
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Cyberpunk: Edgerunners",
@@ -1482,7 +1515,10 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/10535/cyberpunk-edgerunners"
     },
     {
       "ad": "Neon Genesis Evangelion",
@@ -1518,7 +1554,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Jigokuraku (Hell’s Paradise)",
@@ -1560,7 +1598,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "One Piece",
@@ -1662,7 +1702,10 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/66/one-piece"
     },
     {
       "ad": "Horimiya",
@@ -1698,7 +1741,10 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/7506/horimiya"
     },
     {
       "ad": "Demon Slayer: Kimetsu no Yaiba",
@@ -1758,7 +1804,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "The Rising of the Shield Hero (Tate no Yuusha no Nariagari)",
@@ -1812,7 +1860,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "The Amazing Digital Circus (TADC)",
@@ -1848,7 +1898,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Lord of Mysteries",
@@ -1890,7 +1942,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "To Your Eternity (Fumetsu no Anata e)",
@@ -1938,7 +1992,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "Tunshi Xingkong (Swallowed Star)",
@@ -1974,7 +2030,10 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "animecix_adresi": "https://animecix.tv/titles/7565/tunshi-xingkong"
     },
     {
       "ad": "Ling Long: Incarnation (Ling Cage)",
@@ -2249,7 +2308,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     },
     {
       "ad": "GATE: Thus the JSDF Fought There!",
@@ -2285,7 +2346,9 @@
       "ilerleme": null,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     }
   ]
 }
