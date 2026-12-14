@@ -4,11 +4,11 @@
 {% if banner == '' %}{% assign banner = kapak %}{% endif %}
 {% if include.webtoon %}{% capture okuma_adresi %}{% include anime-gorsel-url.html url=anime.okuma_adresi %}{% endcapture %}{% endif %}
 {% assign sezonlu_duzen = false %}
-{% if anime.sezonlu_duzen and include.webtoon != true %}{% assign sezonlu_duzen = true %}{% endif %}
+{% if include.webtoon or anime.sezonlu_duzen %}{% assign sezonlu_duzen = true %}{% endif %}
 {% assign tam_genis_banner = false %}
-{% if sezonlu_duzen and anime.tam_genis_banner %}{% assign tam_genis_banner = true %}{% endif %}
+{% if include.webtoon or anime.tam_genis_banner and sezonlu_duzen %}{% assign tam_genis_banner = true %}{% endif %}
 <div class="seri-icerik{% if sezonlu_duzen %} seri-sezonlu{% endif %}{% if tam_genis_banner %} seri-tam-banner{% endif %}" data-kayit="{{ anime | jsonify | escape }}">
-  <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}{% if include.webtoon %}{% case anime.banner_yerlesimi %}{% when 'portre' %} webtoon-banner-portre{% when 'sigdir' %} webtoon-banner-tam{% endcase %}{% endif %}" aria-labelledby="seri-baslik">
+  <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}{% if include.webtoon %}{% case anime.banner_yerlesimi %}{% when 'portre' %} webtoon-banner-portre{% when 'sigdir' %} webtoon-banner-tam{% else %}{% if anime.banner == anime.kapak or anime.banner == blank %} webtoon-banner-portre{% endif %}{% endcase %}{% endif %}" aria-labelledby="seri-baslik">
 {% if banner != '' %}
     <div class="seri-sahne">
       <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" src="{{ banner | strip }}" width="1600" height="900" alt="" decoding="async" fetchpriority="high">
@@ -48,6 +48,9 @@
 {% unless tam_genis_banner %}
         <a class="anime-banner-dugme{% if sezonlu_duzen %} seri-devam-dugmesi{% endif %}" href="#bolumler"{% if sezonlu_duzen %} data-dil-yok{% endif %}>Bölümlere git</a>
 {% endunless %}
+{% if include.webtoon and okuma_adresi != '' %}
+        <a class="seri-baglanti webtoon-resmi" href="{{ okuma_adresi | strip }}" target="_blank" rel="noopener">Resmî okuma sayfası{% if anime.okuma_dili and anime.okuma_dili != '' %} · {{ anime.okuma_dili | escape }}{% endif %}</a>
+{% endif %}
 {% if sezonlu_duzen %}      </div>{% endif %}
     </div>
   </section>

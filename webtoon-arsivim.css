@@ -3,7 +3,7 @@
 }
 
 .webtoon-arsiv .anime-favori-sira .anime-kapak {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 2 / 3;
 }
 
 @media (max-width: 600px) {
@@ -17,44 +17,159 @@
   animation: none;
 }
 
-.webtoon-banner-tam,
-.webtoon-banner-portre {
-  background: radial-gradient(ellipse at 80% 20%, #243247, #101521 60%, #0d101a 100%);
-}
-
-.webtoon-banner-tam .anime-banner-gorsel,
-.webtoon-banner-portre .anime-banner-gorsel {
+.webtoon-arsiv .anime-kapak {
   object-fit: contain;
 }
 
-.webtoon-banner-portre .anime-banner-gorsel {
-  left: auto;
-  width: 57%;
-  margin-left: auto;
+.webtoon-fon {
+  display: none;
+}
+
+:is(.anime-vitrin-kart.webtoon-banner-portre, .anime-vitrin-kart.webtoon-banner-tam) .webtoon-fon {
+  display: block;
+  position: absolute;
+  inset: -6%;
+  width: 112%;
+  height: 112%;
+  object-fit: cover;
+  object-position: 50% 34%;
+  filter: blur(16px) saturate(1.25) brightness(.68);
+  z-index: -3;
+}
+
+.anime-vitrin-kart.webtoon-banner-portre::before {
+  background: linear-gradient(90deg, #080911e6, #08091191 47%, transparent 72%),
+    linear-gradient(0deg, #080911ad, transparent 52%);
+}
+
+.anime-vitrin-kart.webtoon-banner-portre .anime-banner-gorsel {
+  position: absolute;
+  inset: 0 5% 0 auto;
+  margin: auto 0;
+  width: auto;
+  max-width: 39%;
+  object-fit: contain;
+  border-radius: 12px;
+  filter: drop-shadow(0 12px 20px #0008);
+  bottom: 54px;
+  height: calc(92% - 54px);
+  z-index: -2;
+}
+
+.anime-vitrin-kart.webtoon-banner-tam .anime-banner-gorsel {
+  object-fit: contain;
   object-position: right center;
 }
 
-.webtoon-banner-portre::before,
-.webtoon-banner-portre .seri-sahne::after {
-  background: linear-gradient(90deg, #111623 7%, #111623e8 30%, #11162300 69%),
-    linear-gradient(0deg, #0d101bd9, #0d101b00 53%);
-}
-
 @media (min-width: 761px) {
-  .webtoon-banner-portre .anime-vitrin-yazi h2,
-  .webtoon-banner-portre .seri-banner-yazi h1 {
-    max-width: min(12em, 59%);
+  .anime-vitrin-kart.webtoon-banner-portre .anime-vitrin-yazi {
+    width: 56%;
+    padding-right: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .webtoon-arsiv .anime-vitrin-yazi h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    text-wrap: balance;
+  }
+  .anime-vitrin-kart.webtoon-banner-tam .anime-vitrin-yazi {
+    max-width: 58%;
   }
 }
 
 @media (max-width: 760px) {
-  .webtoon-banner-portre .anime-banner-gorsel {
-    width: 74%;
+  .webtoon-arsiv .anime-vitrin-kart {
+    min-width: 0;
+    aspect-ratio: auto;
+    align-items: start;
+    grid-template-rows: clamp(200px, 58vw, 290px) 1fr;
+  }
+  .webtoon-arsiv .anime-vitrin-yazi {
+    grid-row: 2;
+    padding: 12px 18px 60px;
+    overflow-wrap: anywhere;
+  }
+  .webtoon-arsiv .anime-vitrin-yazi h2 {
+    font-size: clamp(23px, 6vw, 32px);
+  }
+  .webtoon-arsiv .anime-vitrin-yazi p {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .webtoon-arsiv .anime-vitrin-kart::before {
+    background: linear-gradient(to top, #090b13 0%, #090b13de 36%, transparent 69%);
+  }
+  .webtoon-arsiv .anime-vitrin-kart .anime-banner-gorsel {
+    grid-row: 1;
+    inset: 0;
+    margin: auto;
+    object-position: center;
+  }
+  .webtoon-arsiv .anime-vitrin-kart:not(.anime-vitrin-kart.webtoon-banner-portre) .anime-banner-gorsel {
+    mask-image: linear-gradient(black 78%, transparent);
+  }
+  .webtoon-arsiv .anime-vitrin-kart.webtoon-banner-portre {
+    background: #10121c;
+  }
+  .webtoon-arsiv .anime-vitrin-kart.webtoon-banner-portre .anime-banner-gorsel {
+    inset: 0;
+    margin: auto;
+    max-width: 92%;
+    height: 94%;
   }
 
-  .webtoon-banner-portre::before,
-  .webtoon-banner-portre .seri-sahne::after {
-    background: linear-gradient(90deg, #111623e8, #11162320 76%),
-      linear-gradient(0deg, #0d101bec, #0d101b00 70%);
+  .webtoon-arsiv .anime-vitrin-kontroller {
+    right: 50%;
+    transform: translateX(50%);
+    max-width: 100%;
   }
 }
+
+[data-webtoon] .webtoon-banner-portre .seri-sahne img {
+  object-position: 50% 26%;
+  filter: blur(9px) brightness(.72);
+  transform: scale(1.06);
+  animation: none;
+}
+[data-webtoon] .seri-kahraman-kapak,
+[data-webtoon] .seri-sezon-kapagi {
+  object-fit: contain;
+}
+[data-webtoon] .webtoon-banner-tam .seri-sahne img {
+  object-fit: contain;
+  animation: none;
+}
+[data-webtoon] .webtoon-resmi {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 14px;
+}
+[data-webtoon] .seri-bolum-gorseli {
+  object-position: 50% 25%;
+}
+[data-webtoon] .seri-bolum-baslik::after {
+  content: "⌄";
+  margin-left: auto;
+}
+[data-webtoon] details[open] > summary .seri-bolum-baslik::after {
+  transform: rotate(180deg);
+}
+[data-webtoon] .webtoon-kaynaklar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 8px;
+}
+[data-webtoon] .webtoon-kaynaklar a {
+  padding: 8px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--cizgi);
+  font-size: 14px;
+  text-decoration: none;
+}
+[data-webtoon] .webtoon-kaynaklar a:hover {
+  border-color: var(--vurgu);
+}
+
+[data-webtoon] nav.webtoon-kaynaklar { margin: 0 0 18px; }

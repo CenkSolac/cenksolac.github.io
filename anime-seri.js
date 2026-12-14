@@ -19,11 +19,11 @@
 
   const anime = JSON.parse(icerik.dataset.kayit);
   const webtoon = document.body.hasAttribute("data-webtoon");
-  const sezonluDuzen = !webtoon && anime.sezonlu_duzen === true;
-  const tamGenisBanner = sezonluDuzen && anime.tam_genis_banner === true;
-  const bolumKartlari = !webtoon && (sezonluDuzen || anime.bolum_kartlari === true);
-  const seriAnimecixAdresi = bolumKartlari ? animecixAdresi(anime.animecix_adresi) : "";
-  const animecixAramaAdresi = sezonluDuzen && !seriAnimecixAdresi
+  const sezonluDuzen = webtoon || anime.sezonlu_duzen === true;
+  const tamGenisBanner = webtoon || sezonluDuzen && anime.tam_genis_banner === true;
+  const bolumKartlari = sezonluDuzen || anime.bolum_kartlari === true;
+  const seriAnimecixAdresi = !webtoon && bolumKartlari ? animecixAdresi(anime.animecix_adresi) : "";
+  const animecixAramaAdresi = !webtoon && sezonluDuzen && !seriAnimecixAdresi
     ? "https://animecix.tv/search?query=" + encodeURIComponent(anime.alternatif_ad || anime.seri_basligi || anime.ad)
     : "";
   const seriKapagi = sezonluDuzen ? icerik.querySelector(".seri-kahraman-kapak")?.src : "";
@@ -64,6 +64,12 @@
   };
   const metin = webtoon ? {
     ...animeMetni,
+    watching: ingilizce ? "Reading" : "Okuyorum",
+    episodeCount: ingilizce ? "chapters" : "bölüm",
+    selectSeason: ingilizce ? "Select chapter range" : "Bölüm aralığı seç",
+    episodeNumber: ingilizce ? "Chapter number" : "Bölüm numarası",
+    jump: ingilizce ? "Go to chapter" : "Bölüme git",
+    episodeNotes: ingilizce ? "My chapter notes" : "Bölüm notlarım",
     chapters: ingilizce ? "Chapters" : "Bölümler",
     episode: ingilizce ? "Chapter" : "Bölüm",
     watched: ingilizce ? "read" : "okundu",
@@ -77,8 +83,12 @@
   const sezonlar = [];
   let normalSezon = 0;
 
+  const toplam = Number(anime.bolum_sayisi);
   const bolumGruplari = webtoon
-    ? [{ad: metin.chapters, bolum_sayisi: anime.bolum_sayisi}]
+    ? Array.from({length: Number.isSafeInteger(toplam) && toplam > 0 ? Math.ceil(toplam / 25) : 0}, (_, i) => ({
+      ad: metin.episode + " " + (i * 25 + 1) + "–" + Math.min(toplam, i * 25 + 25),
+      bolum_sayisi: Math.min(25, toplam - i * 25)
+    }))
     : anime.sezonlar || [];
   for (const kayit of bolumGruplari) {
     const adet = Number(kayit.bolum_sayisi);
@@ -119,7 +129,7 @@
     const no = Number(konum?.bolum);
     if (!Number.isSafeInteger(no) || no < 1) return undefined;
     const sezonNo = Number(konum.sezon);
-    if (!sezonNo) return bolumler[no - 1];
+    if (webtoon || !sezonNo) return bolumler[no - 1];
     const sezon = sezonlar.find(s => s.numara === sezonNo);
     if (!sezon) return undefined;
     if (no <= sezon.bitis - sezon.baslangic + 1) return bolumler[sezon.baslangic + no - 2];
@@ -225,6 +235,40 @@
     return izle;
   }
 
+  function okumaSecenekleri(no) {
+    const kutu = el("div", "webtoon-kaynaklar");
+    const ekle = (ad, url, bolum = false) => {
+      const tur = bolum ? metin.episode + " " + no : ingilizce ? "Series" : "Seri";
+      kutu.append(izlemeBaglantisi(url, ad + " · " + tur, bolum ? "seri-animecix" : "seri-baglanti"));
+    };
+    const okuSon = {
+      "cyberpunk-chivalry": 14,
+      "space-marines-now-have-a-status-window": 21,
+      "the-forgotten-field": 44,
+      "i-became-the-patron-of-villains": 64,
+      "the-greatest-estate-developer": 222,
+      "pick-me-up-infinite-gacha": 228
+};
+    const id = anime.id;
+    if (Object.hasOwn(okuSon, id)) {
+      const dogrudan = no <= okuSon[id];
+      ekle("OkuToon", "https://okutoon.net/" + id + (dogrudan ? "/bolum-" + no : ""), dogrudan);
+    }
+    if (id === "the-forgotten-field") ekle("Hayalistic", "https://www.hayalistic.online/series/terk-edilmis-topraklar");
+    if (id === "the-greatest-estate-developer" && no <= 222) {
+      ekle("MerlinScans", "https://merlinscans.org/manga/the-greatest-estate-developer/bolum-" + no + "/", true);
+      ekle("Gölge Bahçesi", "https://golgebahcesi.com/manga/deli-muhendis");
+    }
+    if (id === "i-became-the-patron-of-villains") {
+      if (no <= 33) ekle("MerlinScans", "https://merlinscans.org/manga/kotulerin-efendisi/");
+      if (no <= 65) ekle("Gölge Bahçesi", "https://golgebahcesi.com/manga/kotulerin-efendisi/bolum/chapter-" + no, true);
+    }
+    if (id === "pick-me-up-infinite-gacha") ekle("Gölge Bahçesi", "https://golgebahcesi.com/manga/gel-beni-al");
+    const resmi = httpsAdresi(anime.okuma_adresi);
+    if (resmi) ekle(ingilizce ? "Official" : "Resmî", resmi.href);
+    return kutu;
+  }
+
   function bolumSatiri(bolum) {
     const satir = el("li", "seri-bolum");
     satir.id = "bolum-" + bolum.no;
@@ -236,7 +280,7 @@
       const yedek = gorsel === seriGorseli ? seriKapagi : seriGorseli;
       if (gorsel) baslik.append(kartGorseli(gorsel, "seri-bolum-gorseli", 128, 72, yedek));
       const ad = el("span", "seri-bolum-satir-adi");
-      ad.append(el("strong", null, bolumEtiketi(bolum, !cokSezon)));
+      ad.append(el("strong", null, bolumEtiketi(bolum, !webtoon && !cokSezon)));
       if (bolum.kartAdi) ad.append(el("small", null, bolum.kartAdi));
       baslik.append(ad);
     } else {
@@ -283,17 +327,22 @@
       const zaman = (bolum === devam && anime.ilerleme?.zaman?.trim()) || bolum.zaman;
       if (zaman) panel.append(el("p", "seri-soluk", metin.timestamp + " · " + zaman));
 
-      const adres = bolum.animecixAdresi || seriAnimecixAdresi || animecixAramaAdresi;
-      const etiket = bolum.animecixAdresi
-        ? (sezonluDuzen ? metin.openOnAnimecix : metin.watchOnAnimecix)
-        : seriAnimecixAdresi ? metin.seriesOnAnimecix : metin.searchOnAnimecix;
-      if (sezonluDuzen && bolum.izlemeAdresi) {
-        const baglantilar = el("div", "seri-bolum-baglantilar");
-        baglantilar.append(izlemeBaglantisi(bolum.izlemeAdresi, metin.officialWatch));
-        if (adres) baglantilar.append(izlemeBaglantisi(adres, etiket, "seri-baglanti"));
-        panel.append(baglantilar);
-      } else if (adres) {
-        panel.append(izlemeBaglantisi(adres, etiket));
+      if (webtoon) {
+        const kaynaklar = okumaSecenekleri(bolum.no);
+        if (kaynaklar.childElementCount) panel.append(kaynaklar);
+      } else {
+        const adres = bolum.animecixAdresi || seriAnimecixAdresi || animecixAramaAdresi;
+        const etiket = bolum.animecixAdresi
+          ? (sezonluDuzen ? metin.openOnAnimecix : metin.watchOnAnimecix)
+          : seriAnimecixAdresi ? metin.seriesOnAnimecix : metin.searchOnAnimecix;
+        if (sezonluDuzen && bolum.izlemeAdresi) {
+          const baglantilar = el("div", "seri-bolum-baglantilar");
+          baglantilar.append(izlemeBaglantisi(bolum.izlemeAdresi, metin.officialWatch));
+          if (adres) baglantilar.append(izlemeBaglantisi(adres, etiket, "seri-baglanti"));
+          panel.append(baglantilar);
+        } else if (adres) {
+          panel.append(izlemeBaglantisi(adres, etiket));
+        }
       }
       if (!panel.childElementCount) panel.append(el("p", "seri-soluk", metin.emptyEpisodeNotes));
       ayrinti.append(panel);
@@ -305,6 +354,14 @@
     return satir;
   }
 
+  if (webtoon) {
+    const siteler = el("nav", "webtoon-kaynaklar");
+    siteler.setAttribute("aria-label", ingilizce ? "Reading sites" : "Okuma siteleri");
+    for (const [ad, adres] of [["OkuToon","https://okutoon.net/"], ["Hayalistic","https://www.hayalistic.online/"], ["MerlinScans","https://merlinscans.org/"], ["Gölge Bahçesi","https://golgebahcesi.com/manga"]]) {
+      siteler.append(izlemeBaglantisi(adres, ad + " ↗", "seri-baglanti"));
+    }
+    icerik.querySelector("#seri-sezonlar").before(siteler);
+  }
   const sezonKutusu = icerik.querySelector("#seri-sezonlar");
   sezonKutusu.setAttribute("data-dil-yok", "");
   const secili = devam || sonraki;
@@ -354,7 +411,7 @@
       const bitirdim = sezonBolumleri.every(bolum => bolum.durum === "izlendi");
       const durum = bitirdim ? metin.finished : sezon === (devam || sonraki)?.sezon ? metin.watching
         : izlenmedi ? metin.status.izlemedim : "";
-      const bolumBilgisi = cokSezon && !sezon.ozel
+      const bolumBilgisi = !webtoon && cokSezon && !sezon.ozel
         ? metin.episode + " " + sezon.baslangic + "–" + sezon.bitis : adet + " " + metin.episodeCount;
       metaveri.append(ad, el("small", null, bolumBilgisi + (durum ? " · " + durum : "")));
       dugme.type = "button";
@@ -386,7 +443,7 @@
   }
   if (sezonluDuzen && sezonlar.length) {
     sezonSec(secili?.sezon || sezonlar[0]);
-    if (bolumler.length >= 40) {
+    if (webtoon || bolumler.length >= 40) {
       const form = el("form", "seri-bolume-atla");
       const no = el("input");
       no.type = "number";
@@ -425,7 +482,9 @@
     if (gosterilecek) {
       const sezon = gosterilecek.sezon.ad || metin.season + " " + gosterilecek.sezon.numara;
       bannerDugmesi.href = "#bolum-" + gosterilecek.no;
-      if (tamGenisBanner && !ingilizce && !gosterilecek.sezon.ozel) {
+      if (webtoon) {
+        bannerDugmesi.textContent = ingilizce ? "Continue · Chapter " + gosterilecek.no : gosterilecek.no + ". Bölüme Devam Et";
+      } else if (tamGenisBanner && !ingilizce && !gosterilecek.sezon.ozel) {
         bannerDugmesi.textContent = sezon + " " + gosterilecek.yerel + ". Bölüme Devam Et";
       } else {
         bannerDugmesi.textContent = sezon + " " + bolumEtiketi(gosterilecek, true) + " · " + metin.continueAt;
