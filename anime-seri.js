@@ -249,7 +249,8 @@
       "the-forgotten-field": 44,
       "i-became-the-patron-of-villains": 64,
       "the-greatest-estate-developer": 222,
-      "pick-me-up-infinite-gacha": 228
+      "pick-me-up-infinite-gacha": 228,
+      "44th-period-survival-class": 48
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {
