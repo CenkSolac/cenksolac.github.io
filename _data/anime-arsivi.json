@@ -2970,6 +2970,45 @@
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
       "kapak_kucuk": "/assets/kapak/honzuki-no-gekokujou-360.webp"
+    },
+    {
+      "id": "yakusoku-no-neverland",
+      "ad": "Yakusoku no Neverland",
+      "alternatif_ad": "The Promised Neverland",
+      "puan": null,
+      "kapak": "/assets/kapak/yakusoku-no-neverland-720.webp",
+      "banner": "/assets/kapak/yakusoku-no-neverland-banner.webp",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Emma, Norman ve Ray, Grace Field yetimhanesinde mutlu bir hayat sürer. Bir gece öğrendikleri sır, onları diğer çocuklarla birlikte bir kaçış planı yapmaya zorlar.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "puan": 10,
+          "ozel": false,
+          "kart_gorseli": "https://cenksolac.com/assets/kapak/yakusoku-no-neverland-s1.webp"
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 11,
+          "puan": 3.5,
+          "ozel": false,
+          "kart_gorseli": "https://cenksolac.com/assets/kapak/yakusoku-no-neverland-s2.webp"
+        }
+      ],
+      "izlendi_son": 17,
+      "durum": "biraktim",
+      "ilerleme": null,
+      "son_izleme": "",
+      "durum_araliklari": [],
+      "replikler": [],
+      "bolumler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/yakusoku-no-neverland-360.webp"
     }
   ]
 }
