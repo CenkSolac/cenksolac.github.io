@@ -175,3 +175,15 @@
 }
 
 [data-webtoon] nav.webtoon-kaynaklar { margin: 0 0 18px; }
+
+[data-webtoon] .seri-galeri-izgara {
+  grid-template-columns: repeat(auto-fill, minmax(min(44%, 210px), 1fr));
+}
+[data-webtoon] .seri-galeri a {
+  background: var(--yuzey);
+  overflow: hidden;
+}
+[data-webtoon] .seri-galeri img {
+  aspect-ratio: 1;
+  object-fit: contain;
+}

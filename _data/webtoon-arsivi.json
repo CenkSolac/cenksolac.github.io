@@ -135,9 +135,8 @@
       "puan": 7,
       "bolum_sayisi": 77,
       "kapak": "https://c3.skycdn.online/golge/series-thumbnail/1790829741_0e102b7da6073e224c3359d329b1048d.webp?q=85&w=1024",
-      "banner": "https://c3.skycdn.online/golge/series-thumbnail/1790829741_0e102b7da6073e224c3359d329b1048d.webp?q=85&w=1024",
-      "banner_yerlesimi": "portre",
-      "banner_odagi": "ust",
+      "banner": "/images/webtoon/barbarin-fantezi-dunyasi/27.jpg",
+      "banner_odagi": "orta",
       "kisa_aciklama": "Hayalini kurduğu fantastik dünyada bir barbar olarak uyanan genç, paralı asker olmak için yola çıkar.",
       "vitrin": false,
       "favorim": false,
@@ -145,7 +144,85 @@
       "izlendi_son": 58,
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "wallpaperlar": [
+        {
+          "ad": "Üç boyutlu gözlükler",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/21.jpg"
+        },
+        {
+          "ad": "Selam veren barbar",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/22.jpg"
+        },
+        {
+          "ad": "Şaşkın bakış",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/23.jpg"
+        },
+        {
+          "ad": "Ha?..",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/24.jpg"
+        },
+        {
+          "ad": "Kolları bağlı küçük barbar",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/25.jpg"
+        },
+        {
+          "ad": "Ormandaki karşılaşma",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/26.jpg"
+        },
+        {
+          "ad": "Göz göze",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/27.jpg"
+        },
+        {
+          "ad": "Mor gölgeler",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/28.jpg"
+        },
+        {
+          "ad": "Mor ışıkta bakış",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/29.jpg"
+        },
+        {
+          "ad": "Kırmızı gözlü yabancı",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/30.jpg"
+        },
+        {
+          "ad": "Kızıl siluet",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/31.jpg"
+        },
+        {
+          "ad": "Yıldızlı gözler",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/32.jpg"
+        },
+        {
+          "ad": "Heyecan",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/33.jpg"
+        },
+        {
+          "ad": "Zafer işareti",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/34.jpg"
+        },
+        {
+          "ad": "Şaşıran muhafızlar",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/35.jpg"
+        },
+        {
+          "ad": "Korumalar",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/36.jpg"
+        },
+        {
+          "ad": "Mavi saçlı kadın",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/37.jpg"
+        },
+        {
+          "ad": "Gözyaşları",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/38.jpg"
+        },
+        {
+          "ad": "Kapıdaki ziyaretçi",
+          "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/39.jpg"
+        }
+      ]
     }
   ]
 }
