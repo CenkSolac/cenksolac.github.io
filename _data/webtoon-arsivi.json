@@ -248,8 +248,8 @@
       "alternatif_ad": "Survival Class 44",
       "puan": 6,
       "bolum_sayisi": 49,
-      "kapak": "https://swebtoon-phinf.pstatic.net/20250603_20/1748886001794wsqYk_JPEG/Thumb_Square_8013.jpg?type=crop540_540",
-      "banner": "https://swebtoon-phinf.pstatic.net/20250603_20/1748886001794wsqYk_JPEG/Thumb_Square_8013.jpg?type=crop540_540",
+      "kapak": "/assets/webtoon/44th-period-survival-class-cover.svg",
+      "banner": "/assets/webtoon/44th-period-survival-class-cover.svg",
       "banner_yerlesimi": "portre",
       "banner_odagi": "orta",
       "okuma_adresi": "https://www.webtoons.com/en/horror/44th-period-survival-class/list?title_no=8013",
@@ -307,6 +307,29 @@
       "izlendi_son": 15,
       "ilerleme": {
         "bolum": 16
+      },
+      "bolumler": [],
+      "replikler": []
+    },
+    {
+      "ad": "Doctor's Rebirth",
+      "alternatif_ad": "Doctor, Live Again · Doktorun Yeniden Doğuşu",
+      "id": "doctor-s-rebirth",
+      "puan": 8.5,
+      "bolum_sayisi": 219,
+      "kapak": "",
+      "banner": "",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/doctor-s-rebirth",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Modern dünyada doktorluk yapan bir adam, gönüllü görevi sırasında hayatını kaybeder. Kendini başka bir çağda, çocuk bedeninde yeniden bulunca tıp bilgisini Murim dünyasında insanları iyileştirmek için kullanmaya başlar.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "izliyorum",
+      "son_izleme": "",
+      "izlendi_son": 82,
+      "ilerleme": {
+        "bolum": 83
       },
       "bolumler": [],
       "replikler": []
