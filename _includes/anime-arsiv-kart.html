@@ -5,10 +5,7 @@
 {% assign kart_kumesi = include.kume | default: "anime" %}
 {% assign baslik_etiketi = "h2" %}
 {% if kart_kumesi == 'favori' %}{% assign baslik_etiketi = "h3" %}{% endif %}
-{% assign tarih = "" %}
-{% if anime.son_izleme and anime.son_izleme != '' %}
-  {% assign tarih = anime.son_izleme | date: "%Y-%m-%d" %}
-{% endif %}
+{% capture tarih %}{% include arsiv-son-tarih.html kayit=anime %}{% endcapture %}
     <article class="anime-kart" data-durum="{{ anime.durum | escape }}" data-puan="{{ anime.puan | escape }}" data-son-izleme="{{ tarih | escape }}">
       <a href="{{ seri_adres | strip | escape }}" aria-labelledby="{{ kart_kumesi }}-ad-{{ sira }}">
         {% assign kart_kapak = anime.kapak_kucuk | default: kapak | default: '/assets/kapak/yedek.svg' %}

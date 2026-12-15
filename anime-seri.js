@@ -30,6 +30,19 @@
   const seriGorseli = sezonluDuzen ? icerik.querySelector(".seri-sahne img")?.src || seriKapagi : "";
   document.title = anime.ad + " | CenkSolac";
   const ingilizce = window.Dil?.dil === "en";
+  const tarihSatiri = icerik.querySelector(".seri-son-tarih");
+  if (tarihSatiri) {
+    const zaman = tarihSatiri.querySelector("time");
+    const tarih = new Date(zaman.dateTime + "T00:00:00Z");
+    if (Number.isNaN(tarih.getTime())) {
+      tarihSatiri.remove();
+    } else {
+      if (ingilizce) tarihSatiri.querySelector("span").textContent = webtoon ? "Last read" : "Last watched";
+      zaman.textContent = tarih.toLocaleDateString(ingilizce ? "en-US" : "tr-TR", {
+        day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
+      });
+    }
+  }
   const puanBicimi = new Intl.NumberFormat(ingilizce ? "en" : "tr", {maximumFractionDigits: webtoon ? 1 : 2});
   const genelPuan = icerik.querySelector(tamGenisBanner ? ".seri-genel-puan strong" : ".seri-puan strong");
   const bolumPuani = anime.bolum_puani == null || anime.bolum_puani === "" ? NaN : Number(anime.bolum_puani);

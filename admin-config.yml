@@ -131,7 +131,16 @@ collections:
                   - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
                   - {label: Bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
                   - {label: Zaman damgası, name: zaman, widget: string, required: false, pattern: ["^[0-9]{1,3}:[0-5][0-9]$", "Dakika:saniye biçiminde gir. Örnek 14:20."]}
-              - {label: Son izleme tarihi, name: son_izleme, widget: datetime, type: date, date_format: "YYYY-MM-DD", time_format: false, required: false}
+              - label: İzleme geçmişi
+                name: gecmis
+                widget: list
+                required: false
+                collapsed: true
+                hint: "Her tarih için yeni kayıt ekle. En son tarih seri sayfasında ve arşiv sıralamasında kullanılır."
+                fields:
+                  - {label: Tarih, name: tarih, widget: datetime, type: date, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
+                  - {label: Sezon, name: sezon, widget: number, value_type: int, min: 1, required: false}
+                  - {label: İzlenen son bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
               - {label: Neleri beğendim, name: begendiklerim, widget: text, required: false}
               - {label: Beğendiklerim spoiler içeriyor, name: begendiklerim_spoiler, widget: boolean, default: false, required: false}
               - {label: Genel notum, name: not, widget: text, required: false}
@@ -210,7 +219,15 @@ collections:
                 collapsed: true
                 fields:
                   - {label: Açık bıraktığım bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
-              - {label: Son okuma tarihi, name: son_izleme, widget: datetime, type: date, date_format: "YYYY-MM-DD", time_format: false, required: false}
+              - label: Okuma geçmişi
+                name: gecmis
+                widget: list
+                required: false
+                collapsed: true
+                hint: "Her tarih için yeni kayıt ekle. En son tarih seri sayfasında ve arşiv sıralamasında kullanılır."
+                fields:
+                  - {label: Tarih, name: tarih, widget: datetime, type: date, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
+                  - {label: Okunan son bölüm, name: bolum, widget: number, value_type: int, min: 1, required: false}
               - {label: Neleri beğendim, name: begendiklerim, widget: text, required: false}
               - {label: Beğendiklerim spoiler içeriyor, name: begendiklerim_spoiler, widget: boolean, default: false, required: false}
               - {label: Genel notum, name: not, widget: text, required: false}

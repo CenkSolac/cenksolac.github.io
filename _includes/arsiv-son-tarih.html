@@ -1,0 +1,6 @@
+{%- assign son_tarih = include.kayit.son_izleme | default: '' | slice: 0, 10 -%}
+{%- for etkinlik in include.kayit.gecmis -%}
+  {%- assign gun = etkinlik.tarih | default: '' | slice: 0, 10 -%}
+  {%- if gun > son_tarih -%}{%- assign son_tarih = gun -%}{%- endif -%}
+{%- endfor -%}
+{{- son_tarih -}}

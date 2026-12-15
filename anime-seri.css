@@ -756,3 +756,10 @@
 @media (max-width: 600px) {
   .seri-sezonlu .seri-sezon-secici-coklu { grid-template-columns: none; }
 }
+
+.seri-banner-yazi .seri-son-tarih {
+  margin: -6px 0 14px;
+  font-size: 13px;
+  color: var(--soluk);
+}
+.seri-son-tarih time { white-space: nowrap; }

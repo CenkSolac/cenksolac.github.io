@@ -2975,7 +2975,7 @@
       "id": "yakusoku-no-neverland",
       "ad": "Yakusoku no Neverland",
       "alternatif_ad": "The Promised Neverland",
-      "puan": null,
+      "puan": 10,
       "kapak": "/assets/kapak/yakusoku-no-neverland-720.webp",
       "banner": "/assets/kapak/yakusoku-no-neverland-banner.webp",
       "banner_odagi": "orta",
@@ -3008,7 +3008,14 @@
       "bolumler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/yakusoku-no-neverland-360.webp"
+      "kapak_kucuk": "/assets/kapak/yakusoku-no-neverland-360.webp",
+      "gecmis": [
+        {
+          "tarih": "2026-12-15",
+          "sezon": 2,
+          "bolum": 5
+        }
+      ]
     }
   ]
 }

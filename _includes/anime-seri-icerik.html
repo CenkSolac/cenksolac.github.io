@@ -39,6 +39,10 @@
 {% if sezonlu_duzen %}
         <p class="seri-banner-ilerleme" hidden data-dil-yok></p>
 {% endif %}
+{% capture tarih %}{% include arsiv-son-tarih.html kayit=anime %}{% endcapture %}
+{% if tarih != '' %}
+        <p class="seri-son-tarih" data-dil-yok><span>{% if include.webtoon %}Son okuma{% else %}Son izleme{% endif %}</span> · <time datetime="{{ tarih | escape }}">{{ tarih | escape }}</time></p>
+{% endif %}
 {% if tam_genis_banner %}
         <a class="anime-banner-dugme seri-devam-dugmesi" href="#bolumler" data-dil-yok>Bölümlere git</a>
 {% endif %}
