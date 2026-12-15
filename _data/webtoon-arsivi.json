@@ -469,6 +469,28 @@
       "bolumler": [],
       "replikler": [],
       "kapak_kucuk": "/assets/kapak/apex-future-martial-arts-360.webp"
+    },
+    {
+      "ad": "The Painter Who Draws Dungeons",
+      "id": "the-painter-who-draws-dungeons",
+      "alternatif_ad": "Dungeon Artist",
+      "puan": 10,
+      "bolum_sayisi": 35,
+      "kapak": "/assets/kapak/the-painter-who-draws-dungeons-720.webp",
+      "banner": "/assets/kapak/the-painter-who-draws-dungeons-720.webp",
+      "banner_yerlesimi": "portre",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/the-painter-who-draws-dungeons",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Bir yangında ölen resim öğretmeni Seo Jio, gözlerini bir portrenin içinde açar. Çizimleriyle başka dünyalara kapılar açarken kendi ölümünün ardındaki sırrı araştırır.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "bekliyorum",
+      "son_izleme": "",
+      "izlendi_son": 35,
+      "bolumler": [],
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/the-painter-who-draws-dungeons-360.webp"
     }
   ]
 }

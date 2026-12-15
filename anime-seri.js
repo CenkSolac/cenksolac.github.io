@@ -172,6 +172,8 @@
     (bolum ? bolum.replikler : genelReplikler).push(replik);
   }
 
+  const bekliyor = webtoon && anime.durum === "bekliyorum";
+  const beklemeMetni = ingilizce ? "Waiting for new chapters" : "Yeni bölüm bekliyorum";
   const birakti = anime.durum === "biraktim";
   const biraktiMetni = ingilizce ? "Dropped" : "Bıraktım";
   const devam = birakti ? undefined : bolumBul(anime.ilerleme) || bolumler.find(b => b.durum === "izliyorum");
@@ -258,7 +260,8 @@
       "player-hides-his-past": 150,
       "second-life-ranker": 239,
       "leviathan": 214,
-      "apex-future-martial-arts": 373
+      "apex-future-martial-arts": 373,
+      "the-painter-who-draws-dungeons": 35
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {
@@ -426,7 +429,7 @@
       const ad = el("span", "seri-sezon-secim-adi", baslik);
       const metaveri = el("span", "seri-sezon-secim-bilgi");
       const bitirdim = sezonBolumleri.every(bolum => bolum.durum === "izlendi");
-      const durum = bitirdim ? metin.finished : birakti && sezonBolumleri.some(b => b.no === izlendiSon) ? biraktiMetni : sezon === (devam || sonraki)?.sezon ? metin.watching
+      const durum = bitirdim && bekliyor && !sonraki ? beklemeMetni : bitirdim ? metin.finished : birakti && sezonBolumleri.some(b => b.no === izlendiSon) ? biraktiMetni : sezon === (devam || sonraki)?.sezon ? metin.watching
         : izlenmedi ? metin.status.izlemedim : "";
       const bolumBilgisi = !webtoon && cokSezon && !sezon.ozel
         ? metin.episode + " " + sezon.baslangic + "–" + sezon.bitis : adet + " " + metin.episodeCount;
@@ -490,7 +493,7 @@
   if (sezonluDuzen) {
     const bannerDugmesi = icerik.querySelector(".seri-devam-dugmesi");
     const bannerDurumu = icerik.querySelector(".seri-banner-ilerleme");
-    const durum = birakti ? biraktiMetni : anime.durum === "bitirdim" ? metin.finished
+    const durum = bekliyor ? (sonraki ? metin.watching : beklemeMetni) : birakti ? biraktiMetni : anime.durum === "bitirdim" ? metin.finished
       : anime.durum === "izliyorum" ? metin.watching : metin.status[anime.durum];
     const ozet = [durum];
     if (webtoon && birakti && anime.ilerleme?.bolum) {
