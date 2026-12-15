@@ -289,6 +289,27 @@
       },
       "bolumler": [],
       "replikler": []
+    },
+    {
+      "ad": "Pick Up a Grimoire, Become a Mage",
+      "alternatif_ad": "A Grimoire Changed My Fate",
+      "id": "pick-up-a-grimoire-become-a-mage",
+      "puan": 8,
+      "bolum_sayisi": 16,
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/pick-up-a-grimoire-become-a-mage",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Eski bir sahaftan bulduğu kadim bir büyü kitabı, sıradan bir üniversite öğrencisinin hayatını değiştirir. Görünmez bir vampirle yaptığı anlaşmanın ardından genç adam, gizli doğaüstü dünyanın tehlikeleri arasında büyücülüğü öğrenmek zorunda kalır.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "izliyorum",
+      "son_izleme": "",
+      "izlendi_son": 15,
+      "ilerleme": {
+        "bolum": 16
+      },
+      "bolumler": [],
+      "replikler": []
     }
   ]
 }
