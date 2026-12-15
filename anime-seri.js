@@ -172,7 +172,7 @@
     (bolum ? bolum.replikler : genelReplikler).push(replik);
   }
 
-  const birakti = !webtoon && anime.durum === "biraktim";
+  const birakti = anime.durum === "biraktim";
   const biraktiMetni = ingilizce ? "Dropped" : "Bıraktım";
   const devam = birakti ? undefined : bolumBul(anime.ilerleme) || bolumler.find(b => b.durum === "izliyorum");
   const izlenenBolumler = bolumler.filter(b => b.durum === "izlendi");
@@ -254,7 +254,8 @@
       "too-many-heroes-for-the-demon-lord": 56,
       "pick-up-a-grimoire-become-a-mage": 16,
       "doctor-s-rebirth": 219,
-      "surviving-the-apocalypse": 114
+      "surviving-the-apocalypse": 114,
+      "player-hides-his-past": 150
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {
@@ -489,6 +490,9 @@
     const durum = birakti ? biraktiMetni : anime.durum === "bitirdim" ? metin.finished
       : anime.durum === "izliyorum" ? metin.watching : metin.status[anime.durum];
     const ozet = [durum];
+    if (webtoon && birakti && anime.ilerleme?.bolum) {
+      ozet[0] = ingilizce ? "Dropped at chapter " + anime.ilerleme.bolum : anime.ilerleme.bolum + ". bölümde bıraktım";
+    }
     if (izlenen) ozet.push(izlenen + "/" + bolumler.length + " " + metin.watched);
     bannerDurumu.textContent = ozet.filter(Boolean).join(" · ");
     bannerDurumu.hidden = !bannerDurumu.textContent;

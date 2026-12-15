@@ -375,6 +375,30 @@
       "replikler": [],
       "kapak_kucuk": "/assets/kapak/surviving-the-apocalypse-360.webp",
       "banner_yerlesimi": "portre"
+    },
+    {
+      "ad": "Player Hides His Past",
+      "id": "player-hides-his-past",
+      "puan": 4,
+      "bolum_sayisi": 150,
+      "kapak": "/assets/kapak/player-hides-his-past-720.webp",
+      "banner": "/assets/kapak/player-hides-his-past-720.webp",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/player-hides-his-past",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Oyun dünyası gerçek hayatla birleşince Hoyeol, ortaokulda yarattığı iblis avcısı Grandfell’in güçlerini ve gösterişli tavırlarını devralır.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "biraktim",
+      "son_izleme": "",
+      "izlendi_son": 12,
+      "ilerleme": {
+        "bolum": 13
+      },
+      "bolumler": [],
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/player-hides-his-past-360.webp",
+      "banner_yerlesimi": "portre"
     }
   ]
 }
