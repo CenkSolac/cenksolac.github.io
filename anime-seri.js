@@ -253,7 +253,8 @@
       "44th-period-survival-class": 48,
       "too-many-heroes-for-the-demon-lord": 56,
       "pick-up-a-grimoire-become-a-mage": 16,
-      "doctor-s-rebirth": 219
+      "doctor-s-rebirth": 219,
+      "surviving-the-apocalypse": 114
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {

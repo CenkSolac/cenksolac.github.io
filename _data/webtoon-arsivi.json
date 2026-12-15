@@ -350,6 +350,31 @@
       "replikler": [],
       "kapak_kucuk": "/assets/kapak/doctor-s-rebirth-360.webp",
       "banner_yerlesimi": "portre"
+    },
+    {
+      "ad": "Surviving the Apocalypse",
+      "alternatif_ad": "Jongmar-eseo Saranamgi",
+      "id": "surviving-the-apocalypse",
+      "puan": 8,
+      "bolum_sayisi": 114,
+      "kapak": "/assets/kapak/surviving-the-apocalypse-720.webp",
+      "banner": "/assets/kapak/surviving-the-apocalypse-720.webp",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/surviving-the-apocalypse",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Babasının yıllarca bodrumda tuttuğu bir çocuk, kıyamet geldiğinde ilk kez dış dünyayla yüzleşir. Artık hayatta kalmak için babasının ona öğrettiklerine güvenmek zorundadır.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "izliyorum",
+      "son_izleme": "",
+      "izlendi_son": 110,
+      "ilerleme": {
+        "bolum": 111
+      },
+      "bolumler": [],
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/surviving-the-apocalypse-360.webp",
+      "banner_yerlesimi": "portre"
     }
   ]
 }
