@@ -251,7 +251,8 @@
       "the-greatest-estate-developer": 222,
       "pick-me-up-infinite-gacha": 228,
       "44th-period-survival-class": 48,
-      "too-many-heroes-for-the-demon-lord": 56
+      "too-many-heroes-for-the-demon-lord": 56,
+      "pick-up-a-grimoire-become-a-mage": 16
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {
