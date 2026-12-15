@@ -256,7 +256,8 @@
       "doctor-s-rebirth": 219,
       "surviving-the-apocalypse": 114,
       "player-hides-his-past": 150,
-      "second-life-ranker": 239
+      "second-life-ranker": 239,
+      "leviathan": 214
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {

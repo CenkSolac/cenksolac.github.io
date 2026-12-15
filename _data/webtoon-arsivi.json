@@ -423,6 +423,27 @@
       "replikler": [],
       "kapak_kucuk": "/assets/kapak/second-life-ranker-360.webp",
       "banner_yerlesimi": "portre"
+    },
+    {
+      "ad": "Leviathan",
+      "id": "leviathan",
+      "alternatif_ad": "Deep Water · Simhaesu",
+      "puan": 10,
+      "bolum_sayisi": 214,
+      "kapak": "/assets/kapak/leviathan-720.webp",
+      "banner": "/assets/kapak/leviathan-720.webp",
+      "banner_yerlesimi": "portre",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/leviathan",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Kıtaları deniz yutunca Bota ve ailesinin evi küçük bir tekne olur. Geçimlerini sağlamak için daldıkları su altı harabelerinde dev deniz canlıları pusudadır.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "",
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/leviathan-360.webp"
     }
   ]
 }
