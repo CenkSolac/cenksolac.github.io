@@ -330,7 +330,7 @@
       "ad": "Doctor's Rebirth",
       "alternatif_ad": "Doctor, Live Again · Doktorun Yeniden Doğuşu",
       "id": "doctor-s-rebirth",
-      "puan": 8.5,
+      "puan": 7,
       "bolum_sayisi": 219,
       "kapak": "/assets/kapak/doctor-s-rebirth-720.webp",
       "banner": "/assets/kapak/doctor-s-rebirth-720.webp",
@@ -342,9 +342,9 @@
       "favorim": false,
       "durum": "izliyorum",
       "son_izleme": "",
-      "izlendi_son": 82,
+      "izlendi_son": 117,
       "ilerleme": {
-        "bolum": 83
+        "bolum": 118
       },
       "bolumler": [],
       "replikler": [],
