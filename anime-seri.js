@@ -255,7 +255,8 @@
       "pick-up-a-grimoire-become-a-mage": 16,
       "doctor-s-rebirth": 219,
       "surviving-the-apocalypse": 114,
-      "player-hides-his-past": 150
+      "player-hides-his-past": 150,
+      "second-life-ranker": 239
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {

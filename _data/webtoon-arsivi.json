@@ -399,6 +399,30 @@
       "replikler": [],
       "kapak_kucuk": "/assets/kapak/player-hides-his-past-360.webp",
       "banner_yerlesimi": "portre"
+    },
+    {
+      "ad": "Second Life Ranker",
+      "id": "second-life-ranker",
+      "puan": 6,
+      "bolum_sayisi": 239,
+      "kapak": "/assets/kapak/second-life-ranker-720.webp",
+      "banner": "/assets/kapak/second-life-ranker-720.webp",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/second-life-ranker",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Yeon-woo, kaybolan ikiz kardeşinin cep saatinde bir günlük bulur. Kardeşine ihanet edenlerin izini sürmek için Obelisk Kulesi’ne girer.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "biraktim",
+      "son_izleme": "",
+      "izlendi_son": 103,
+      "ilerleme": {
+        "bolum": 104
+      },
+      "bolumler": [],
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/second-life-ranker-360.webp",
+      "banner_yerlesimi": "portre"
     }
   ]
 }
