@@ -269,6 +269,9 @@
     if (id === "barbarin-fantezi-dunyasi") {
       ekle("Gölge Bahçesi", "https://golgebahcesi.com/manga/barbarin-fantezi-dunyasi/bolum/chapter-" + no, true);
     }
+    if (id === "finding-dae-ri-kim" && no === 1) {
+      ekle("Lavinia Fansub", "https://laviniafansub.my/manga/finding-dae-ri-kim/1-bolum/", true);
+    }
     const resmi = httpsAdresi(anime.okuma_adresi);
     if (resmi) ekle(ingilizce ? "Official" : "Resmî", resmi.href);
     return kutu;
