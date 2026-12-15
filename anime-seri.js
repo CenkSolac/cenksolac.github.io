@@ -281,9 +281,11 @@
       "the-painter-who-draws-dungeons": 35
 };
     const id = anime.id;
-    if (Object.hasOwn(okuSon, id)) {
-      const dogrudan = no <= okuSon[id];
-      ekle("OkuToon", "https://okutoon.net/" + id + (dogrudan ? "/bolum-" + no : ""), dogrudan);
+    const adresOku = httpsAdresi(anime.okuma_adresi);
+    const okuSlug = adresOku && /^(www\.)?okutoon\.net$/.test(adresOku.hostname) && /^\/([a-z0-9-]+)\/?$/.exec(adresOku.pathname)?.[1];
+    if (okuSlug || Object.hasOwn(okuSon, id)) {
+      const dogrudan = no <= (okuSlug ? Number(anime.bolum_sayisi) : okuSon[id]);
+      ekle("OkuToon", "https://okutoon.net/" + (okuSlug || id) + (dogrudan ? "/bolum-" + no : ""), dogrudan);
     }
     if (id === "the-forgotten-field") ekle("Hayalistic", "https://www.hayalistic.online/series/terk-edilmis-topraklar");
     if (id === "the-greatest-estate-developer" && no <= 222) {
@@ -302,7 +304,7 @@
       ekle("Lavinia Fansub", "https://laviniafansub.my/manga/finding-dae-ri-kim/1-bolum/", true);
     }
     const resmi = httpsAdresi(anime.okuma_adresi);
-    if (resmi) ekle(ingilizce ? "Official" : "Resmî", resmi.href);
+    if (resmi && !okuSlug) ekle(ingilizce ? "Official" : "Resmî", resmi.href);
     return kutu;
   }
 
