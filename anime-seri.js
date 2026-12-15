@@ -264,6 +264,9 @@
       if (no <= 65) ekle("Gölge Bahçesi", "https://golgebahcesi.com/manga/kotulerin-efendisi/bolum/chapter-" + no, true);
     }
     if (id === "pick-me-up-infinite-gacha") ekle("Gölge Bahçesi", "https://golgebahcesi.com/manga/gel-beni-al");
+    if (id === "barbarin-fantezi-dunyasi") {
+      ekle("Gölge Bahçesi", "https://golgebahcesi.com/manga/barbarin-fantezi-dunyasi/bolum/chapter-" + no, true);
+    }
     const resmi = httpsAdresi(anime.okuma_adresi);
     if (resmi) ekle(ingilizce ? "Official" : "Resmî", resmi.href);
     return kutu;

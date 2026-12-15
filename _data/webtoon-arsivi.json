@@ -127,6 +127,24 @@
       "bolumler": [],
       "replikler": [],
       "banner_yerlesimi": "sigdir"
+    },
+    {
+      "ad": "Barbarın Fantezi Dünyası",
+      "id": "barbarin-fantezi-dunyasi",
+      "puan": 7,
+      "bolum_sayisi": 77,
+      "kapak": "https://c3.skycdn.online/golge/series-thumbnail/1790829741_0e102b7da6073e224c3359d329b1048d.webp?q=85&w=1024",
+      "banner": "https://c3.skycdn.online/golge/series-thumbnail/1790829741_0e102b7da6073e224c3359d329b1048d.webp?q=85&w=1024",
+      "banner_yerlesimi": "portre",
+      "banner_odagi": "ust",
+      "kisa_aciklama": "Hayalini kurduğu fantastik dünyada bir barbar olarak uyanan genç, paralı asker olmak için yola çıkar.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "izliyorum",
+      "izlendi_son": 58,
+      "son_izleme": "",
+      "bolumler": [],
+      "replikler": []
     }
   ]
 }
