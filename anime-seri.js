@@ -185,9 +185,13 @@
     (bolum ? bolum.replikler : genelReplikler).push(replik);
   }
 
-  const bekliyor = webtoon && anime.durum === "bekliyorum";
-  const beklemeMetni = ingilizce ? "Waiting for new chapters" : "Yeni bölüm bekliyorum";
+  const sezonBekliyor = anime.durum === "sezon_bekliyorum";
+  const bekliyor = sezonBekliyor || anime.durum === "bekliyorum";
+  const beklemeMetni = sezonBekliyor
+    ? (ingilizce ? "Waiting for a new season" : "Yeni sezon bekliyorum")
+    : (ingilizce ? (webtoon ? "Waiting for new chapters" : "Waiting for new episodes") : "Yeni bölüm bekliyorum");
   const birakti = anime.durum === "biraktim";
+  const birakilan = birakti && !webtoon ? bolumBul(anime.ilerleme) : undefined;
   const biraktiMetni = ingilizce ? "Dropped" : "Bıraktım";
   const devam = birakti ? undefined : bolumBul(anime.ilerleme) || bolumler.find(b => b.durum === "izliyorum");
   const izlenenBolumler = bolumler.filter(b => b.durum === "izlendi");
@@ -319,7 +323,8 @@
     } else {
       baslik.append(el("strong", null, bolumEtiketi(bolum)));
     }
-    const durum = sezonluDuzen && bolum === devam ? metin.current
+    const durum = bolum === birakilan ? biraktiMetni
+      : sezonluDuzen && bolum === devam ? metin.current
       : sezonluDuzen && bolum === sonraki ? metin.next : metin.status[bolum.durum];
     if (durum) baslik.append(el("span", "seri-bolum-durum " + bolum.durum, durum));
     if (!sezonluDuzen && Number.isFinite(bolumPuani) && bolumPuani >= 0 && bolumPuani <= 10) {
@@ -397,7 +402,7 @@
   }
   const sezonKutusu = icerik.querySelector("#seri-sezonlar");
   sezonKutusu.setAttribute("data-dil-yok", "");
-  const secili = devam || sonraki;
+  const secili = devam || sonraki || birakilan || (!webtoon && (bekliyor || birakti) && bolumler[izlendiSon - 1]);
   const sezonGorunumleri = new Map();
   const cokSezon = sezonlar.length > 6;
   const secici = el("div", cokSezon ? "seri-sezon-secici seri-sezon-secici-coklu" : "seri-sezon-secici");
@@ -442,7 +447,12 @@
       const ad = el("span", "seri-sezon-secim-adi", baslik);
       const metaveri = el("span", "seri-sezon-secim-bilgi");
       const bitirdim = sezonBolumleri.every(bolum => bolum.durum === "izlendi");
-      const durum = bitirdim && bekliyor && !sonraki ? beklemeMetni : bitirdim ? metin.finished : birakti && sezonBolumleri.some(b => b.no === izlendiSon) ? biraktiMetni : sezon === (devam || sonraki)?.sezon ? metin.watching
+      const sonSezon = sezon === sezonlar.at(-1);
+      const birakilanSezon = birakilan?.sezon || bolumler[izlendiSon - 1]?.sezon;
+      const durum = bitirdim && bekliyor && !sonraki && sonSezon ? beklemeMetni
+        : bitirdim ? metin.finished
+        : birakti && sezon === birakilanSezon ? biraktiMetni
+        : sezon === (devam || sonraki)?.sezon ? metin.watching
         : izlenmedi ? metin.status.izlemedim : "";
       const bolumBilgisi = !webtoon && cokSezon && !sezon.ozel
         ? metin.episode + " " + sezon.baslangic + "–" + sezon.bitis : adet + " " + metin.episodeCount;
@@ -509,6 +519,11 @@
     const durum = bekliyor ? (sonraki ? metin.watching : beklemeMetni) : birakti ? biraktiMetni : anime.durum === "bitirdim" ? metin.finished
       : anime.durum === "izliyorum" ? metin.watching : metin.status[anime.durum];
     const ozet = [durum];
+    if (birakilan) {
+      const s = birakilan.sezon.numara;
+      const b = birakilan.yerel;
+      ozet[0] = ingilizce ? "Dropped at S" + s + " E" + b : s + ". sezon " + b + ". bölümde bıraktım";
+    }
     if (webtoon && birakti && anime.ilerleme?.bolum) {
       ozet[0] = ingilizce ? "Dropped at chapter " + anime.ilerleme.bolum : anime.ilerleme.bolum + ". bölümde bıraktım";
     }
@@ -530,7 +545,7 @@
       });
     }
   }
-  if (gosterilecek || sonOkunan || zaman || anime.ilerleme?.sezon) {
+  if (gosterilecek || sonOkunan || (!birakti && (zaman || anime.ilerleme?.sezon))) {
     const panel = icerik.querySelector("#seri-ilerleme");
     panel.hidden = false;
     if (sonraki) panel.querySelector("h3").textContent = metin.next;

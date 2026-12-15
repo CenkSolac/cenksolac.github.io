@@ -57,9 +57,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 40,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bekliyorum",
       "puan": 10,
       "ilerleme": null,
       "son_izleme": "",
@@ -821,9 +821,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 61,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bekliyorum",
       "puan": 10,
       "ilerleme": null,
       "son_izleme": "",
@@ -875,9 +875,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 25,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bitirdim",
       "puan": 9,
       "ilerleme": null,
       "son_izleme": "",
@@ -945,9 +945,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 220,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bitirdim",
       "puan": 6,
       "ilerleme": null,
       "son_izleme": "",
@@ -1562,9 +1562,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 26,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bitirdim",
       "puan": 9,
       "ilerleme": null,
       "son_izleme": "",
@@ -1607,9 +1607,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 25,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "sezon_bekliyorum",
       "puan": 9,
       "ilerleme": null,
       "son_izleme": "",
@@ -1957,11 +1957,14 @@
           "ozel": true
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 7,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "biraktim",
       "puan": 7,
-      "ilerleme": null,
+      "ilerleme": {
+        "sezon": 1,
+        "bolum": 8
+      },
       "son_izleme": "",
       "bolumler": [],
       "replikler": [],
@@ -2008,11 +2011,14 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 46,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "biraktim",
       "puan": null,
-      "ilerleme": null,
+      "ilerleme": {
+        "sezon": 3,
+        "bolum": 7
+      },
       "son_izleme": "",
       "bolumler": [],
       "replikler": [],
@@ -2049,7 +2055,7 @@
       ],
       "izlendi_son": 165,
       "durum_araliklari": [],
-      "durum": "izliyorum",
+      "durum": "biraktim",
       "puan": 9.5,
       "ilerleme": null,
       "son_izleme": "",
@@ -2366,9 +2372,9 @@
           "ozel": false
         }
       ],
-      "izlendi_son": null,
+      "izlendi_son": 24,
       "durum_araliklari": [],
-      "durum": "",
+      "durum": "bitirdim",
       "puan": 8,
       "ilerleme": null,
       "son_izleme": "",
@@ -2960,7 +2966,7 @@
         }
       ],
       "izlendi_son": 44,
-      "durum": "izliyorum",
+      "durum": "biraktim",
       "ilerleme": null,
       "son_izleme": "",
       "durum_araliklari": [],
