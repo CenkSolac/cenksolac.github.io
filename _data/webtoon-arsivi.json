@@ -265,6 +265,30 @@
       },
       "bolumler": [],
       "replikler": []
+    },
+    {
+      "ad": "Too Many Heroes for the Demon Lord",
+      "alternatif_ad": "The Demon King Overrun by Heroes",
+      "id": "too-many-heroes-for-the-demon-lord",
+      "puan": 8,
+      "bolum_sayisi": 56,
+      "kapak": "https://swebtoon-phinf.pstatic.net/20260325_103/1774388999452XvWcb_JPEG/8Thumb_Square_9702.jpg?type=crop540_540",
+      "banner": "https://swebtoon-phinf.pstatic.net/20260325_103/1774388999452XvWcb_JPEG/8Thumb_Square_9702.jpg?type=crop540_540",
+      "banner_yerlesimi": "portre",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://www.webtoons.com/en/action/too-many-heroes-for-the-demon-lord/list?title_no=9702",
+      "okuma_dili": "İngilizce",
+      "kisa_aciklama": "Yeniden doğan Şeytan Kral, dünyayı ele geçirmek yerine kendi kurallarını uygulamaya karar verir; ancak karşısına çıkan kahramanların sayısı işleri kontrolden çıkarır.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "izliyorum",
+      "son_izleme": "",
+      "izlendi_son": 47,
+      "ilerleme": {
+        "bolum": 48
+      },
+      "bolumler": [],
+      "replikler": []
     }
   ]
 }
