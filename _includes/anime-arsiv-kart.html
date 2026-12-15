@@ -11,7 +11,8 @@
 {% endif %}
     <article class="anime-kart" data-durum="{{ anime.durum | escape }}" data-puan="{{ anime.puan | escape }}" data-son-izleme="{{ tarih | escape }}">
       <a href="{{ seri_adres | strip | escape }}" aria-labelledby="{{ kart_kumesi }}-ad-{{ sira }}">
-        {% if kapak != '' %}<img class="anime-kapak" src="{{ kapak | strip }}" width="300" height="450" loading="lazy" decoding="async" alt="">{% endif %}
+        {% assign kart_kapak = anime.kapak_kucuk | default: kapak | default: '/assets/kapak/yedek.svg' %}
+        <img class="anime-kapak" src="{{ kart_kapak | strip }}" data-kapak="{{ kapak | strip }}" width="300" height="450" loading="{% if kart_kumesi != 'favori' and sira <= 6 %}eager{% else %}lazy{% endif %}" decoding="async" alt="">
         <div class="anime-kimlik">
           <{{ baslik_etiketi }} id="{{ kart_kumesi }}-ad-{{ sira }}" data-dil-yok>{{ anime.ad | escape }}</{{ baslik_etiketi }}>
           <div class="anime-etiketler">

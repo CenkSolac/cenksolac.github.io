@@ -5,7 +5,7 @@
       "id": "cyberpunk-chivalry",
       "puan": 10,
       "bolum_sayisi": 14,
-      "kapak": "https://otl.moe/media/cyberpunk-chivalry/cover-8d0bba37.webp",
+      "kapak": "/assets/kapak/cyberpunk-chivalry-720.webp",
       "banner": "https://cdn.pixabay.com/video/2025/03/26/267761_tiny.jpg",
       "banner_odagi": "orta",
       "okuma_adresi": "https://comic.naver.com/webtoon/list?tab=fri&titleId=855498",
@@ -23,15 +23,16 @@
       "izlendi_son": 13,
       "ilerleme": {
         "bolum": 14
-      }
+      },
+      "kapak_kucuk": "/assets/kapak/cyberpunk-chivalry-360.webp"
     },
     {
       "ad": "Space Marines Now Have a Status Window",
       "id": "space-marines-now-have-a-status-window",
       "puan": 6.5,
       "bolum_sayisi": 22,
-      "kapak": "https://shared-comic.pstatic.net/thumb/webtoon/854613/thumbnail/thumbnail_IMAG21_8ea70bcb-6cd1-49b4-940c-59c857296ca6.jpg",
-      "banner": "https://shared-comic.pstatic.net/thumb/webtoon/854613/thumbnail/thumbnail_IMAG21_8ea70bcb-6cd1-49b4-940c-59c857296ca6.jpg",
+      "kapak": "/assets/kapak/space-marines-now-have-a-status-window-720.webp",
+      "banner": "/assets/kapak/space-marines-now-have-a-status-window-720.webp",
       "banner_odagi": "ust",
       "okuma_adresi": "https://m.comic.naver.com/webtoon/list?titleId=854613",
       "okuma_dili": "Korece",
@@ -43,15 +44,16 @@
       "son_izleme": "",
       "bolumler": [],
       "replikler": [],
-      "banner_yerlesimi": "portre"
+      "banner_yerlesimi": "portre",
+      "kapak_kucuk": "/assets/kapak/space-marines-now-have-a-status-window-360.webp"
     },
     {
       "ad": "The Forgotten Field",
       "id": "the-forgotten-field",
       "puan": 10,
       "bolum_sayisi": 44,
-      "kapak": "https://valirscans.org/uploads/series/2026/05/cover-2342113421427a7a10a651745e155d05.webp",
-      "banner": "https://valirscans.org/uploads/series/2026/05/cover-2342113421427a7a10a651745e155d05.webp",
+      "kapak": "/assets/kapak/the-forgotten-field-720.webp",
+      "banner": "/assets/kapak/the-forgotten-field-720.webp",
       "banner_odagi": "orta",
       "okuma_adresi": "https://page.kakao.com/content/69141031",
       "okuma_dili": "Korece",
@@ -67,15 +69,16 @@
       "izlendi_son": 23,
       "ilerleme": {
         "bolum": 24
-      }
+      },
+      "kapak_kucuk": "/assets/kapak/the-forgotten-field-360.webp"
     },
     {
       "ad": "I Became the Patron of Villains",
       "id": "i-became-the-patron-of-villains",
       "puan": 7,
       "bolum_sayisi": 51,
-      "kapak": "https://en-thunderscans.com/wp-content/uploads/2025/10/2025-10-23-04-25-24-1761236724026.webp",
-      "banner": "https://en-thunderscans.com/wp-content/uploads/2025/10/2025-10-23-04-25-24-1761236724026.webp",
+      "kapak": "/assets/kapak/i-became-the-patron-of-villains-720.webp",
+      "banner": "/assets/kapak/i-became-the-patron-of-villains-720.webp",
       "banner_odagi": "ust",
       "okuma_adresi": "https://www.webtoons.com/en/fantasy/the-patron-of-villains/list?title_no=9321",
       "okuma_dili": "İngilizce",
@@ -86,14 +89,16 @@
       "durum": "",
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/i-became-the-patron-of-villains-360.webp",
+      "banner_yerlesimi": "portre"
     },
     {
       "ad": "The Greatest Estate Developer",
       "id": "the-greatest-estate-developer",
       "puan": 10,
       "bolum_sayisi": 222,
-      "kapak": "https://cdn.shopify.com/s/files/1/0760/8392/1224/files/The_Greatest_Estate_Developer_01_Front.jpg?v=1760624208",
+      "kapak": "/assets/kapak/the-greatest-estate-developer-720.webp",
       "banner": "https://www.manga-passion.de/_next/image?q=90&url=https%3A%2F%2Fmedia.manga-passion.de%2Fnews%2Fheader%2F2025%2F0624%2F2145%2Faf8ad914342aaf4802608cfe95aefda7.jpg&w=1920",
       "banner_odagi": "orta",
       "okuma_adresi": "https://www.webtoons.com/en/fantasy/the-greatest-estate-developer/list?title_no=3596",
@@ -106,14 +111,15 @@
       "son_izleme": "",
       "bolumler": [],
       "replikler": [],
-      "izlendi_son": 222
+      "izlendi_son": 222,
+      "kapak_kucuk": "/assets/kapak/the-greatest-estate-developer-360.webp"
     },
     {
       "ad": "Pick Me Up, Infinite Gacha",
       "id": "pick-me-up-infinite-gacha",
       "puan": 9,
       "bolum_sayisi": 194,
-      "kapak": "https://bessatsu.com/gallery/cover/bx159441-9W8201jAT9Yv.jpg",
+      "kapak": "/assets/kapak/pick-me-up-infinite-gacha-720.webp",
       "banner": "https://us-a.tapas.io/sa/5a/add1ebb7-87bb-4bdf-aad5-ad3addbadb48.jpg",
       "banner_odagi": "orta",
       "okuma_adresi": "https://tapas.io/series/pick-me-up",
@@ -126,7 +132,8 @@
       "son_izleme": "",
       "bolumler": [],
       "replikler": [],
-      "banner_yerlesimi": "sigdir"
+      "banner_yerlesimi": "sigdir",
+      "kapak_kucuk": "/assets/kapak/pick-me-up-infinite-gacha-360.webp"
     },
     {
       "ad": "Barbarın Fantezi Dünyası",
@@ -134,7 +141,7 @@
       "id": "barbarin-fantezi-dunyasi",
       "puan": 7,
       "bolum_sayisi": 77,
-      "kapak": "https://c3.skycdn.online/golge/series-thumbnail/1790829741_0e102b7da6073e224c3359d329b1048d.webp?q=85&w=1024",
+      "kapak": "/assets/kapak/barbarin-fantezi-dunyasi-720.webp",
       "banner": "/images/webtoon/barbarin-fantezi-dunyasi/27.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Hayalini kurduğu fantastik dünyada bir barbar olarak uyanan genç, paralı asker olmak için yola çıkar.",
@@ -222,7 +229,8 @@
           "ad": "Kapıdaki ziyaretçi",
           "gorsel": "/images/webtoon/barbarin-fantezi-dunyasi/39.jpg"
         }
-      ]
+      ],
+      "kapak_kucuk": "/assets/kapak/barbarin-fantezi-dunyasi-360.webp"
     },
     {
       "ad": "Finding Dae Ri Kim",
@@ -230,8 +238,8 @@
       "alternatif_ad": "Finding Assistant Manager Kim",
       "puan": 8,
       "bolum_sayisi": 1,
-      "kapak": "https://laviniafansub.my/wp-content/uploads/2024/01/89332_c8ac086bc87299930c9f23d63de770be-07.01.2024-20_44_06_20240624_230332_0000-193x278.jpg",
-      "banner": "https://laviniafansub.my/wp-content/uploads/2024/01/89332_c8ac086bc87299930c9f23d63de770be-07.01.2024-20_44_06_20240624_230332_0000-193x278.jpg",
+      "kapak": "/assets/kapak/finding-dae-ri-kim-720.webp",
+      "banner": "/assets/kapak/finding-dae-ri-kim-720.webp",
       "banner_yerlesimi": "portre",
       "banner_odagi": "orta",
       "kisa_aciklama": "Yılbaşı yaklaşırken ofiste filizlenen bir aşkı anlatan tek bölümlük bir hikâye.",
@@ -240,7 +248,8 @@
       "durum": "",
       "son_izleme": "",
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/finding-dae-ri-kim-360.webp"
     },
     {
       "ad": "44th Period: Survival Class",
@@ -248,8 +257,8 @@
       "alternatif_ad": "Survival Class 44",
       "puan": 6,
       "bolum_sayisi": 49,
-      "kapak": "/assets/webtoon/44th-period-survival-class-cover.webp",
-      "banner": "/assets/webtoon/44th-period-survival-class-cover.webp",
+      "kapak": "/assets/kapak/44th-period-survival-class-720.webp",
+      "banner": "/assets/kapak/44th-period-survival-class-720.webp",
       "banner_yerlesimi": "portre",
       "banner_odagi": "orta",
       "okuma_adresi": "https://www.webtoons.com/en/horror/44th-period-survival-class/list?title_no=8013",
@@ -264,7 +273,8 @@
         "bolum": 19
       },
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/44th-period-survival-class-360.webp"
     },
     {
       "ad": "Too Many Heroes for the Demon Lord",
@@ -272,8 +282,8 @@
       "id": "too-many-heroes-for-the-demon-lord",
       "puan": 8,
       "bolum_sayisi": 56,
-      "kapak": "https://swebtoon-phinf.pstatic.net/20260325_103/1774388999452XvWcb_JPEG/8Thumb_Square_9702.jpg?type=crop540_540",
-      "banner": "https://swebtoon-phinf.pstatic.net/20260325_103/1774388999452XvWcb_JPEG/8Thumb_Square_9702.jpg?type=crop540_540",
+      "kapak": "/assets/kapak/too-many-heroes-for-the-demon-lord-720.webp",
+      "banner": "/assets/kapak/too-many-heroes-for-the-demon-lord-720.webp",
       "banner_yerlesimi": "portre",
       "banner_odagi": "orta",
       "okuma_adresi": "https://www.webtoons.com/en/action/too-many-heroes-for-the-demon-lord/list?title_no=9702",
@@ -288,7 +298,8 @@
         "bolum": 48
       },
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/too-many-heroes-for-the-demon-lord-360.webp"
     },
     {
       "ad": "Pick Up a Grimoire, Become a Mage",
@@ -309,7 +320,11 @@
         "bolum": 16
       },
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/pick-up-a-grimoire-become-a-mage-360.webp",
+      "kapak": "/assets/kapak/pick-up-a-grimoire-become-a-mage-720.webp",
+      "banner": "/assets/kapak/pick-up-a-grimoire-become-a-mage-720.webp",
+      "banner_yerlesimi": "portre"
     },
     {
       "ad": "Doctor's Rebirth",
@@ -317,8 +332,8 @@
       "id": "doctor-s-rebirth",
       "puan": 8.5,
       "bolum_sayisi": 219,
-      "kapak": "",
-      "banner": "",
+      "kapak": "/assets/kapak/doctor-s-rebirth-720.webp",
+      "banner": "/assets/kapak/doctor-s-rebirth-720.webp",
       "banner_odagi": "orta",
       "okuma_adresi": "https://okutoon.net/doctor-s-rebirth",
       "okuma_dili": "Türkçe",
@@ -332,7 +347,9 @@
         "bolum": 83
       },
       "bolumler": [],
-      "replikler": []
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/doctor-s-rebirth-360.webp",
+      "banner_yerlesimi": "portre"
     }
   ]
 }

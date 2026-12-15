@@ -3,7 +3,7 @@
     {
       "ad": "Da Wang Rao Ming",
       "id": "da-wang-rao-ming",
-      "kapak": "/arsiv-gorselleri/anime/da-wang-rao-ming/kapak.webp",
+      "kapak": "/assets/kapak/da-wang-rao-ming-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/gJajZzDG2JZS1zQOWw9coGT9JgC.jpg",
       "banner_odagi": "ust",
       "kisa_aciklama": "Lü Shu, insanların olumsuz duygularını güce dönüştürebildiğini keşfeder. Lü Xiaoyu’yla birlikte ruhsal enerjinin yeniden uyandığı bir dünyada yolunu bulmaya çalışır.",
@@ -72,12 +72,13 @@
       "vitrin_hareket_kaynagi": "https://tenor.com/view/spare-me-great-lord-spare-me-great-lord-anime-opening2-spare-me-great-lord-anime-gif-24583528",
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/9938/da-wang-rao-ming"
+      "animecix_adresi": "https://animecix.tv/titles/9938/da-wang-rao-ming",
+      "kapak_kucuk": "/assets/kapak/da-wang-rao-ming-360.webp"
     },
     {
       "ad": "Code Geass: Lelouch of the Rebellion",
       "id": "code-geass",
-      "kapak": "https://image.tmdb.org/t/p/w500/2cBDhzbP7KOLbWtTzxS4WIDLh70.jpg",
+      "kapak": "/assets/kapak/code-geass-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/Y-ZVmd9jnrcux61GOcIi8A/1200x675.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Lelouch’un gizemli bir güçle başlayan başkaldırısı.",
@@ -121,12 +122,13 @@
       "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4",
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7257/code-geass-hangyaku-no-lelouch"
+      "animecix_adresi": "https://animecix.tv/titles/7257/code-geass-hangyaku-no-lelouch",
+      "kapak_kucuk": "/assets/kapak/code-geass-360.webp"
     },
     {
       "ad": "Attack on Titan",
       "id": "attack-on-titan",
-      "kapak": "https://www.empireposter.de/media/image/product/194251/lg/attack-on-titan-poster-key-art.png",
+      "kapak": "/assets/kapak/attack-on-titan-720.webp",
       "banner": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Duvarların ardında başlayan bir hayatta kalma hikâyesi.",
@@ -728,12 +730,13 @@
       "bolum_kartlari": true,
       "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/attack-on-titan-360.webp"
     },
     {
       "ad": "No Game No Life",
       "id": "no-game-no-life",
-      "kapak": "https://image.tmdb.org/t/p/w500/7l8nKzWZrhlGAWUubbw4UJaRlLH.jpg",
+      "kapak": "/assets/kapak/no-game-no-life-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/jHYOKDdRbq1EjmV6m86waw/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "Sora ve Shiro, her anlaşmazlığın oyunla çözüldüğü bir dünyaya gider.",
@@ -774,12 +777,13 @@
       "vitrin_hareket_kaynagi": "https://tenor.com/view/ngnl-no-game-no-life-shiro-sora-anime-gif-17083390",
       "favorim": true,
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/no-game-no-life-360.webp"
     },
     {
       "ad": "Mushoku Tensei: Jobless Reincarnation",
       "id": "mushoku-tensei",
-      "kapak": "https://image.tmdb.org/t/p/original/z4rvmhoqQiGMnwuBHY1QcH3OqUo.jpg",
+      "kapak": "/assets/kapak/mushoku-tensei-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/WqemSmdoajUIgFRxcUJrww/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "Rudeus, büyüyle dolu bir dünyada hayatına yeniden başlar.",
@@ -833,12 +837,13 @@
       "favorim": true,
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7350/mushoku-tensei-jobless-reincarnation"
+      "animecix_adresi": "https://animecix.tv/titles/7350/mushoku-tensei-jobless-reincarnation",
+      "kapak_kucuk": "/assets/kapak/mushoku-tensei-360.webp"
     },
     {
       "ad": "Solo Leveling",
       "id": "solo-leveling",
-      "kapak": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/4PZRUEG7GFDZNJNWHF73ZDORTI.png",
+      "kapak": "/assets/kapak/solo-leveling-720.webp",
       "banner": "https://m.media-amazon.com/images/S/pv-target-images/867bffab6d19057576e4cbd402c2829b1178b127f6e73b2c3c2c967aefa473f0.png",
       "banner_odagi": "",
       "kisa_aciklama": "Sung Jinwoo, tek başına güçlenebildiği bir sistemle karşılaşır.",
@@ -884,12 +889,13 @@
       "replikler": [],
       "vitrin_hareket_kaynagi": "https://giphy.com/gifs/solo-leveling-sololeveling-sungjinwoo-oslvSrWto7YdaJ8seR",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/solo-leveling-360.webp"
     },
     {
       "ad": "Naruto",
       "id": "naruto",
-      "kapak": "https://m.media-amazon.com/images/M/MV5BZmQ5NGFiNWEtMmMyMC00MDdiLTg4YjktOGY5Yzc2MDUxMTE1XkEyXkFqcGdeQXVyNTA4NzY1MzY%40._V1_FMjpg_UX1000_.jpg",
+      "kapak": "/assets/kapak/naruto-720.webp",
       "banner": "https://m.media-amazon.com/images/M/MV5BZWZhODUxYmItYzcxYS00ZWJlLTg3YzUtMjM5MWI2NzZhNThmXkEyXkFqcGc%40._V1_.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
@@ -952,12 +958,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/naruto-360.webp"
     },
     {
       "ad": "Naruto: Shippuden",
       "id": "naruto-shippuden",
-      "kapak": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p7842736_b_v8_ab.jpg",
+      "kapak": "/assets/kapak/naruto-shippuden-720.webp",
       "banner": "https://m.media-amazon.com/images/M/MV5BYTdiYzdlYWQtMzliNy00NzE4LTk3NjQtMDllMmI3ZTk3MWQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "Naruto, uzun bir eğitimin ardından Gizli Yaprak Köyü’ne döner.",
@@ -1123,12 +1130,13 @@
       "replikler": [],
       "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/naruto-shippuden-360.webp"
     },
     {
       "ad": "Tokyo Ghoul",
       "id": "tokyo-ghoul",
-      "kapak": "https://images.justwatch.com/poster/102012613/s718/tokyo-ghoul-2014.jpg",
+      "kapak": "/assets/kapak/tokyo-ghoul-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/xRNfpg7hGWC72FhEc6vkmc8N6Rw.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Ken Kaneki’nin hayatı, Tokyo’nun gizli dünyasıyla karşılaştığında değişir.",
@@ -1180,12 +1188,13 @@
       "replikler": [],
       "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-tokyo-ghoul-kaneki-4EEV2sRFfQiPfoITqA",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/tokyo-ghoul-360.webp"
     },
     {
       "ad": "Sword Art Online",
       "id": "sword-art-online",
-      "kapak": "https://image.tmdb.org/t/p/w500/xMybvQFv4XOwqRTgkmvIrclPhD4.jpg",
+      "kapak": "/assets/kapak/sword-art-online-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/SW_2-cU_nAO3pj-hc1WXyA/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
@@ -1237,12 +1246,13 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/60/sword-art-online"
+      "animecix_adresi": "https://animecix.tv/titles/60/sword-art-online",
+      "kapak_kucuk": "/assets/kapak/sword-art-online-360.webp"
     },
     {
       "ad": "That Time I Got Reincarnated as a Slime",
       "id": "tensei-slime",
-      "kapak": "https://prcdn.freetls.fastly.net/release_image/1719/5521/1719-5521-c75d3e40d4326de660ef198148663253-1464x2073.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "kapak": "/assets/kapak/tensei-slime-720.webp",
       "banner": "https://static.deltiasgaming.com/2025/01/That-time-I-got-Reincarnated-as-a-Slime.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
@@ -1305,12 +1315,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/tensei-slime-360.webp"
     },
     {
       "ad": "Re:ZERO -Starting Life in Another World-",
       "id": "re-zero",
-      "kapak": "https://image.tmdb.org/t/p/w500/aRwmcX36r1ZpR5Xq5mmFcpUDQ8J.jpg",
+      "kapak": "/assets/kapak/re-zero-720.webp",
       "banner": "https://image.tmdb.org/t/p/w1280/9yrr6ubLv7uaOeHv890mVe1HNGn.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "Subaru, kendini başka bir dünyada ve tekrarlanan bir yolculuğun içinde bulur.",
@@ -1370,12 +1381,13 @@
       "favorim": true,
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7325/rezero-kara-hajimeru-isekai-seikatsu"
+      "animecix_adresi": "https://animecix.tv/titles/7325/rezero-kara-hajimeru-isekai-seikatsu",
+      "kapak_kucuk": "/assets/kapak/re-zero-360.webp"
     },
     {
       "ad": "Akame ga Kill!",
       "id": "akame-ga-kill",
-      "kapak": "https://user-assets.unbounce.com/6ba6383f-f04f-4308-a404-a233e12be903/b6f82444-c32d-49d0-bde9-7cc4ea01210f/akamegakill-1040x1560.original.jpg",
+      "kapak": "/assets/kapak/akame-ga-kill-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/jWt2HV6xgIFHtx3UwCvFaQ/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
@@ -1414,12 +1426,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/akame-ga-kill-360.webp"
     },
     {
       "ad": "Arifureta: From Commonplace to World's Strongest",
       "id": "arifureta",
-      "kapak": "https://image.tmdb.org/t/p/w500/3Te6pYJNdh4YyWY1G7ANxNHpedi.jpg",
+      "kapak": "/assets/kapak/arifureta-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/tVsGxvrCJmUq2WeuG56pTA/1200x675.jpg",
       "banner_odagi": "",
       "kisa_aciklama": "",
@@ -1470,12 +1483,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/arifureta-360.webp"
     },
     {
       "ad": "Cyberpunk: Edgerunners",
       "id": "cyberpunk-edgerunners",
-      "kapak": "https://images.ctfassets.net/4cd45et68cgf/3LfPVphxVrIvcBhiEUIGHm/3e63ab3145c0eda39d75c0861f5268e3/JA_CyberpunkE_S1_Main_Vertical_27x40_RGB_PRE.jpg",
+      "kapak": "/assets/kapak/cyberpunk-edgerunners-720.webp",
       "banner": "https://truth.bahamut.com.tw/s01/202209/ec1c120662f6213bf61319e53f01055b.JPG",
       "banner_odagi": "orta",
       "kisa_aciklama": "David Martinez, Night City’de hayatta kalmak için bir edgerunner ekibine katılır. İkinci sezon aynı şehre yeni karakterlerle döner.",
@@ -1518,12 +1532,13 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/10535/cyberpunk-edgerunners"
+      "animecix_adresi": "https://animecix.tv/titles/10535/cyberpunk-edgerunners",
+      "kapak_kucuk": "/assets/kapak/cyberpunk-edgerunners-360.webp"
     },
     {
       "ad": "Neon Genesis Evangelion",
       "id": "neon-genesis-evangelion",
-      "kapak": "https://image.tmdb.org/t/p/w440_and_h660_face/eGHqXcIWGbkWd4cGmZRooAdDk81.jpg",
+      "kapak": "/assets/kapak/neon-genesis-evangelion-720.webp",
       "banner": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2019/06/eva-1-e1561068576500.png",
       "banner_odagi": "orta",
       "kisa_aciklama": "Shinji Ikari, Tokyo-3’ü Melekler’e karşı savunmak için Evangelion Unit-01’in pilotu olur.",
@@ -1556,12 +1571,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/neon-genesis-evangelion-360.webp"
     },
     {
       "ad": "Jigokuraku (Hell’s Paradise)",
       "id": "jigokuraku",
-      "kapak": "https://image.tmdb.org/t/p/original/q4C2ie1sqbLUX2eppOdf1C1QTs4.jpg",
+      "kapak": "/assets/kapak/jigokuraku-720.webp",
       "banner": "https://images.everyeye.it/img-notizie/hell-s-paradise-stagione-2-regista-makita-spiega-rapporto-gabimaru-sagiri-v3-854667.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Gabimaru ve Yamada Asaemon Sagiri, ölümsüzlük iksirini bulmak için Shinsenkyo adasına gider.",
@@ -1600,12 +1616,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/jigokuraku-360.webp"
     },
     {
       "ad": "One Piece",
       "id": "one-piece",
-      "kapak": "https://canvas-lb.tubitv.com/opts/ks5QHsbBEy4lMw%3D%3D/82cc1979-dc3b-4ee0-b96b-8714c0ab8708/CJgDEMcEOgUxLjEuOA%3D%3D",
+      "kapak": "/assets/kapak/one-piece-720.webp",
       "banner": "https://assets.st-note.com/production/uploads/images/207917988/rectangle_large_type_2_013576c7499f4d104305c88d1fe92b12.jpg?width=1280",
       "banner_odagi": "orta",
       "kisa_aciklama": "Monkey D. Luffy ve Hasır Şapka Korsanları, One Piece hazinesinin peşinde denizlere açılır.",
@@ -1705,12 +1722,13 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/66/one-piece"
+      "animecix_adresi": "https://animecix.tv/titles/66/one-piece",
+      "kapak_kucuk": "/assets/kapak/one-piece-360.webp"
     },
     {
       "ad": "Horimiya",
       "id": "horimiya",
-      "kapak": "https://image.tmdb.org/t/p/original/yxk74s3QHx4K3rKpiPisLLqPJ5J.jpg",
+      "kapak": "/assets/kapak/horimiya-720.webp",
       "banner": "https://a.storyblok.com/f/178900/753x424/b3f7c940d5/5613020fd810987f648dd1a2abebe55c1613407065_main.jpg/m/filters%3Aquality%2895%29format%28webp%29",
       "banner_odagi": "orta",
       "kisa_aciklama": "Kyōko Hori ve Izumi Miyamura, okul dışında birbirlerinin farklı yönlerini tanıdıkça yakınlaşır.",
@@ -1744,12 +1762,13 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7506/horimiya"
+      "animecix_adresi": "https://animecix.tv/titles/7506/horimiya",
+      "kapak_kucuk": "/assets/kapak/horimiya-360.webp"
     },
     {
       "ad": "Demon Slayer: Kimetsu no Yaiba",
       "id": "demon-slayer",
-      "kapak": "https://image.tmdb.org/t/p/original/aQQAHlq2ktt2cqNfKfRSVRCQZn2.jpg",
+      "kapak": "/assets/kapak/demon-slayer-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/frMxATi8pteVphmPbMk2sueTORj.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Tanjirō Kamado, kız kardeşi Nezuko’yu yeniden insan yapmanın yolunu ararken iblis avcılarına katılır.",
@@ -1806,12 +1825,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/demon-slayer-360.webp"
     },
     {
       "ad": "The Rising of the Shield Hero (Tate no Yuusha no Nariagari)",
       "id": "the-rising-of-the-shield-hero",
-      "kapak": "https://images.justwatch.com/poster/241519566/s718/season-1.jpg",
+      "kapak": "/assets/kapak/the-rising-of-the-shield-hero-720.webp",
       "banner": "https://wallpapercat.com/w/middle-retina/c/d/d/1646519-3840x2160-desktop-4k-the-rising-of-the-shield-hero-wallpaper.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Başka bir dünyaya çağrılan Naofumi, Kalkan Kahramanı olarak Raphtalia ve Filo’yla birlikte yaklaşan Dalgalar’a karşı koyar.",
@@ -1862,12 +1882,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/the-rising-of-the-shield-hero-360.webp"
     },
     {
       "ad": "The Amazing Digital Circus (TADC)",
       "id": "the-amazing-digital-circus",
-      "kapak": "https://m.media-amazon.com/images/M/MV5BZDRhZDU1NDItMDhmZi00ODI2LWFhZmEtYzVhMzQ4OGM0ZjhmXkEyXkFqcGc%40._V1_.jpg",
+      "kapak": "/assets/kapak/the-amazing-digital-circus-720.webp",
       "banner": "https://static.wixstatic.com/media/84ed6a_e3bac825d5c140a4a665ba898b3ff51b~mv2.png",
       "banner_odagi": "orta",
       "kisa_aciklama": "Pomni, Caine’in yönettiği tuhaf bir dijital sirkte mahsur kalır ve oradan çıkmanın bir yolunu arar.",
@@ -1900,12 +1921,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/the-amazing-digital-circus-360.webp"
     },
     {
       "ad": "Lord of Mysteries",
       "id": "lord-of-mysteries",
-      "kapak": "https://image.tmdb.org/t/p/original/dkY73BH8fM37NZpYtsJayuxFUZu.jpg",
+      "kapak": "/assets/kapak/lord-of-mysteries-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/1KFT9OWPSehLkUuq6W5x2ji4aMp.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Gizemli bir dünyada Klein Moretti olarak uyanan Zhou Mingrui, okült güçlerin ve gizli cemiyetlerin izini sürer.",
@@ -1944,12 +1966,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/lord-of-mysteries-360.webp"
     },
     {
       "ad": "To Your Eternity (Fumetsu no Anata e)",
       "id": "to-your-eternity",
-      "kapak": "https://image.tmdb.org/t/p/original/bDhrpciTXfzOO1m2F7dyWskC1yK.jpg",
+      "kapak": "/assets/kapak/to-your-eternity-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/bR95oAEjGFITq7gJrskNSeGqZnX.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Biçim değiştirebilen ölümsüz Fushi, yolculuğunda tanıştığı insanlardan bağ kurmayı ve kayıpla yaşamayı öğrenir.",
@@ -1994,12 +2017,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/to-your-eternity-360.webp"
     },
     {
       "ad": "Tunshi Xingkong (Swallowed Star)",
       "id": "tunshi-xingkong",
-      "kapak": "https://images.justwatch.com/poster/309834475/s718/staffel-1.jpg",
+      "kapak": "/assets/kapak/tunshi-xingkong-720.webp",
       "banner": "https://q6.itc.cn/images01/20251105/2283eebacdee47578cafc9295e17d146.jpeg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Luo Feng, canavarların tehdit ettiği Dünya’da savaşçı olur ve yolculuğu uzaya kadar uzanır.",
@@ -2033,12 +2057,13 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7565/tunshi-xingkong"
+      "animecix_adresi": "https://animecix.tv/titles/7565/tunshi-xingkong",
+      "kapak_kucuk": "/assets/kapak/tunshi-xingkong-360.webp"
     },
     {
       "ad": "Ling Long: Incarnation (Ling Cage)",
       "id": "ling-long",
-      "kapak": "https://image.tmdb.org/t/p/original/sBcg8KOHFOYGIlXlv34Hg8T9Fe9.jpg",
+      "kapak": "/assets/kapak/ling-long-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/cfugnMhtD79pkkb3Qd5gkIckB8h.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Yeryüzü yaşanmaz hâle gelince hayatta kalanlar, havadaki Deniz Feneri’ne sığınır. Mark ve ekibi kaynak bulmak için yeniden yüzeye iner.",
@@ -2260,12 +2285,13 @@
       "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation",
       "tam_genis_banner": true,
       "seri_basligi": "Ling Long: Incarnation",
-      "alternatif_ad": "Ling Cage"
+      "alternatif_ad": "Ling Cage",
+      "kapak_kucuk": "/assets/kapak/ling-long-360.webp"
     },
     {
       "ad": "Made in Abyss",
       "id": "made-in-abyss",
-      "kapak": "https://m.media-amazon.com/images/M/MV5BZjM4ODA5YTktNjliMC00NzI5LTk3ZTctZWYyYWEyNTJhMmQzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "kapak": "/assets/kapak/made-in-abyss-720.webp",
       "banner": "https://m.media-amazon.com/images/M/MV5BYTA2NGRlZjYtMzVhOS00M2MwLWE5ZjMtMzhlN2JhYTRmMjIxXkEyXkFqcGc%40._V1_.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Riko ve robot çocuk Reg, Riko’nun annesini aramak için Abyss’in keşfedilmemiş katmanlarına iner.",
@@ -2310,12 +2336,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/made-in-abyss-360.webp"
     },
     {
       "ad": "GATE: Thus the JSDF Fought There!",
       "id": "gate",
-      "kapak": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bCuJkIUg1n9etSYrrQKlQuSrigE.jpg",
+      "kapak": "/assets/kapak/gate-720.webp",
       "banner": "https://picfiles.alphacoders.com/159/thumb-1920-159946.png",
       "banner_odagi": "orta",
       "kisa_aciklama": "Tokyo’da başka bir dünyaya açılan bir geçit ortaya çıkınca Yōji Itami ve ekibi, geçidin ardındaki toprakları keşfe çıkar.",
@@ -2348,12 +2375,13 @@
       "bolumler": [],
       "replikler": [],
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/gate-360.webp"
     },
     {
       "ad": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
       "id": "reborn-as-a-space-mercenary",
-      "kapak": "https://www.manga-news.com/public/images/dvd/Reborn_as_a_Space_Mercenary_anime_visual.webp",
+      "kapak": "/assets/kapak/reborn-as-a-space-mercenary-720.webp",
       "banner": "https://a.storyblok.com/f/178900/960x540/8a85b5ef48/reborn-as-a-space-mercenary.jpg/m/filters%3Aquality%2895%29format%28webp%29",
       "banner_odagi": "orta",
       "kisa_aciklama": "Hiro kendini en sevdiği oyundaki uzay gemisinin kokpitinde bulur ve geçimini paralı askerlik yaparak sağlamaya karar verir.",
@@ -2439,12 +2467,13 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+      "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+      "kapak_kucuk": "/assets/kapak/reborn-as-a-space-mercenary-360.webp"
     },
     {
       "ad": "A Wild Last Boss Appeared!",
       "id": "a-wild-last-boss-appeared",
-      "kapak": "https://a.storyblok.com/f/178900/860x1200/b909fb7908/a-wild-last-boss-has-appeared-teaser-visual.jpg/m/filters%3Aquality%2895%29format%28webp%29",
+      "kapak": "/assets/kapak/a-wild-last-boss-appeared-720.webp",
       "banner": "https://image.tmdb.org/t/p/w1280/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Bir oyuncu, yönettiği kanatlı hükümdar Lufas olarak iki yüz yıl sonra gözlerini açar.",
@@ -2535,14 +2564,15 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared"
+      "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared",
+      "kapak_kucuk": "/assets/kapak/a-wild-last-boss-appeared-360.webp"
     },
     {
       "id": "magical-explorer",
       "ad": "Magical★Explorer",
       "alternatif_ad": "Magical Explorer",
       "puan": 2,
-      "kapak": "https://ogre.natalie.mu/media/anime/1681/majieku_key2.jpg?imdensity=1&imwidth=640",
+      "kapak": "/assets/kapak/magical-explorer-720.webp",
       "banner": "https://a.storyblok.com/f/178900/1460x821/f3085cc6a3/magical-explorer.jpg/m/1200x0/filters%3Aquality%2895%29format%28webp%29",
       "banner_odagi": "orta",
       "kisa_aciklama": "Bir oyunun yan karakteri olarak yeniden doğan Kousuke, oyun bilgisini kullanarak kendi yolunu çizer.",
@@ -2627,14 +2657,15 @@
       ],
       "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/magical-explorer-360.webp"
     },
     {
       "id": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
       "ad": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
       "alternatif_ad": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
       "puan": 7,
-      "kapak": "https://image.tmdb.org/t/p/original/lJ38CeDyrqkuxz8n9T9a6UOmVfY.jpg",
+      "kapak": "/assets/kapak/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-720.webp",
       "banner": "https://static.animecorner.me/2022/06/trapped-in-a-dating-sim-episode-11-olivia-and-angelica.png",
       "banner_odagi": "orta",
       "kisa_aciklama": "Leon, soyluların yönettiği bir flört oyununda sıradan bir karakter olarak hayatta kalmaya çalışır.",
@@ -2724,14 +2755,15 @@
       ],
       "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-360.webp"
     },
     {
       "id": "kumo-desu-ga-nani-ka",
       "ad": "Kumo desu ga, Nani ka?",
       "alternatif_ad": "So I’m a Spider, So What?",
       "puan": 8.5,
-      "kapak": "https://www.manga-news.com/public/images/dvd/so-im-spider-so-what-anime.jpg",
+      "kapak": "/assets/kapak/kumo-desu-ga-nani-ka-720.webp",
       "banner": "https://wegotthiscovered.com/wp-content/uploads/2022/08/so-im-a-spider-so-what3-1.jpg?w=1200",
       "banner_odagi": "orta",
       "kisa_aciklama": "Bir labirentte örümcek olarak yeniden doğan bir öğrenci, tehlikelerle dolu yeni dünyasında güçlenmenin yollarını arar.",
@@ -2881,14 +2913,15 @@
       ],
       "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/kumo-desu-ga-nani-ka-360.webp"
     },
     {
       "id": "honzuki-no-gekokujou",
       "ad": "Honzuki no Gekokujou",
       "alternatif_ad": "Ascendance of a Bookworm",
       "puan": 7.5,
-      "kapak": "https://image.tmdb.org/t/p/original/bCjCJnKVAi1cMfM41IHFwe2bpar.jpg",
+      "kapak": "/assets/kapak/honzuki-no-gekokujou-720.webp",
       "banner": "https://media.senscritique.com/media/000023699037/1200/ascendance_of_a_bookworm_4.jpg",
       "banner_odagi": "orta",
       "kisa_aciklama": "Kitaplara tutkuyla bağlı Myne, kitapların çok az kişiye ulaştığı bir dünyada kendi kitaplarını yapmaya karar verir.",
@@ -2935,7 +2968,8 @@
       "bolumler": [],
       "animecix_adresi": "https://animecix.tv/titles/9812/honzuki-no-gekokujou-shisho-ni-naru-tame-ni-wa-shudan-wo-erandeiraremasen",
       "sezonlu_duzen": true,
-      "tam_genis_banner": true
+      "tam_genis_banner": true,
+      "kapak_kucuk": "/assets/kapak/honzuki-no-gekokujou-360.webp"
     }
   ]
 }

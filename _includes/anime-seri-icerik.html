@@ -11,13 +11,13 @@
   <section class="anime-seri-banner{% if banner == '' %} seri-gorselsiz{% endif %}{% if include.webtoon %}{% case anime.banner_yerlesimi %}{% when 'portre' %} webtoon-banner-portre{% when 'sigdir' %} webtoon-banner-tam{% else %}{% if anime.banner == anime.kapak or anime.banner == blank %} webtoon-banner-portre{% endif %}{% endcase %}{% endif %}" aria-labelledby="seri-baslik">
 {% if banner != '' %}
     <div class="seri-sahne">
-      <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" src="{{ banner | strip }}" width="1600" height="900" alt="" decoding="async" fetchpriority="high">
+      <img class="anime-banner-gorsel anime-odak-{{ anime.banner_odagi | default: 'orta' | escape }}" data-kapak="{{ anime.kapak_kucuk | escape }}" src="{{ banner | strip }}" width="1600" height="900" alt="" decoding="async" fetchpriority="high">
       <div class="seri-kor"></div>
     </div>
 {% endif %}
     <div class="seri-banner-yazi">
 {% if sezonlu_duzen and kapak != '' %}
-      <img class="seri-kahraman-kapak" src="{{ kapak | strip }}" width="150" height="225" alt="" decoding="async">
+      <img class="seri-kahraman-kapak" data-kapak="{{ anime.kapak_kucuk | escape }}" src="{{ kapak | strip }}" width="150" height="225" alt="" decoding="async">
 {% endif %}
 {% if sezonlu_duzen %}      <div>{% endif %}
 {% if tam_genis_banner %}
