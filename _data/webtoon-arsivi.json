@@ -241,6 +241,30 @@
       "son_izleme": "",
       "bolumler": [],
       "replikler": []
+    },
+    {
+      "ad": "44th Period: Survival Class",
+      "id": "44th-period-survival-class",
+      "alternatif_ad": "Survival Class 44",
+      "puan": 6,
+      "bolum_sayisi": 49,
+      "kapak": "https://swebtoon-phinf.pstatic.net/20250603_20/1748886001794wsqYk_JPEG/Thumb_Square_8013.jpg?type=crop540_540",
+      "banner": "https://swebtoon-phinf.pstatic.net/20250603_20/1748886001794wsqYk_JPEG/Thumb_Square_8013.jpg?type=crop540_540",
+      "banner_yerlesimi": "portre",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://www.webtoons.com/en/horror/44th-period-survival-class/list?title_no=8013",
+      "okuma_dili": "İngilizce",
+      "kisa_aciklama": "Dünyayı yutan gizemli kara dairelerden biri bir okulu içine çekince öğrenciler, ölümcül görevlerle dolu bir hayatta kalma mücadelesine hapsolur.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "izliyorum",
+      "son_izleme": "",
+      "izlendi_son": 18,
+      "ilerleme": {
+        "bolum": 19
+      },
+      "bolumler": [],
+      "replikler": []
     }
   ]
 }
