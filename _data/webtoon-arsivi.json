@@ -444,6 +444,31 @@
       "bolumler": [],
       "replikler": [],
       "kapak_kucuk": "/assets/kapak/leviathan-360.webp"
+    },
+    {
+      "ad": "Apex Future Martial Arts",
+      "id": "apex-future-martial-arts",
+      "alternatif_ad": "Geleceğe Giriş · Log into the Future",
+      "puan": 7,
+      "bolum_sayisi": 373,
+      "kapak": "/assets/kapak/apex-future-martial-arts-720.webp",
+      "banner": "/assets/kapak/apex-future-martial-arts-720.webp",
+      "banner_yerlesimi": "portre",
+      "banner_odagi": "orta",
+      "okuma_adresi": "https://okutoon.net/apex-future-martial-arts",
+      "okuma_dili": "Türkçe",
+      "kisa_aciklama": "Lu Sheng her uyuduğunda kendini on bin yıl sonrasında bulur. İnsanlığın geride bıraktığı dövüş tekniklerini öğrenerek kendi çağında yaklaşan felaketi önlemeye çalışır.",
+      "vitrin": false,
+      "favorim": false,
+      "durum": "biraktim",
+      "son_izleme": "",
+      "izlendi_son": 147,
+      "ilerleme": {
+        "bolum": 148
+      },
+      "bolumler": [],
+      "replikler": [],
+      "kapak_kucuk": "/assets/kapak/apex-future-martial-arts-360.webp"
     }
   ]
 }

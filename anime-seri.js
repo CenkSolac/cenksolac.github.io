@@ -257,7 +257,8 @@
       "surviving-the-apocalypse": 114,
       "player-hides-his-past": 150,
       "second-life-ranker": 239,
-      "leviathan": 214
+      "leviathan": 214,
+      "apex-future-martial-arts": 373
 };
     const id = anime.id;
     if (Object.hasOwn(okuSon, id)) {
