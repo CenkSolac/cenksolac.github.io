@@ -61,6 +61,7 @@
         <h2 id="seri-izleme-baslik">{% if include.webtoon %}Okuma durumum{% else %}İzleme durumum{% endif %}</h2>
 {% case anime.durum %}
   {% when 'izliyorum' %}<p>{% if include.webtoon %}Okuyorum{% else %}İzliyorum{% endif %}</p>
+  {% when 'biraktim' %}<p>Bıraktım</p>
   {% when 'bitirdim' %}<p>Bitirdim</p>
   {% when 'izleyecegim' %}<p>{% if include.webtoon %}Okuyacağım{% else %}İzleyeceğim{% endif %}</p>
 {% endcase %}

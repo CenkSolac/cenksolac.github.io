@@ -17,6 +17,7 @@
           <div class="anime-etiketler">
             {% case anime.durum %}
               {% when 'izliyorum' %}<span>{% if include.webtoon %}Okuyorum{% else %}İzliyorum{% endif %}</span>
+              {% when 'biraktim' %}<span>Bıraktım</span>
               {% when 'bitirdim' %}<span>Bitirdim</span>
               {% when 'izleyecegim' %}<span>{% if include.webtoon %}Okuyacağım{% else %}İzleyeceğim{% endif %}</span>
             {% endcase %}

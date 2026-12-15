@@ -172,11 +172,13 @@
     (bolum ? bolum.replikler : genelReplikler).push(replik);
   }
 
-  const devam = bolumBul(anime.ilerleme) || bolumler.find(b => b.durum === "izliyorum");
+  const birakti = !webtoon && anime.durum === "biraktim";
+  const biraktiMetni = ingilizce ? "Dropped" : "Bıraktım";
+  const devam = birakti ? undefined : bolumBul(anime.ilerleme) || bolumler.find(b => b.durum === "izliyorum");
   const izlenenBolumler = bolumler.filter(b => b.durum === "izlendi");
   const sonOkunan = webtoon ? izlenenBolumler.at(-1) : undefined;
   const sonTamamlanan = webtoon ? sonOkunan?.no : izlendiSon;
-  const sonraki = !devam && sonTamamlanan > 0
+  const sonraki = !birakti && !devam && sonTamamlanan > 0
     ? bolumler.find(b => b.no > sonTamamlanan && b.durum !== "izlendi")
     : undefined;
   const izlenen = izlenenBolumler.length;
@@ -412,7 +414,7 @@
       const ad = el("span", "seri-sezon-secim-adi", baslik);
       const metaveri = el("span", "seri-sezon-secim-bilgi");
       const bitirdim = sezonBolumleri.every(bolum => bolum.durum === "izlendi");
-      const durum = bitirdim ? metin.finished : sezon === (devam || sonraki)?.sezon ? metin.watching
+      const durum = bitirdim ? metin.finished : birakti && sezonBolumleri.some(b => b.no === izlendiSon) ? biraktiMetni : sezon === (devam || sonraki)?.sezon ? metin.watching
         : izlenmedi ? metin.status.izlemedim : "";
       const bolumBilgisi = !webtoon && cokSezon && !sezon.ozel
         ? metin.episode + " " + sezon.baslangic + "–" + sezon.bitis : adet + " " + metin.episodeCount;
@@ -476,7 +478,7 @@
   if (sezonluDuzen) {
     const bannerDugmesi = icerik.querySelector(".seri-devam-dugmesi");
     const bannerDurumu = icerik.querySelector(".seri-banner-ilerleme");
-    const durum = anime.durum === "bitirdim" ? metin.finished
+    const durum = birakti ? biraktiMetni : anime.durum === "bitirdim" ? metin.finished
       : anime.durum === "izliyorum" ? metin.watching : metin.status[anime.durum];
     const ozet = [durum];
     if (izlenen) ozet.push(izlenen + "/" + bolumler.length + " " + metin.watched);

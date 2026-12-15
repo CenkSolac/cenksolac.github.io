@@ -2536,6 +2536,406 @@
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
       "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared"
+    },
+    {
+      "id": "magical-explorer",
+      "ad": "Magical★Explorer",
+      "alternatif_ad": "Magical Explorer",
+      "puan": 2,
+      "kapak": "https://ogre.natalie.mu/media/anime/1681/majieku_key2.jpg?imdensity=1&imwidth=640",
+      "banner": "https://a.storyblok.com/f/178900/1460x821/f3085cc6a3/magical-explorer.jpg/m/1200x0/filters%3Aquality%2895%29format%28webp%29",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Bir oyunun yan karakteri olarak yeniden doğan Kousuke, oyun bilgisini kullanarak kendi yolunu çizer.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Magical★Explorer",
+          "gorsel": "https://a.storyblok.com/f/178900/1460x821/f3085cc6a3/magical-explorer.jpg/m/1200x0/filters%3Aquality%2895%29format%28webp%29"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": 2,
+      "durum": "biraktim",
+      "ilerleme": null,
+      "son_izleme": "",
+      "durum_araliklari": [],
+      "replikler": [],
+      "bolumler": [
+        {
+          "sezon": 1,
+          "bolum": 1,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/1"
+        },
+        {
+          "sezon": 1,
+          "bolum": 2,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/2"
+        },
+        {
+          "sezon": 1,
+          "bolum": 3,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/3"
+        },
+        {
+          "sezon": 1,
+          "bolum": 4,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/4"
+        },
+        {
+          "sezon": 1,
+          "bolum": 5,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/5"
+        },
+        {
+          "sezon": 1,
+          "bolum": 6,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/6"
+        },
+        {
+          "sezon": 1,
+          "bolum": 7,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/7"
+        },
+        {
+          "sezon": 1,
+          "bolum": 8,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/8"
+        },
+        {
+          "sezon": 1,
+          "bolum": 9,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/9"
+        },
+        {
+          "sezon": 1,
+          "bolum": 10,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/10"
+        },
+        {
+          "sezon": 1,
+          "bolum": 11,
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/11"
+        }
+      ],
+      "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
+    },
+    {
+      "id": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
+      "ad": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+      "alternatif_ad": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+      "puan": 7,
+      "kapak": "https://image.tmdb.org/t/p/original/lJ38CeDyrqkuxz8n9T9a6UOmVfY.jpg",
+      "banner": "https://static.animecorner.me/2022/06/trapped-in-a-dating-sim-episode-11-olivia-and-angelica.png",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Leon, soyluların yönettiği bir flört oyununda sıradan bir karakter olarak hayatta kalmaya çalışır.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+          "gorsel": "https://static.animecorner.me/2022/06/trapped-in-a-dating-sim-episode-11-olivia-and-angelica.png"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "puan": 7,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": 12,
+      "durum": "bitirdim",
+      "ilerleme": null,
+      "son_izleme": "",
+      "durum_araliklari": [],
+      "replikler": [],
+      "bolumler": [
+        {
+          "sezon": 1,
+          "bolum": 1,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/1"
+        },
+        {
+          "sezon": 1,
+          "bolum": 2,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/2"
+        },
+        {
+          "sezon": 1,
+          "bolum": 3,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/3"
+        },
+        {
+          "sezon": 1,
+          "bolum": 4,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/4"
+        },
+        {
+          "sezon": 1,
+          "bolum": 5,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/5"
+        },
+        {
+          "sezon": 1,
+          "bolum": 6,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/6"
+        },
+        {
+          "sezon": 1,
+          "bolum": 7,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/7"
+        },
+        {
+          "sezon": 1,
+          "bolum": 8,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/8"
+        },
+        {
+          "sezon": 1,
+          "bolum": 9,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/9"
+        },
+        {
+          "sezon": 1,
+          "bolum": 10,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/10"
+        },
+        {
+          "sezon": 1,
+          "bolum": 11,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/11"
+        },
+        {
+          "sezon": 1,
+          "bolum": 12,
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/12"
+        }
+      ],
+      "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
+    },
+    {
+      "id": "kumo-desu-ga-nani-ka",
+      "ad": "Kumo desu ga, Nani ka?",
+      "alternatif_ad": "So I’m a Spider, So What?",
+      "puan": 8.5,
+      "kapak": "https://www.manga-news.com/public/images/dvd/so-im-spider-so-what-anime.jpg",
+      "banner": "https://wegotthiscovered.com/wp-content/uploads/2022/08/so-im-a-spider-so-what3-1.jpg?w=1200",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Bir labirentte örümcek olarak yeniden doğan bir öğrenci, tehlikelerle dolu yeni dünyasında güçlenmenin yollarını arar.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Kumo desu ga, Nani ka?",
+          "gorsel": "https://wegotthiscovered.com/wp-content/uploads/2022/08/so-im-a-spider-so-what3-1.jpg?w=1200"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": 24,
+      "durum": "bitirdim",
+      "ilerleme": null,
+      "son_izleme": "",
+      "durum_araliklari": [],
+      "replikler": [],
+      "bolumler": [
+        {
+          "sezon": 1,
+          "bolum": 1,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/1"
+        },
+        {
+          "sezon": 1,
+          "bolum": 2,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/2"
+        },
+        {
+          "sezon": 1,
+          "bolum": 3,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/3"
+        },
+        {
+          "sezon": 1,
+          "bolum": 4,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/4"
+        },
+        {
+          "sezon": 1,
+          "bolum": 5,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/5"
+        },
+        {
+          "sezon": 1,
+          "bolum": 6,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/6"
+        },
+        {
+          "sezon": 1,
+          "bolum": 7,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/7"
+        },
+        {
+          "sezon": 1,
+          "bolum": 8,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/8"
+        },
+        {
+          "sezon": 1,
+          "bolum": 9,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/9"
+        },
+        {
+          "sezon": 1,
+          "bolum": 10,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/10"
+        },
+        {
+          "sezon": 1,
+          "bolum": 11,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/11"
+        },
+        {
+          "sezon": 1,
+          "bolum": 12,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/12"
+        },
+        {
+          "sezon": 1,
+          "bolum": 13,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/13"
+        },
+        {
+          "sezon": 1,
+          "bolum": 14,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/14"
+        },
+        {
+          "sezon": 1,
+          "bolum": 15,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/15"
+        },
+        {
+          "sezon": 1,
+          "bolum": 16,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/16"
+        },
+        {
+          "sezon": 1,
+          "bolum": 17,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/17"
+        },
+        {
+          "sezon": 1,
+          "bolum": 18,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/18"
+        },
+        {
+          "sezon": 1,
+          "bolum": 19,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/19"
+        },
+        {
+          "sezon": 1,
+          "bolum": 20,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/20"
+        },
+        {
+          "sezon": 1,
+          "bolum": 21,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/21"
+        },
+        {
+          "sezon": 1,
+          "bolum": 22,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/22"
+        },
+        {
+          "sezon": 1,
+          "bolum": 23,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/23"
+        },
+        {
+          "sezon": 1,
+          "bolum": 24,
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/24"
+        }
+      ],
+      "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
+    },
+    {
+      "id": "honzuki-no-gekokujou",
+      "ad": "Honzuki no Gekokujou",
+      "alternatif_ad": "Ascendance of a Bookworm",
+      "puan": 7.5,
+      "kapak": "https://image.tmdb.org/t/p/original/bCjCJnKVAi1cMfM41IHFwe2bpar.jpg",
+      "banner": "https://media.senscritique.com/media/000023699037/1200/ascendance_of_a_bookworm_4.jpg",
+      "banner_odagi": "orta",
+      "kisa_aciklama": "Kitaplara tutkuyla bağlı Myne, kitapların çok az kişiye ulaştığı bir dünyada kendi kitaplarını yapmaya karar verir.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [
+        {
+          "ad": "Honzuki no Gekokujou",
+          "gorsel": "https://media.senscritique.com/media/000023699037/1200/ascendance_of_a_bookworm_4.jpg"
+        }
+      ],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 14,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 10,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": 44,
+      "durum": "izliyorum",
+      "ilerleme": null,
+      "son_izleme": "",
+      "durum_araliklari": [],
+      "replikler": [],
+      "bolumler": [],
+      "animecix_adresi": "https://animecix.tv/titles/9812/honzuki-no-gekokujou-shisho-ni-naru-tame-ni-wa-shudan-wo-erandeiraremasen",
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true
     }
   ]
 }

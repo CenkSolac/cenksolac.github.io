@@ -117,6 +117,7 @@ collections:
                 options:
                   - {label: İzliyorum, value: izliyorum}
                   - {label: Bitirdim, value: bitirdim}
+                  - {label: Bıraktım, value: biraktim}
                   - {label: İzleyeceğim, value: izleyecegim}
               - {label: Genel puanım (10 üzerinden), name: puan, widget: number, value_type: float, min: 0, max: 10, step: 0.01, required: false}
               - {label: Tüm bölümlere verdiğim puan (10 üzerinden), name: bolum_puani, widget: number, value_type: float, min: 0, max: 10, step: 0.01, required: false}
