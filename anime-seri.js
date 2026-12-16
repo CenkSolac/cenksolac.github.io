@@ -530,6 +530,9 @@
       ozet[0] = ingilizce ? "Dropped at chapter " + anime.ilerleme.bolum : anime.ilerleme.bolum + ". bölümde bıraktım";
     }
     if (izlenen) ozet.push(izlenen + "/" + bolumler.length + " " + metin.watched);
+    if (!webtoon && Number.isInteger(anime.bitirme_sayisi) && anime.bitirme_sayisi > 1) {
+      ozet.push(ingilizce ? "Completed " + anime.bitirme_sayisi + " times" : anime.bitirme_sayisi + " kez baştan sona izledim");
+    }
     bannerDurumu.textContent = ozet.filter(Boolean).join(" · ");
     bannerDurumu.hidden = !bannerDurumu.textContent;
     if (gosterilecek) {

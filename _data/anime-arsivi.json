@@ -731,7 +731,8 @@
       "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin",
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/attack-on-titan-360.webp"
+      "kapak_kucuk": "/assets/kapak/attack-on-titan-360.webp",
+      "bitirme_sayisi": 3
     },
     {
       "ad": "No Game No Life",
@@ -2382,7 +2383,8 @@
       "replikler": [],
       "sezonlu_duzen": true,
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/gate-360.webp"
+      "kapak_kucuk": "/assets/kapak/gate-360.webp",
+      "bitirme_sayisi": 2
     },
     {
       "ad": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
@@ -3070,6 +3072,39 @@
           "bolum": 2
         }
       ]
+    },
+    {
+      "id": "darling-in-the-franxx",
+      "ad": "Darling in the Franxx",
+      "puan": 7,
+      "kapak": "/assets/kapak/darling-in-the-franxx.jpg",
+      "kapak_kucuk": "/assets/kapak/darling-in-the-franxx-kucuk.jpg",
+      "banner": "/assets/kapak/darling-in-the-franxx.jpg",
+      "banner_odagi": "orta",
+      "banner_yerlesimi": "portre",
+      "kisa_aciklama": "Hiro, Zero Two ile tanışınca Franxx adlı dev robotlardan birinin pilotu olma şansını yeniden yakalar.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": 24,
+      "durum": "bitirdim",
+      "bitirme_sayisi": 2,
+      "ilerleme": null,
+      "son_izleme": "",
+      "durum_araliklari": [],
+      "replikler": [],
+      "bolumler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "gecmis": []
     }
   ]
 }
