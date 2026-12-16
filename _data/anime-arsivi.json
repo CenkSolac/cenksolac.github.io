@@ -3044,11 +3044,8 @@
         }
       ],
       "id": "kamisama-hajimemashita",
-      "ilerleme": {
-        "bolum": 3,
-        "sezon": 1
-      },
-      "izlendi_son": 2,
+      "ilerleme": null,
+      "izlendi_son": 5,
       "kapak": "/assets/kapak/kamisama-hajimemashita.jpg",
       "kapak_kucuk": "/assets/kapak/kamisama-hajimemashita.jpg",
       "kisa_aciklama": "Evini kaybeden Nanami, tanıştığı bir yabancının teklifiyle bir tapınağa taşınır. Burada onu tilki ruhu Tomoe ve yeni görevleri bekler.",
