@@ -2,15 +2,52 @@
   "animeler": [
     {
       "ad": "Da Wang Rao Ming",
-      "id": "da-wang-rao-ming",
-      "kapak": "/assets/kapak/da-wang-rao-ming-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/9938/da-wang-rao-ming",
       "banner": "https://image.tmdb.org/t/p/original/gJajZzDG2JZS1zQOWw9coGT9JgC.jpg",
       "banner_odagi": "ust",
-      "kisa_aciklama": "Lü Shu, insanların olumsuz duygularını güce dönüştürebildiğini keşfeder. Lü Xiaoyu’yla birlikte ruhsal enerjinin yeniden uyandığı bir dünyada yolunu bulmaya çalışır.",
-      "vitrin_video": "https://media.tenor.com/KfDlpKBv0q8AAAPo/spare-me-great-lord-spare-me-great-lord-anime-opening2.mp4",
-      "vitrin": true,
-      "vitrin_sira": 1,
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "bekliyorum",
+      "durum_araliklari": [],
       "favorim": true,
+      "id": "da-wang-rao-ming",
+      "ilerleme": null,
+      "izlendi_son": 40,
+      "kapak": "/assets/kapak/da-wang-rao-ming-720.webp",
+      "kapak_kucuk": "/assets/kapak/da-wang-rao-ming-360.webp",
+      "kisa_aciklama": "Lü Shu, insanların olumsuz duygularını güce dönüştürebildiğini keşfeder. Lü Xiaoyu’yla birlikte ruhsal enerjinin yeniden uyandığı bir dünyada yolunu bulmaya çalışır.",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 10,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": 10
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": 10
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16,
+          "ozel": false,
+          "puan": 10
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": true,
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/spare-me-great-lord-spare-me-great-lord-anime-opening2-spare-me-great-lord-anime-gif-24583528",
+      "vitrin_sira": 1,
+      "vitrin_video": "https://media.tenor.com/KfDlpKBv0q8AAAPo/spare-me-great-lord-spare-me-great-lord-anime-opening2.mp4",
       "wallpaperlar": [
         {
           "ad": "Açılış · Altın ışık",
@@ -36,715 +73,703 @@
           "ad": "Lü Shu ve ekibi · Tanıtım görseli",
           "gorsel": "https://image.tmdb.org/t/p/original/xvW4vt825iB1cRKfNcQ8ilEDtdM.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 12,
-          "puan": 10,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 12,
-          "puan": 10,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 16,
-          "puan": 10,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 40,
-      "durum_araliklari": [],
-      "durum": "bekliyorum",
-      "puan": 10,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "vitrin_hareket_kaynagi": "https://tenor.com/view/spare-me-great-lord-spare-me-great-lord-anime-opening2-spare-me-great-lord-anime-gif-24583528",
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/9938/da-wang-rao-ming",
-      "kapak_kucuk": "/assets/kapak/da-wang-rao-ming-360.webp"
+      ]
     },
     {
       "ad": "Code Geass: Lelouch of the Rebellion",
-      "id": "code-geass",
-      "kapak": "/assets/kapak/code-geass-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/7257/code-geass-hangyaku-no-lelouch",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/Y-ZVmd9jnrcux61GOcIi8A/1200x675.jpg",
       "banner_odagi": "orta",
+      "begendiklerim": "Karın neden beyaz olduğunu biliyor musun?",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "id": "code-geass",
+      "ilerleme": null,
+      "izlendi_son": 50,
+      "kapak": "/assets/kapak/code-geass-720.webp",
+      "kapak_kaynagi": "https://kinobaza.com.ua/titles/code-geass-lelouch-of-the-rebellion",
+      "kapak_kucuk": "/assets/kapak/code-geass-360.webp",
       "kisa_aciklama": "Lelouch’un gizemli bir güçle başlayan başkaldırısı.",
-      "vitrin_video": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.gif",
-      "vitrin": true,
-      "vitrin_sira": 3,
-      "wallpaperlar": [
-        {
-          "gorsel": "https://images7.alphacoders.com/846/thumb-1920-846276.jpg",
-          "ad": "Code Geass"
-        }
-      ],
+      "not": "",
+      "not_spoiler": false,
+      "puan": 9,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
           "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         },
         {
           "ad": "R2",
           "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         }
       ],
-      "izlendi_son": 50,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 9,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "Karın neden beyaz olduğunu biliyor musun?",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "kapak_kaynagi": "https://kinobaza.com.ua/titles/code-geass-lelouch-of-the-rebellion",
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4",
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7257/code-geass-hangyaku-no-lelouch",
-      "kapak_kucuk": "/assets/kapak/code-geass-360.webp"
+      "vitrin": true,
+      "vitrin_gif": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.gif",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-code-geass-lelouch-5nkMZq7Eh2ACVXluU4",
+      "vitrin_sira": 3,
+      "vitrin_video": "https://media.giphy.com/media/5nkMZq7Eh2ACVXluU4/giphy.mp4",
+      "wallpaperlar": [
+        {
+          "ad": "Code Geass",
+          "gorsel": "https://images7.alphacoders.com/846/thumb-1920-846276.jpg"
+        }
+      ]
     },
     {
       "ad": "Attack on Titan",
-      "id": "attack-on-titan",
-      "kapak": "/assets/kapak/attack-on-titan-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin",
       "banner": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Duvarların ardında başlayan bir hayatta kalma hikâyesi.",
-      "vitrin_video": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.gif",
-      "vitrin": true,
-      "vitrin_sira": 2,
-      "wallpaperlar": [
+      "begendiklerim": "Eren sayonara",
+      "begendiklerim_spoiler": false,
+      "bitirme_sayisi": 3,
+      "bolum_kartlari": true,
+      "bolum_puani": 10,
+      "bolumler": [
         {
-          "gorsel": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg",
-          "ad": "Surların içindeki şehir"
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/1",
+          "bolum": 1,
+          "kart_adi": "Günümüzden 2000 Yıl Sonraki Sana",
+          "sezon": 1
         },
         {
-          "gorsel": "https://m.media-amazon.com/images/M/MV5BOWRhNzNkNTMtOTA3NS00OTEzLWE4NTYtMzE4MzI2NGUwNDFiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-          "ad": "Shiganshina"
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/2",
+          "bolum": 2,
+          "kart_adi": "O Gün",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/3",
+          "bolum": 3,
+          "kart_adi": "Umutsuzluğun Ortasında Belirsiz Bir Işık",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/4",
+          "bolum": 4,
+          "kart_adi": "Mezuniyet Gecesi",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/5",
+          "bolum": 5,
+          "kart_adi": "İlk Muharebe",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/6",
+          "bolum": 6,
+          "kart_adi": "Kızın Gözünden Dünya",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/7",
+          "bolum": 7,
+          "kart_adi": "Küçük Bir Kılıç",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/8",
+          "bolum": 8,
+          "kart_adi": "Onun Kalp Atışını Duyabilirim",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/9",
+          "bolum": 9,
+          "kart_adi": "Sol Kol Nerede",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/10",
+          "bolum": 10,
+          "kart_adi": "Cevap",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/11",
+          "bolum": 11,
+          "kart_adi": "Simge",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/12",
+          "bolum": 12,
+          "kart_adi": "Yara",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/13",
+          "bolum": 13,
+          "kart_adi": "Temel İhtiyaçlar",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/14",
+          "bolum": 14,
+          "kart_adi": "Gözlerinin İçine Bakamazsın",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/15",
+          "bolum": 15,
+          "kart_adi": "Özel Harekat Bölüğü",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/16",
+          "bolum": 16,
+          "kart_adi": "Şimdi Ne Yapmalı?",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/17",
+          "bolum": 17,
+          "kart_adi": "Dişi Dev",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/18",
+          "bolum": 18,
+          "kart_adi": "Dev Ağaçlar Ormanı",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/19",
+          "bolum": 19,
+          "kart_adi": "Isırık",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/20",
+          "bolum": 20,
+          "kart_adi": "Erwin Smith",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/21",
+          "bolum": 21,
+          "kart_adi": "Bitirici Darbe",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/22",
+          "bolum": 22,
+          "kart_adi": "Mağlup Edilmiş",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/23",
+          "bolum": 23,
+          "kart_adi": "Gülümseme",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/24",
+          "bolum": 24,
+          "kart_adi": "Merhamet",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/25",
+          "bolum": 25,
+          "kart_adi": "Sur",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/1",
+          "bolum": 1,
+          "kart_adi": "Canavar Dev",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/2",
+          "bolum": 2,
+          "kart_adi": "Ben Geldim",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/3",
+          "bolum": 3,
+          "kart_adi": "Güneybatıya Doğru",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/4",
+          "bolum": 4,
+          "kart_adi": "Asker",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/5",
+          "bolum": 5,
+          "kart_adi": "Historia",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/6",
+          "bolum": 6,
+          "kart_adi": "Savaşçı",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/7",
+          "bolum": 7,
+          "kart_adi": "Yakın Dövüş",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/8",
+          "bolum": 8,
+          "kart_adi": "Avcılar",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/9",
+          "bolum": 9,
+          "kart_adi": "Gedik",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/10",
+          "bolum": 10,
+          "kart_adi": "Çocuklar",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/11",
+          "bolum": 11,
+          "kart_adi": "Hücum",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/12",
+          "bolum": 12,
+          "kart_adi": "Çığlık",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/1",
+          "bolum": 1,
+          "kart_adi": "Duman İşareti",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/2",
+          "bolum": 2,
+          "kart_adi": "Acı",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/3",
+          "bolum": 3,
+          "kart_adi": "Eski Hikâye",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/4",
+          "bolum": 4,
+          "kart_adi": "Güven",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/5",
+          "bolum": 5,
+          "kart_adi": "Yanıt",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/6",
+          "bolum": 6,
+          "kart_adi": "Günah",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/7",
+          "bolum": 7,
+          "kart_adi": "İstek",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/8",
+          "bolum": 8,
+          "kart_adi": "Orvud Bölgesi Surlarının Dışı",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/9",
+          "bolum": 9,
+          "kart_adi": "Surların Hâkimi",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/10",
+          "bolum": 10,
+          "kart_adi": "Dostlar",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/11",
+          "bolum": 11,
+          "kart_adi": "Seyirci",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/12",
+          "bolum": 12,
+          "kart_adi": "Suru Geri Alma Operasyonu Gecesi",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/13",
+          "bolum": 13,
+          "kart_adi": "Her Şeyin Başladığı Şehir",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/14",
+          "bolum": 14,
+          "kart_adi": "Yıldırım Mızrağı",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/15",
+          "bolum": 15,
+          "kart_adi": "Düşüş",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/16",
+          "bolum": 16,
+          "kart_adi": "Mükemmel Oyun",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/17",
+          "bolum": 17,
+          "kart_adi": "Kahraman",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/18",
+          "bolum": 18,
+          "kart_adi": "Gece Yarısı Güneşi",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/19",
+          "bolum": 19,
+          "kart_adi": "Bodrum Kat",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/20",
+          "bolum": 20,
+          "kart_adi": "O Gün",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/21",
+          "bolum": 21,
+          "kart_adi": "Saldırı Devi",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/22",
+          "bolum": 22,
+          "kart_adi": "Surların Ötesi",
+          "sezon": 3
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/1",
+          "bolum": 1,
+          "kart_adi": "Denizin Ötesi",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/2",
+          "bolum": 2,
+          "kart_adi": "Gece Yarısı Treni",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/3",
+          "bolum": 3,
+          "kart_adi": "Umut Kapısı",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/4",
+          "bolum": 4,
+          "kart_adi": "Elden Ele",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/5",
+          "bolum": 5,
+          "kart_adi": "Savaş İlanı",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/6",
+          "bolum": 6,
+          "kart_adi": "Savaş Çekiçli Dev",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/7",
+          "bolum": 7,
+          "kart_adi": "Saldırı",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/8",
+          "bolum": 8,
+          "kart_adi": "Suikast Kurşunu",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/9",
+          "bolum": 9,
+          "kart_adi": "Gönüllü Askerler",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/10",
+          "bolum": 10,
+          "kart_adi": "Sert Tartışma",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/11",
+          "bolum": 11,
+          "kart_adi": "Sahtekâr",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/12",
+          "bolum": 12,
+          "kart_adi": "Yol Gösterenler",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/13",
+          "bolum": 13,
+          "kart_adi": "Ormanın Çocukları",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/14",
+          "bolum": 14,
+          "kart_adi": "Hiddet",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/15",
+          "bolum": 15,
+          "kart_adi": "Yegâne Kurtuluş",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/16",
+          "bolum": 16,
+          "kart_adi": "Yer ve Gök",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/17",
+          "bolum": 17,
+          "kart_adi": "Yargı",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/18",
+          "bolum": 18,
+          "kart_adi": "Oyuna Getirmek",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/19",
+          "bolum": 19,
+          "kart_adi": "Ağabey ve Erkek Kardeş",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/20",
+          "bolum": 20,
+          "kart_adi": "Geleceğin Anıları",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/21",
+          "bolum": 21,
+          "kart_adi": "Günümüzden 2000 Yıl Önceki Senden",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/22",
+          "bolum": 22,
+          "kart_adi": "Çözünme",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/23",
+          "bolum": 23,
+          "kart_adi": "Gün Batımı Kızıllığı",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/24",
+          "bolum": 24,
+          "kart_adi": "Haysiyet",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/25",
+          "bolum": 25,
+          "kart_adi": "Sonun Gecesi",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/26",
+          "bolum": 26,
+          "kart_adi": "Hain",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/27",
+          "bolum": 27,
+          "kart_adi": "Geçmişe Dair",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/28",
+          "bolum": 28,
+          "kart_adi": "İnsanlığın Şafağı",
+          "sezon": 4
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/29",
+          "bolum": 88,
+          "kart_adi": "Final Sezonu 3. Kısım"
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/30",
+          "bolum": 89,
+          "kart_adi": "Final Sezonu 4. Kısım"
         }
       ],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "favorim": true,
+      "id": "attack-on-titan",
+      "ilerleme": null,
+      "izlendi_son": 89,
+      "kapak": "/assets/kapak/attack-on-titan-720.webp",
+      "kapak_kaynagi": "https://www.empireposter.de/Attack-on-Titan-Poster-Key-Art",
+      "kapak_kucuk": "/assets/kapak/attack-on-titan-360.webp",
+      "kisa_aciklama": "Duvarların ardında başlayan bir hayatta kalma hikâyesi.",
+      "not": "MÜq",
+      "not_spoiler": false,
+      "puan": 10,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
           "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         },
         {
           "ad": "2. Sezon",
           "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         },
         {
           "ad": "3. Sezon",
           "bolum_sayisi": 22,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         },
         {
           "ad": "Final Sezonu",
           "bolum_sayisi": 28,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         },
         {
           "ad": "Final özel bölümleri",
           "bolum_sayisi": 2,
-          "puan": null,
-          "ozel": true
+          "ozel": true,
+          "puan": null
         }
       ],
-      "izlendi_son": 89,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 10,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "Eren sayonara",
-      "begendiklerim_spoiler": false,
-      "not": "MÜq",
-      "not_spoiler": false,
-      "bolumler": [
-        {
-          "sezon": 1,
-          "bolum": 1,
-          "kart_adi": "Günümüzden 2000 Yıl Sonraki Sana",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/1"
-        },
-        {
-          "sezon": 1,
-          "bolum": 2,
-          "kart_adi": "O Gün",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/2"
-        },
-        {
-          "sezon": 1,
-          "bolum": 3,
-          "kart_adi": "Umutsuzluğun Ortasında Belirsiz Bir Işık",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/3"
-        },
-        {
-          "sezon": 1,
-          "bolum": 4,
-          "kart_adi": "Mezuniyet Gecesi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/4"
-        },
-        {
-          "sezon": 1,
-          "bolum": 5,
-          "kart_adi": "İlk Muharebe",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/5"
-        },
-        {
-          "sezon": 1,
-          "bolum": 6,
-          "kart_adi": "Kızın Gözünden Dünya",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/6"
-        },
-        {
-          "sezon": 1,
-          "bolum": 7,
-          "kart_adi": "Küçük Bir Kılıç",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/7"
-        },
-        {
-          "sezon": 1,
-          "bolum": 8,
-          "kart_adi": "Onun Kalp Atışını Duyabilirim",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/8"
-        },
-        {
-          "sezon": 1,
-          "bolum": 9,
-          "kart_adi": "Sol Kol Nerede",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/9"
-        },
-        {
-          "sezon": 1,
-          "bolum": 10,
-          "kart_adi": "Cevap",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/10"
-        },
-        {
-          "sezon": 1,
-          "bolum": 11,
-          "kart_adi": "Simge",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/11"
-        },
-        {
-          "sezon": 1,
-          "bolum": 12,
-          "kart_adi": "Yara",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/12"
-        },
-        {
-          "sezon": 1,
-          "bolum": 13,
-          "kart_adi": "Temel İhtiyaçlar",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/13"
-        },
-        {
-          "sezon": 1,
-          "bolum": 14,
-          "kart_adi": "Gözlerinin İçine Bakamazsın",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/14"
-        },
-        {
-          "sezon": 1,
-          "bolum": 15,
-          "kart_adi": "Özel Harekat Bölüğü",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/15"
-        },
-        {
-          "sezon": 1,
-          "bolum": 16,
-          "kart_adi": "Şimdi Ne Yapmalı?",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/16"
-        },
-        {
-          "sezon": 1,
-          "bolum": 17,
-          "kart_adi": "Dişi Dev",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/17"
-        },
-        {
-          "sezon": 1,
-          "bolum": 18,
-          "kart_adi": "Dev Ağaçlar Ormanı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/18"
-        },
-        {
-          "sezon": 1,
-          "bolum": 19,
-          "kart_adi": "Isırık",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/19"
-        },
-        {
-          "sezon": 1,
-          "bolum": 20,
-          "kart_adi": "Erwin Smith",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/20"
-        },
-        {
-          "sezon": 1,
-          "bolum": 21,
-          "kart_adi": "Bitirici Darbe",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/21"
-        },
-        {
-          "sezon": 1,
-          "bolum": 22,
-          "kart_adi": "Mağlup Edilmiş",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/22"
-        },
-        {
-          "sezon": 1,
-          "bolum": 23,
-          "kart_adi": "Gülümseme",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/23"
-        },
-        {
-          "sezon": 1,
-          "bolum": 24,
-          "kart_adi": "Merhamet",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/24"
-        },
-        {
-          "sezon": 1,
-          "bolum": 25,
-          "kart_adi": "Sur",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/1/episode/25"
-        },
-        {
-          "sezon": 2,
-          "bolum": 1,
-          "kart_adi": "Canavar Dev",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/1"
-        },
-        {
-          "sezon": 2,
-          "bolum": 2,
-          "kart_adi": "Ben Geldim",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/2"
-        },
-        {
-          "sezon": 2,
-          "bolum": 3,
-          "kart_adi": "Güneybatıya Doğru",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/3"
-        },
-        {
-          "sezon": 2,
-          "bolum": 4,
-          "kart_adi": "Asker",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/4"
-        },
-        {
-          "sezon": 2,
-          "bolum": 5,
-          "kart_adi": "Historia",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/5"
-        },
-        {
-          "sezon": 2,
-          "bolum": 6,
-          "kart_adi": "Savaşçı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/6"
-        },
-        {
-          "sezon": 2,
-          "bolum": 7,
-          "kart_adi": "Yakın Dövüş",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/7"
-        },
-        {
-          "sezon": 2,
-          "bolum": 8,
-          "kart_adi": "Avcılar",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/8"
-        },
-        {
-          "sezon": 2,
-          "bolum": 9,
-          "kart_adi": "Gedik",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/9"
-        },
-        {
-          "sezon": 2,
-          "bolum": 10,
-          "kart_adi": "Çocuklar",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/10"
-        },
-        {
-          "sezon": 2,
-          "bolum": 11,
-          "kart_adi": "Hücum",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/11"
-        },
-        {
-          "sezon": 2,
-          "bolum": 12,
-          "kart_adi": "Çığlık",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/2/episode/12"
-        },
-        {
-          "sezon": 3,
-          "bolum": 1,
-          "kart_adi": "Duman İşareti",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/1"
-        },
-        {
-          "sezon": 3,
-          "bolum": 2,
-          "kart_adi": "Acı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/2"
-        },
-        {
-          "sezon": 3,
-          "bolum": 3,
-          "kart_adi": "Eski Hikâye",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/3"
-        },
-        {
-          "sezon": 3,
-          "bolum": 4,
-          "kart_adi": "Güven",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/4"
-        },
-        {
-          "sezon": 3,
-          "bolum": 5,
-          "kart_adi": "Yanıt",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/5"
-        },
-        {
-          "sezon": 3,
-          "bolum": 6,
-          "kart_adi": "Günah",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/6"
-        },
-        {
-          "sezon": 3,
-          "bolum": 7,
-          "kart_adi": "İstek",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/7"
-        },
-        {
-          "sezon": 3,
-          "bolum": 8,
-          "kart_adi": "Orvud Bölgesi Surlarının Dışı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/8"
-        },
-        {
-          "sezon": 3,
-          "bolum": 9,
-          "kart_adi": "Surların Hâkimi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/9"
-        },
-        {
-          "sezon": 3,
-          "bolum": 10,
-          "kart_adi": "Dostlar",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/10"
-        },
-        {
-          "sezon": 3,
-          "bolum": 11,
-          "kart_adi": "Seyirci",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/11"
-        },
-        {
-          "sezon": 3,
-          "bolum": 12,
-          "kart_adi": "Suru Geri Alma Operasyonu Gecesi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/12"
-        },
-        {
-          "sezon": 3,
-          "bolum": 13,
-          "kart_adi": "Her Şeyin Başladığı Şehir",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/13"
-        },
-        {
-          "sezon": 3,
-          "bolum": 14,
-          "kart_adi": "Yıldırım Mızrağı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/14"
-        },
-        {
-          "sezon": 3,
-          "bolum": 15,
-          "kart_adi": "Düşüş",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/15"
-        },
-        {
-          "sezon": 3,
-          "bolum": 16,
-          "kart_adi": "Mükemmel Oyun",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/16"
-        },
-        {
-          "sezon": 3,
-          "bolum": 17,
-          "kart_adi": "Kahraman",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/17"
-        },
-        {
-          "sezon": 3,
-          "bolum": 18,
-          "kart_adi": "Gece Yarısı Güneşi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/18"
-        },
-        {
-          "sezon": 3,
-          "bolum": 19,
-          "kart_adi": "Bodrum Kat",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/19"
-        },
-        {
-          "sezon": 3,
-          "bolum": 20,
-          "kart_adi": "O Gün",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/20"
-        },
-        {
-          "sezon": 3,
-          "bolum": 21,
-          "kart_adi": "Saldırı Devi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/21"
-        },
-        {
-          "sezon": 3,
-          "bolum": 22,
-          "kart_adi": "Surların Ötesi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/3/episode/22"
-        },
-        {
-          "sezon": 4,
-          "bolum": 1,
-          "kart_adi": "Denizin Ötesi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/1"
-        },
-        {
-          "sezon": 4,
-          "bolum": 2,
-          "kart_adi": "Gece Yarısı Treni",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/2"
-        },
-        {
-          "sezon": 4,
-          "bolum": 3,
-          "kart_adi": "Umut Kapısı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/3"
-        },
-        {
-          "sezon": 4,
-          "bolum": 4,
-          "kart_adi": "Elden Ele",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/4"
-        },
-        {
-          "sezon": 4,
-          "bolum": 5,
-          "kart_adi": "Savaş İlanı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/5"
-        },
-        {
-          "sezon": 4,
-          "bolum": 6,
-          "kart_adi": "Savaş Çekiçli Dev",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/6"
-        },
-        {
-          "sezon": 4,
-          "bolum": 7,
-          "kart_adi": "Saldırı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/7"
-        },
-        {
-          "sezon": 4,
-          "bolum": 8,
-          "kart_adi": "Suikast Kurşunu",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/8"
-        },
-        {
-          "sezon": 4,
-          "bolum": 9,
-          "kart_adi": "Gönüllü Askerler",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/9"
-        },
-        {
-          "sezon": 4,
-          "bolum": 10,
-          "kart_adi": "Sert Tartışma",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/10"
-        },
-        {
-          "sezon": 4,
-          "bolum": 11,
-          "kart_adi": "Sahtekâr",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/11"
-        },
-        {
-          "sezon": 4,
-          "bolum": 12,
-          "kart_adi": "Yol Gösterenler",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/12"
-        },
-        {
-          "sezon": 4,
-          "bolum": 13,
-          "kart_adi": "Ormanın Çocukları",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/13"
-        },
-        {
-          "sezon": 4,
-          "bolum": 14,
-          "kart_adi": "Hiddet",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/14"
-        },
-        {
-          "sezon": 4,
-          "bolum": 15,
-          "kart_adi": "Yegâne Kurtuluş",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/15"
-        },
-        {
-          "sezon": 4,
-          "bolum": 16,
-          "kart_adi": "Yer ve Gök",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/16"
-        },
-        {
-          "sezon": 4,
-          "bolum": 17,
-          "kart_adi": "Yargı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/17"
-        },
-        {
-          "sezon": 4,
-          "bolum": 18,
-          "kart_adi": "Oyuna Getirmek",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/18"
-        },
-        {
-          "sezon": 4,
-          "bolum": 19,
-          "kart_adi": "Ağabey ve Erkek Kardeş",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/19"
-        },
-        {
-          "sezon": 4,
-          "bolum": 20,
-          "kart_adi": "Geleceğin Anıları",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/20"
-        },
-        {
-          "sezon": 4,
-          "bolum": 21,
-          "kart_adi": "Günümüzden 2000 Yıl Önceki Senden",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/21"
-        },
-        {
-          "sezon": 4,
-          "bolum": 22,
-          "kart_adi": "Çözünme",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/22"
-        },
-        {
-          "sezon": 4,
-          "bolum": 23,
-          "kart_adi": "Gün Batımı Kızıllığı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/23"
-        },
-        {
-          "sezon": 4,
-          "bolum": 24,
-          "kart_adi": "Haysiyet",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/24"
-        },
-        {
-          "sezon": 4,
-          "bolum": 25,
-          "kart_adi": "Sonun Gecesi",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/25"
-        },
-        {
-          "sezon": 4,
-          "bolum": 26,
-          "kart_adi": "Hain",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/26"
-        },
-        {
-          "sezon": 4,
-          "bolum": 27,
-          "kart_adi": "Geçmişe Dair",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/27"
-        },
-        {
-          "sezon": 4,
-          "bolum": 28,
-          "kart_adi": "İnsanlığın Şafağı",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/28"
-        },
-        {
-          "bolum": 88,
-          "kart_adi": "Final Sezonu 3. Kısım",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/29"
-        },
-        {
-          "bolum": 89,
-          "kart_adi": "Final Sezonu 4. Kısım",
-          "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin/season/4/episode/30"
-        }
-      ],
-      "replikler": [],
-      "kapak_kaynagi": "https://www.empireposter.de/Attack-on-Titan-Poster-Key-Art",
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l4FGJNp2v7ZKs5oVW",
-      "favorim": true,
-      "bolum_puani": 10,
-      "bolum_kartlari": true,
-      "animecix_adresi": "https://animecix.tv/titles/25/shingeki-no-kyojin",
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/attack-on-titan-360.webp",
-      "bitirme_sayisi": 3
+      "vitrin": true,
+      "vitrin_gif": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.gif",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-attack-on-titan-shingeki-no-kyojin-l4FGJNp2v7ZKs5oVW",
+      "vitrin_sira": 2,
+      "vitrin_video": "https://media.giphy.com/media/l4FGJNp2v7ZKs5oVW/giphy.mp4",
+      "wallpaperlar": [
+        {
+          "ad": "Surların içindeki şehir",
+          "gorsel": "https://wp.theringer.com/wp-content/uploads/2017/04/Adult-Swim-2-scaled.jpg"
+        },
+        {
+          "ad": "Shiganshina",
+          "gorsel": "https://m.media-amazon.com/images/M/MV5BOWRhNzNkNTMtOTA3NS00OTEzLWE4NTYtMzE4MzI2NGUwNDFiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+        }
+      ]
     },
     {
       "ad": "No Game No Life",
-      "id": "no-game-no-life",
-      "kapak": "/assets/kapak/no-game-no-life-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/jHYOKDdRbq1EjmV6m86waw/1200x675.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "favorim": true,
+      "id": "no-game-no-life",
+      "ilerleme": null,
+      "izlendi_son": 12,
+      "kapak": "/assets/kapak/no-game-no-life-720.webp",
+      "kapak_kucuk": "/assets/kapak/no-game-no-life-360.webp",
       "kisa_aciklama": "Sora ve Shiro, her anlaşmazlığın oyunla çözüldüğü bir dünyaya gider.",
-      "vitrin_video": "",
-      "vitrin_gif": "https://media1.tenor.com/m/5dprh004PB0AAAAd/ngnl-no-game-no-life.gif",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 10,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": true,
+      "vitrin_gif": "https://media1.tenor.com/m/5dprh004PB0AAAAd/ngnl-no-game-no-life.gif",
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/ngnl-no-game-no-life-shiro-sora-anime-gif-17083390",
       "vitrin_sira": 7,
+      "vitrin_video": "",
       "wallpaperlar": [
         {
           "ad": "Sora ve Shiro · Gün batımı",
@@ -754,44 +779,57 @@
           "ad": "Sora ve Shiro",
           "gorsel": "https://images5.alphacoders.com/863/863329.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 12,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 10,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "vitrin_hareket_kaynagi": "https://tenor.com/view/ngnl-no-game-no-life-shiro-sora-anime-gif-17083390",
-      "favorim": true,
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/no-game-no-life-360.webp"
+      ]
     },
     {
       "ad": "Mushoku Tensei: Jobless Reincarnation",
-      "id": "mushoku-tensei",
-      "kapak": "/assets/kapak/mushoku-tensei-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/7350/mushoku-tensei-jobless-reincarnation",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/WqemSmdoajUIgFRxcUJrww/1200x675.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "bekliyorum",
+      "durum_araliklari": [],
+      "favorim": true,
+      "id": "mushoku-tensei",
+      "ilerleme": null,
+      "izlendi_son": 61,
+      "kapak": "/assets/kapak/mushoku-tensei-720.webp",
+      "kapak_kucuk": "/assets/kapak/mushoku-tensei-360.webp",
       "kisa_aciklama": "Rudeus, büyüyle dolu bir dünyada hayatına yeniden başlar.",
-      "vitrin_video": "",
-      "vitrin_gif": "https://media1.tenor.com/m/GPdGxMp4I-IAAAAd/mushoku-tensei.gif",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 10,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 23,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 14,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": true,
+      "vitrin_gif": "https://media1.tenor.com/m/GPdGxMp4I-IAAAAd/mushoku-tensei.gif",
+      "vitrin_hareket_kaynagi": "https://tenor.com/view/mushoku-tensei-gif-19911826",
       "vitrin_sira": 8,
+      "vitrin_video": "",
       "wallpaperlar": [
         {
           "ad": "Vadide yolculuk",
@@ -801,57 +839,49 @@
           "ad": "Roxy ve Rudeus",
           "gorsel": "https://images6.alphacoders.com/140/1401538.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 23,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 14,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 61,
-      "durum_araliklari": [],
-      "durum": "bekliyorum",
-      "puan": 10,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "vitrin_hareket_kaynagi": "https://tenor.com/view/mushoku-tensei-gif-19911826",
-      "favorim": true,
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7350/mushoku-tensei-jobless-reincarnation",
-      "kapak_kucuk": "/assets/kapak/mushoku-tensei-360.webp"
+      ]
     },
     {
       "ad": "Solo Leveling",
-      "id": "solo-leveling",
-      "kapak": "/assets/kapak/solo-leveling-720.webp",
       "banner": "https://m.media-amazon.com/images/S/pv-target-images/867bffab6d19057576e4cbd402c2829b1178b127f6e73b2c3c2c967aefa473f0.png",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "id": "solo-leveling",
+      "ilerleme": null,
+      "izlendi_son": 25,
+      "kapak": "/assets/kapak/solo-leveling-720.webp",
+      "kapak_kucuk": "/assets/kapak/solo-leveling-360.webp",
       "kisa_aciklama": "Sung Jinwoo, tek başına güçlenebildiği bir sistemle karşılaşır.",
-      "vitrin_video": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.gif",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 9,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": true,
+      "vitrin_gif": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.gif",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/solo-leveling-sololeveling-sungjinwoo-oslvSrWto7YdaJ8seR",
       "vitrin_sira": 4,
+      "vitrin_video": "https://media.giphy.com/media/oslvSrWto7YdaJ8seR/giphy.mp4",
       "wallpaperlar": [
         {
           "ad": "2. sezon tanıtım görseli",
@@ -861,49 +891,66 @@
           "ad": "Jinwoo’nun gücü",
           "gorsel": "https://images4.alphacoders.com/138/thumb-1920-1389533.png"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 25,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 9,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/solo-leveling-sololeveling-sungjinwoo-oslvSrWto7YdaJ8seR",
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/solo-leveling-360.webp"
+      ]
     },
     {
       "ad": "Naruto",
-      "id": "naruto",
-      "kapak": "/assets/kapak/naruto-720.webp",
       "banner": "https://m.media-amazon.com/images/M/MV5BZWZhODUxYmItYzcxYS00ZWJlLTg3YzUtMjM5MWI2NzZhNThmXkEyXkFqcGc%40._V1_.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "id": "naruto",
+      "ilerleme": null,
+      "izlendi_son": 220,
+      "kapak": "/assets/kapak/naruto-720.webp",
+      "kapak_kucuk": "/assets/kapak/naruto-360.webp",
       "kisa_aciklama": "",
-      "vitrin_video": "",
-      "vitrin_gif": "",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 6,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 35,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 48,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 48,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 48,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "5. Sezon",
+          "bolum_sayisi": 41,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": false,
+      "vitrin_gif": "",
       "vitrin_sira": null,
+      "vitrin_video": "",
       "wallpaperlar": [
         {
           "ad": "Takım 7",
@@ -913,66 +960,169 @@
           "ad": "Naruto, Sasuke ve Sakura",
           "gorsel": "https://wallpaperbat.com/img/123414667-sakura-naruto-sasuke-5k-wallpaper.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 35,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 48,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 48,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 48,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "5. Sezon",
-          "bolum_sayisi": 41,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 220,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 6,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/naruto-360.webp"
+      ]
     },
     {
       "ad": "Naruto: Shippuden",
-      "id": "naruto-shippuden",
-      "kapak": "/assets/kapak/naruto-shippuden-720.webp",
       "banner": "https://m.media-amazon.com/images/M/MV5BYTdiYzdlYWQtMzliNy00NzE4LTk3NjQtMDllMmI3ZTk3MWQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
+      "id": "naruto-shippuden",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/naruto-shippuden-720.webp",
+      "kapak_kucuk": "/assets/kapak/naruto-shippuden-360.webp",
       "kisa_aciklama": "Naruto, uzun bir eğitimin ardından Gizli Yaprak Köyü’ne döner.",
-      "vitrin_video": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.gif",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 7,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 32,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 21,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 18,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 17,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "5. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "6. Sezon",
+          "bolum_sayisi": 31,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "7. Sezon",
+          "bolum_sayisi": 8,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "8. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "9. Sezon",
+          "bolum_sayisi": 21,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "10. Sezon",
+          "bolum_sayisi": 25,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "11. Sezon",
+          "bolum_sayisi": 21,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "12. Sezon",
+          "bolum_sayisi": 33,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "13. Sezon",
+          "bolum_sayisi": 20,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "14. Sezon",
+          "bolum_sayisi": 25,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "15. Sezon",
+          "bolum_sayisi": 28,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "16. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "17. Sezon",
+          "bolum_sayisi": 11,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "18. Sezon",
+          "bolum_sayisi": 21,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "19. Sezon",
+          "bolum_sayisi": 20,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "20. Sezon",
+          "bolum_sayisi": 45,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "21. Sezon",
+          "bolum_sayisi": 21,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "22. Sezon",
+          "bolum_sayisi": 21,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": true,
+      "vitrin_gif": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.gif",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO",
       "vitrin_sira": 6,
+      "vitrin_video": "https://media.giphy.com/media/xUPN3pIUBlPTWWAXLO/giphy.mp4",
       "wallpaperlar": [
         {
           "ad": "Naruto: Shippuden tanıtım görseli",
@@ -982,169 +1132,56 @@
           "ad": "Gizli Yaprak Köyü’nde gün batımı",
           "gorsel": "https://m.media-amazon.com/images/M/MV5BYTdiYzdlYWQtMzliNy00NzE4LTk3NjQtMDllMmI3ZTk3MWQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 32,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 21,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 18,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 17,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "5. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "6. Sezon",
-          "bolum_sayisi": 31,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "7. Sezon",
-          "bolum_sayisi": 8,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "8. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "9. Sezon",
-          "bolum_sayisi": 21,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "10. Sezon",
-          "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "11. Sezon",
-          "bolum_sayisi": 21,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "12. Sezon",
-          "bolum_sayisi": 33,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "13. Sezon",
-          "bolum_sayisi": 20,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "14. Sezon",
-          "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "15. Sezon",
-          "bolum_sayisi": 28,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "16. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "17. Sezon",
-          "bolum_sayisi": 11,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "18. Sezon",
-          "bolum_sayisi": 21,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "19. Sezon",
-          "bolum_sayisi": 20,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "20. Sezon",
-          "bolum_sayisi": 45,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "21. Sezon",
-          "bolum_sayisi": 21,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "22. Sezon",
-          "bolum_sayisi": 21,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 7,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/naruto-shippuden-xUPN3pIUBlPTWWAXLO",
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/naruto-shippuden-360.webp"
+      ]
     },
     {
       "ad": "Tokyo Ghoul",
-      "id": "tokyo-ghoul",
-      "kapak": "/assets/kapak/tokyo-ghoul-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/xRNfpg7hGWC72FhEc6vkmc8N6Rw.jpg",
       "banner_odagi": "orta",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "biraktim",
+      "durum_araliklari": [],
+      "favorim": false,
+      "id": "tokyo-ghoul",
+      "ilerleme": null,
+      "izlendi_son": 24,
+      "kapak": "/assets/kapak/tokyo-ghoul-720.webp",
+      "kapak_kucuk": "/assets/kapak/tokyo-ghoul-360.webp",
       "kisa_aciklama": "Ken Kaneki’nin hayatı, Tokyo’nun gizli dünyasıyla karşılaştığında değişir.",
-      "vitrin_video": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.gif",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 8,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": 9
+        },
+        {
+          "ad": "2. Sezon · √A",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": 9
+        },
+        {
+          "ad": "3. Sezon · :re",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": true,
+      "vitrin_gif": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.gif",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-tokyo-ghoul-kaneki-4EEV2sRFfQiPfoITqA",
       "vitrin_sira": 9,
+      "vitrin_video": "https://media.giphy.com/media/4EEV2sRFfQiPfoITqA/giphy.mp4",
       "wallpaperlar": [
         {
           "ad": "Ken Kaneki",
@@ -1154,55 +1191,55 @@
           "ad": "Tokyo Ghoul karakterleri",
           "gorsel": "https://image.tmdb.org/t/p/original/xRNfpg7hGWC72FhEc6vkmc8N6Rw.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon · √A",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon · :re",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 8,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/funimation-tokyo-ghoul-kaneki-4EEV2sRFfQiPfoITqA",
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/tokyo-ghoul-360.webp"
+      ]
     },
     {
       "ad": "Sword Art Online",
-      "id": "sword-art-online",
-      "kapak": "/assets/kapak/sword-art-online-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/60/sword-art-online",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/SW_2-cU_nAO3pj-hc1WXyA/1200x675.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
+      "id": "sword-art-online",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/sword-art-online-720.webp",
+      "kapak_kucuk": "/assets/kapak/sword-art-online-360.webp",
       "kisa_aciklama": "",
-      "vitrin_video": "",
-      "vitrin_gif": "",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 8,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "3. Sezon · Alicization",
+          "bolum_sayisi": 47,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": false,
+      "vitrin_gif": "",
       "vitrin_sira": null,
+      "vitrin_video": "",
       "wallpaperlar": [
         {
           "ad": "Sword Art Online tanıtım görseli",
@@ -1212,55 +1249,66 @@
           "ad": "Kirito ve Asuna",
           "gorsel": "https://anihonetwallpaper.com/image/2015/12/25531_SwordArt_Online_PC.jpg"
         }
+      ]
+    },
+    {
+      "ad": "That Time I Got Reincarnated as a Slime",
+      "banner": "https://static.deltiasgaming.com/2025/01/That-time-I-got-Reincarnated-as-a-Slime.jpg",
+      "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [
+        {
+          "baslangic": 49,
+          "bitis": 96,
+          "durum": "izlemedim"
+        }
       ],
+      "id": "tensei-slime",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/tensei-slime-720.webp",
+      "kapak_kucuk": "/assets/kapak/tensei-slime-360.webp",
+      "kisa_aciklama": "",
+      "not": "",
+      "not_spoiler": false,
+      "puan": null,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": 8
         },
         {
           "ad": "2. Sezon",
           "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": 5
         },
         {
-          "ad": "3. Sezon · Alicization",
-          "bolum_sayisi": 47,
-          "puan": null,
-          "ozel": false
+          "ad": "3. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
         }
       ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 8,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/60/sword-art-online",
-      "kapak_kucuk": "/assets/kapak/sword-art-online-360.webp"
-    },
-    {
-      "ad": "That Time I Got Reincarnated as a Slime",
-      "id": "tensei-slime",
-      "kapak": "/assets/kapak/tensei-slime-720.webp",
-      "banner": "https://static.deltiasgaming.com/2025/01/That-time-I-got-Reincarnated-as-a-Slime.jpg",
-      "banner_odagi": "",
-      "kisa_aciklama": "",
-      "vitrin_video": "",
-      "vitrin_gif": "",
       "vitrin": false,
+      "vitrin_gif": "",
       "vitrin_sira": null,
+      "vitrin_video": "",
       "wallpaperlar": [
         {
           "ad": "Tempest’e tepeden bakış",
@@ -1270,66 +1318,63 @@
           "ad": "Kiraz çiçekleri",
           "gorsel": "https://cdn.imgchest.com/files/345xcrnpwg7.png"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 24,
-          "puan": 8,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 24,
-          "puan": 5,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [
-        {
-          "baslangic": 49,
-          "bitis": 96,
-          "durum": "izlemedim"
-        }
-      ],
-      "durum": "",
-      "puan": null,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/tensei-slime-360.webp"
+      ]
     },
     {
       "ad": "Re:ZERO -Starting Life in Another World-",
-      "id": "re-zero",
-      "kapak": "/assets/kapak/re-zero-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/7325/rezero-kara-hajimeru-isekai-seikatsu",
       "banner": "https://image.tmdb.org/t/p/w1280/9yrr6ubLv7uaOeHv890mVe1HNGn.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
+      "favorim": true,
+      "id": "re-zero",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/re-zero-720.webp",
+      "kapak_kucuk": "/assets/kapak/re-zero-360.webp",
       "kisa_aciklama": "Subaru, kendini başka bir dünyada ve tekrarlanan bir yolculuğun içinde bulur.",
-      "vitrin_video": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.mp4",
-      "vitrin_gif": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.gif",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 10,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 25,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 19,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": true,
+      "vitrin_gif": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.gif",
+      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/crunchyroll-anime-emilia-rezero-oUiNHDuAilCZreysVH",
       "vitrin_sira": 5,
+      "vitrin_video": "https://media.giphy.com/media/oUiNHDuAilCZreysVH/giphy.mp4",
       "wallpaperlar": [
         {
           "ad": "Re:ZERO tanıtım görseli",
@@ -1339,63 +1384,42 @@
           "ad": "Re:ZERO karakterleri",
           "gorsel": "https://rogueshogunate.wordpress.com/wp-content/uploads/2020/07/illustration.png?w=1920"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 16,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 19,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 10,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "vitrin_hareket_kaynagi": "https://giphy.com/gifs/crunchyroll-anime-emilia-rezero-oUiNHDuAilCZreysVH",
-      "favorim": true,
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7325/rezero-kara-hajimeru-isekai-seikatsu",
-      "kapak_kucuk": "/assets/kapak/re-zero-360.webp"
+      ]
     },
     {
       "ad": "Akame ga Kill!",
-      "id": "akame-ga-kill",
-      "kapak": "/assets/kapak/akame-ga-kill-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/jWt2HV6xgIFHtx3UwCvFaQ/1200x675.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "id": "akame-ga-kill",
+      "ilerleme": null,
+      "izlendi_son": 24,
+      "kapak": "/assets/kapak/akame-ga-kill-720.webp",
+      "kapak_kucuk": "/assets/kapak/akame-ga-kill-360.webp",
       "kisa_aciklama": "",
-      "vitrin_video": "",
-      "vitrin_gif": "",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 9,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": false,
+      "vitrin_gif": "",
       "vitrin_sira": null,
+      "vitrin_video": "",
       "wallpaperlar": [
         {
           "ad": "Akame ga Kill! tanıtım görseli",
@@ -1405,42 +1429,54 @@
           "ad": "Night Raid",
           "gorsel": "https://images6.alphacoders.com/126/thumb-1920-1262863.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 24,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 9,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/akame-ga-kill-360.webp"
+      ]
     },
     {
       "ad": "Arifureta: From Commonplace to World's Strongest",
-      "id": "arifureta",
-      "kapak": "/assets/kapak/arifureta-720.webp",
       "banner": "https://is1-ssl.mzstatic.com/image/thumb/tVsGxvrCJmUq2WeuG56pTA/1200x675.jpg",
       "banner_odagi": "",
+      "begendiklerim": "",
+      "begendiklerim_spoiler": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
+      "id": "arifureta",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/arifureta-720.webp",
+      "kapak_kucuk": "/assets/kapak/arifureta-360.webp",
       "kisa_aciklama": "",
-      "vitrin_video": "",
-      "vitrin_gif": "",
+      "not": "",
+      "not_spoiler": false,
+      "puan": 6.5,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 16,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
       "vitrin": false,
+      "vitrin_gif": "",
       "vitrin_sira": null,
+      "vitrin_video": "",
       "wallpaperlar": [
         {
           "ad": "Arifureta tanıtım görseli",
@@ -1450,52 +1486,42 @@
           "ad": "Ormandaki karşılaşma",
           "gorsel": "https://cdn.wallpapersafari.com/76/3/9iVoaN.png"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 16,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 6.5,
-      "ilerleme": null,
-      "son_izleme": "",
-      "begendiklerim": "",
-      "begendiklerim_spoiler": false,
-      "not": "",
-      "not_spoiler": false,
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/arifureta-360.webp"
+      ]
     },
     {
       "ad": "Cyberpunk: Edgerunners",
-      "id": "cyberpunk-edgerunners",
-      "kapak": "/assets/kapak/cyberpunk-edgerunners-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/10535/cyberpunk-edgerunners",
       "banner": "https://truth.bahamut.com.tw/s01/202209/ec1c120662f6213bf61319e53f01055b.JPG",
       "banner_odagi": "orta",
-      "kisa_aciklama": "David Martinez, Night City’de hayatta kalmak için bir edgerunner ekibine katılır. İkinci sezon aynı şehre yeni karakterlerle döner.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "bitirdim",
       "favorim": false,
+      "id": "cyberpunk-edgerunners",
+      "ilerleme": null,
+      "izlendi_son": 20,
+      "kapak": "/assets/kapak/cyberpunk-edgerunners-720.webp",
+      "kapak_kucuk": "/assets/kapak/cyberpunk-edgerunners-360.webp",
+      "kisa_aciklama": "David Martinez, Night City’de hayatta kalmak için bir edgerunner ekibine katılır. İkinci sezon aynı şehre yeni karakterlerle döner.",
+      "puan": null,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 10,
+          "ozel": false,
+          "puan": 9
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 10,
+          "ozel": false,
+          "puan": 7
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "David Martinez · Night City",
@@ -1509,42 +1535,36 @@
           "ad": "Cyberpunk: Edgerunners 2 · Tanıtım karesi",
           "gorsel": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQbirCsWVCI6KteFKAH_UhTt01voBeIQQz6-2QMSBCOgMcm7no90b3Xb-29-QcikHbBGLH_SDblhMOCA7c3YU1W9aBqSEvrCDo_wiQrXdJNavjuYwDh8_6A3PCupIPeXVpIMq1I-F7-p-N866KDjAht5N.jpg?r=2b4"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 10,
-          "puan": 9,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 10,
-          "puan": 7,
-          "ozel": false
-        }
-      ],
-      "puan": null,
-      "durum": "bitirdim",
-      "izlendi_son": 20,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/10535/cyberpunk-edgerunners",
-      "kapak_kucuk": "/assets/kapak/cyberpunk-edgerunners-360.webp"
+      ]
     },
     {
       "ad": "Neon Genesis Evangelion",
-      "id": "neon-genesis-evangelion",
-      "kapak": "/assets/kapak/neon-genesis-evangelion-720.webp",
       "banner": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2019/06/eva-1-e1561068576500.png",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Shinji Ikari, Tokyo-3’ü Melekler’e karşı savunmak için Evangelion Unit-01’in pilotu olur.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "neon-genesis-evangelion",
+      "ilerleme": null,
+      "izlendi_son": 26,
+      "kapak": "/assets/kapak/neon-genesis-evangelion-720.webp",
+      "kapak_kucuk": "/assets/kapak/neon-genesis-evangelion-360.webp",
+      "kisa_aciklama": "Shinji Ikari, Tokyo-3’ü Melekler’e karşı savunmak için Evangelion Unit-01’in pilotu olur.",
+      "puan": 9,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 26,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Unit-01 · Tokyo-3",
@@ -1554,36 +1574,42 @@
           "ad": "Unit-01 · Hangar",
           "gorsel": "https://m.media-amazon.com/images/M/MV5BNjJhYjU1Y2UtMDVlZC00YjE3LWI1ZTMtODM3Y2QwYTgxMTNiXkEyXkFqcGc%40._V1_.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 26,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 26,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 9,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/neon-genesis-evangelion-360.webp"
+      ]
     },
     {
       "ad": "Jigokuraku (Hell’s Paradise)",
-      "id": "jigokuraku",
-      "kapak": "/assets/kapak/jigokuraku-720.webp",
       "banner": "https://images.everyeye.it/img-notizie/hell-s-paradise-stagione-2-regista-makita-spiega-rapporto-gabimaru-sagiri-v3-854667.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Gabimaru ve Yamada Asaemon Sagiri, ölümsüzlük iksirini bulmak için Shinsenkyo adasına gider.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "sezon_bekliyorum",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "jigokuraku",
+      "ilerleme": null,
+      "izlendi_son": 25,
+      "kapak": "/assets/kapak/jigokuraku-720.webp",
+      "kapak_kucuk": "/assets/kapak/jigokuraku-360.webp",
+      "kisa_aciklama": "Gabimaru ve Yamada Asaemon Sagiri, ölümsüzlük iksirini bulmak için Shinsenkyo adasına gider.",
+      "puan": 9,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Gabimaru ve Sagiri · Shinsenkyo",
@@ -1593,42 +1619,103 @@
           "ad": "Gabimaru ve Sagiri · Karşılaşma",
           "gorsel": "https://a.storyblok.com/f/178900/1920x1080/f00c94ba3e/hell-s-paradise.jpg/m/filters%3Aquality%2895%29format%28webp%29"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 25,
-      "durum_araliklari": [],
-      "durum": "sezon_bekliyorum",
-      "puan": 9,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/jigokuraku-360.webp"
+      ]
     },
     {
       "ad": "One Piece",
-      "id": "one-piece",
-      "kapak": "/assets/kapak/one-piece-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/66/one-piece",
       "banner": "https://assets.st-note.com/production/uploads/images/207917988/rectangle_large_type_2_013576c7499f4d104305c88d1fe92b12.jpg?width=1280",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Monkey D. Luffy ve Hasır Şapka Korsanları, One Piece hazinesinin peşinde denizlere açılır.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "one-piece",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/one-piece-720.webp",
+      "kapak_kucuk": "/assets/kapak/one-piece-360.webp",
+      "kisa_aciklama": "Monkey D. Luffy ve Hasır Şapka Korsanları, One Piece hazinesinin peşinde denizlere açılır.",
+      "puan": 3,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "East Blue",
+          "bolum_sayisi": 61,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Alabasta",
+          "bolum_sayisi": 74,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Sky Island",
+          "bolum_sayisi": 71,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Water 7",
+          "bolum_sayisi": 119,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Thriller Bark",
+          "bolum_sayisi": 59,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Summit War",
+          "bolum_sayisi": 132,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Fish-Man Island",
+          "bolum_sayisi": 58,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Dressrosa",
+          "bolum_sayisi": 172,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Whole Cake Island",
+          "bolum_sayisi": 143,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Wano Country",
+          "bolum_sayisi": 199,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Egghead",
+          "bolum_sayisi": 67,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Elbaph",
+          "bolum_sayisi": 25,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Luffy · Deniz ufku",
@@ -1638,103 +1725,37 @@
           "ad": "Hasır Şapka Korsanları · Egghead",
           "gorsel": "https://m.economictimes.com/thumb/msid-107784296%2Cwidth-1600%2Cheight-900%2Cresizemode-4%2Cimgsize-121680/one-piece-episode-1094-delving-into-egghead-islands-enigma-and-kumas-past.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "East Blue",
-          "bolum_sayisi": 61,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Alabasta",
-          "bolum_sayisi": 74,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Sky Island",
-          "bolum_sayisi": 71,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Water 7",
-          "bolum_sayisi": 119,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Thriller Bark",
-          "bolum_sayisi": 59,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Summit War",
-          "bolum_sayisi": 132,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Fish-Man Island",
-          "bolum_sayisi": 58,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Dressrosa",
-          "bolum_sayisi": 172,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Whole Cake Island",
-          "bolum_sayisi": 143,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Wano Country",
-          "bolum_sayisi": 199,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Egghead",
-          "bolum_sayisi": 67,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Elbaph",
-          "bolum_sayisi": 25,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 3,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/66/one-piece",
-      "kapak_kucuk": "/assets/kapak/one-piece-360.webp"
+      ]
     },
     {
       "ad": "Horimiya",
-      "id": "horimiya",
-      "kapak": "/assets/kapak/horimiya-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/7506/horimiya",
       "banner": "https://a.storyblok.com/f/178900/753x424/b3f7c940d5/5613020fd810987f648dd1a2abebe55c1613407065_main.jpg/m/filters%3Aquality%2895%29format%28webp%29",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Kyōko Hori ve Izumi Miyamura, okul dışında birbirlerinin farklı yönlerini tanıdıkça yakınlaşır.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "horimiya",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/horimiya-720.webp",
+      "kapak_kucuk": "/assets/kapak/horimiya-360.webp",
+      "kisa_aciklama": "Kyōko Hori ve Izumi Miyamura, okul dışında birbirlerinin farklı yönlerini tanıdıkça yakınlaşır.",
+      "puan": 8,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Hori ve Miyamura · İlkbahar",
@@ -1744,37 +1765,60 @@
           "ad": "Hori ve Miyamura · Tanıtım görseli",
           "gorsel": "https://media.senscritique.com/media/000019993146/0/horimiya.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 8,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7506/horimiya",
-      "kapak_kucuk": "/assets/kapak/horimiya-360.webp"
+      ]
     },
     {
       "ad": "Demon Slayer: Kimetsu no Yaiba",
-      "id": "demon-slayer",
-      "kapak": "/assets/kapak/demon-slayer-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/frMxATi8pteVphmPbMk2sueTORj.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Tanjirō Kamado, kız kardeşi Nezuko’yu yeniden insan yapmanın yolunu ararken iblis avcılarına katılır.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "demon-slayer",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/demon-slayer-720.webp",
+      "kapak_kucuk": "/assets/kapak/demon-slayer-360.webp",
+      "kisa_aciklama": "Tanjirō Kamado, kız kardeşi Nezuko’yu yeniden insan yapmanın yolunu ararken iblis avcılarına katılır.",
+      "puan": 7,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 26,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Mugen Train",
+          "bolum_sayisi": 7,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Entertainment District",
+          "bolum_sayisi": 11,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Swordsmith Village",
+          "bolum_sayisi": 11,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Hashira Training",
+          "bolum_sayisi": 8,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Tanjirō ve Nezuko · Gece",
@@ -1784,60 +1828,54 @@
           "ad": "Tanjirō ve Nezuko · Ay ışığı",
           "gorsel": "https://akm-img-a-in.tosshub.com/sites/itgaming/resources/202505/image-2025-05-10t162129485100525043720.jpeg?size=1200%3A675"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 26,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Mugen Train",
-          "bolum_sayisi": 7,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Entertainment District",
-          "bolum_sayisi": 11,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Swordsmith Village",
-          "bolum_sayisi": 11,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Hashira Training",
-          "bolum_sayisi": 8,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 7,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/demon-slayer-360.webp"
+      ]
     },
     {
       "ad": "The Rising of the Shield Hero (Tate no Yuusha no Nariagari)",
-      "id": "the-rising-of-the-shield-hero",
-      "kapak": "/assets/kapak/the-rising-of-the-shield-hero-720.webp",
       "banner": "https://wallpapercat.com/w/middle-retina/c/d/d/1646519-3840x2160-desktop-4k-the-rising-of-the-shield-hero-wallpaper.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Başka bir dünyaya çağrılan Naofumi, Kalkan Kahramanı olarak Raphtalia ve Filo’yla birlikte yaklaşan Dalgalar’a karşı koyar.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "the-rising-of-the-shield-hero",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/the-rising-of-the-shield-hero-720.webp",
+      "kapak_kucuk": "/assets/kapak/the-rising-of-the-shield-hero-360.webp",
+      "kisa_aciklama": "Başka bir dünyaya çağrılan Naofumi, Kalkan Kahramanı olarak Raphtalia ve Filo’yla birlikte yaklaşan Dalgalar’a karşı koyar.",
+      "puan": null,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 25,
+          "ozel": false,
+          "puan": 10
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": 4
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "4. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Naofumi ve Raphtalia",
@@ -1847,54 +1885,36 @@
           "ad": "Kalkan Kahramanı ve ekibi",
           "gorsel": "https://www.baltana.com/files/wallpapers-26/The-Rising-of-The-Shield-Hero-Anime-Novel-HQ-Background-Wallpaper-83725.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 25,
-          "puan": 10,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 13,
-          "puan": 4,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": null,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/the-rising-of-the-shield-hero-360.webp"
+      ]
     },
     {
       "ad": "The Amazing Digital Circus (TADC)",
-      "id": "the-amazing-digital-circus",
-      "kapak": "/assets/kapak/the-amazing-digital-circus-720.webp",
       "banner": "https://static.wixstatic.com/media/84ed6a_e3bac825d5c140a4a665ba898b3ff51b~mv2.png",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Pomni, Caine’in yönettiği tuhaf bir dijital sirkte mahsur kalır ve oradan çıkmanın bir yolunu arar.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "the-amazing-digital-circus",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/the-amazing-digital-circus-720.webp",
+      "kapak_kucuk": "/assets/kapak/the-amazing-digital-circus-360.webp",
+      "kisa_aciklama": "Pomni, Caine’in yönettiği tuhaf bir dijital sirkte mahsur kalır ve oradan çıkmanın bir yolunu arar.",
+      "puan": 10,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 9,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Sirkin ekibi",
@@ -1904,36 +1924,45 @@
           "ad": "Sirkin sahnesi",
           "gorsel": "https://static.wixstatic.com/media/84ed6a_81e08fbb05a948ab9528be205a147792~mv2.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 9,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 10,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/the-amazing-digital-circus-360.webp"
+      ]
     },
     {
       "ad": "Lord of Mysteries",
-      "id": "lord-of-mysteries",
-      "kapak": "/assets/kapak/lord-of-mysteries-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/1KFT9OWPSehLkUuq6W5x2ji4aMp.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Gizemli bir dünyada Klein Moretti olarak uyanan Zhou Mingrui, okült güçlerin ve gizli cemiyetlerin izini sürer.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "biraktim",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "lord-of-mysteries",
+      "ilerleme": {
+        "bolum": 8,
+        "sezon": 1
+      },
+      "izlendi_son": 7,
+      "kapak": "/assets/kapak/lord-of-mysteries-720.webp",
+      "kapak_kucuk": "/assets/kapak/lord-of-mysteries-360.webp",
+      "kisa_aciklama": "Gizemli bir dünyada Klein Moretti olarak uyanan Zhou Mingrui, okült güçlerin ve gizli cemiyetlerin izini sürer.",
+      "puan": 7,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "Özel bölümler",
+          "bolum_sayisi": 3,
+          "ozel": true,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Klein Moretti",
@@ -1943,45 +1972,51 @@
           "ad": "Dikey seri görseli",
           "gorsel": "https://static.wikia.nocookie.net/lord-of-the-mystery/images/d/de/Donghua_Key_Visual_Episode_13.jpeg/revision/latest/scale-to-width-down/1200?cb=20250913032757"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Özel bölümler",
-          "bolum_sayisi": 3,
-          "puan": null,
-          "ozel": true
-        }
-      ],
-      "izlendi_son": 7,
-      "durum_araliklari": [],
-      "durum": "biraktim",
-      "puan": 7,
-      "ilerleme": {
-        "sezon": 1,
-        "bolum": 8
-      },
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/lord-of-mysteries-360.webp"
+      ]
     },
     {
       "ad": "To Your Eternity (Fumetsu no Anata e)",
-      "id": "to-your-eternity",
-      "kapak": "/assets/kapak/to-your-eternity-720.webp",
       "banner": "https://image.tmdb.org/t/p/original/bR95oAEjGFITq7gJrskNSeGqZnX.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Biçim değiştirebilen ölümsüz Fushi, yolculuğunda tanıştığı insanlardan bağ kurmayı ve kayıpla yaşamayı öğrenir.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "biraktim",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "to-your-eternity",
+      "ilerleme": {
+        "bolum": 7,
+        "sezon": 3
+      },
+      "izlendi_son": 46,
+      "kapak": "/assets/kapak/to-your-eternity-720.webp",
+      "kapak_kucuk": "/assets/kapak/to-your-eternity-360.webp",
+      "kisa_aciklama": "Biçim değiştirebilen ölümsüz Fushi, yolculuğunda tanıştığı insanlardan bağ kurmayı ve kayıpla yaşamayı öğrenir.",
+      "puan": null,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 20,
+          "ozel": false,
+          "puan": 8
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 20,
+          "ozel": false,
+          "puan": 8
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 22,
+          "ozel": false,
+          "puan": 5
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Fushi ve açık gökyüzü",
@@ -1991,51 +2026,37 @@
           "ad": "Ormanın içindeki karşılaşma",
           "gorsel": "https://store.crunchyroll.com/on/demandware.static/-/Sites-crunchyroll-master-catalog/default/dw34e40652/images/7630017516817_7630017518262-screenshot-3_5.png"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 20,
-          "puan": 8,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 20,
-          "puan": 8,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 22,
-          "puan": 5,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 46,
-      "durum_araliklari": [],
-      "durum": "biraktim",
-      "puan": null,
-      "ilerleme": {
-        "sezon": 3,
-        "bolum": 7
-      },
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/to-your-eternity-360.webp"
+      ]
     },
     {
       "ad": "Tunshi Xingkong (Swallowed Star)",
-      "id": "tunshi-xingkong",
-      "kapak": "/assets/kapak/tunshi-xingkong-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/7565/tunshi-xingkong",
       "banner": "https://q6.itc.cn/images01/20251105/2283eebacdee47578cafc9295e17d146.jpeg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Luo Feng, canavarların tehdit ettiği Dünya’da savaşçı olur ve yolculuğu uzaya kadar uzanır.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "biraktim",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "tunshi-xingkong",
+      "ilerleme": null,
+      "izlendi_son": 165,
+      "kapak": "/assets/kapak/tunshi-xingkong-720.webp",
+      "kapak_kucuk": "/assets/kapak/tunshi-xingkong-360.webp",
+      "kisa_aciklama": "Luo Feng, canavarların tehdit ettiği Dünya’da savaşçı olur ve yolculuğu uzaya kadar uzanır.",
+      "puan": 9.5,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "Ana seri",
+          "bolum_sayisi": 253,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Luo Feng’in zırhı",
@@ -2045,37 +2066,221 @@
           "ad": "Luo Feng ve ateş",
           "gorsel": "https://pic.bstarstatic.com/ugc/3bcf220591c0e8ef4b0cc8398dd8525b.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "Ana seri",
-          "bolum_sayisi": 253,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 165,
-      "durum_araliklari": [],
-      "durum": "biraktim",
-      "puan": 9.5,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/7565/tunshi-xingkong",
-      "kapak_kucuk": "/assets/kapak/tunshi-xingkong-360.webp"
+      ]
     },
     {
       "ad": "Ling Long: Incarnation (Ling Cage)",
-      "id": "ling-long",
-      "kapak": "/assets/kapak/ling-long-720.webp",
+      "alternatif_ad": "Ling Cage",
+      "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation",
       "banner": "https://image.tmdb.org/t/p/original/cfugnMhtD79pkkb3Qd5gkIckB8h.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Yeryüzü yaşanmaz hâle gelince hayatta kalanlar, havadaki Deniz Feneri’ne sığınır. Mark ve ekibi kaynak bulmak için yeniden yüzeye iner.",
-      "vitrin": false,
+      "bolum_kartlari": true,
+      "bolumler": [
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/1",
+          "bolum": 1,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/h3qReK3EYxU1Sb3VrPPNqoYh4t9.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/2",
+          "bolum": 2,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/cgn3bBj9dyMAAPiHqp1YZUpOb9D.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/3",
+          "bolum": 3,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/vYRPyqee7ojFJv4P7tU2jqQvNfk.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/4",
+          "bolum": 4,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/c6IznvSUSHjyQQf2enjU4frM6By.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/5",
+          "bolum": 5,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/lhZu0ITQSRFB2BlDVwxZ1plIcp1.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/6",
+          "bolum": 6,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/4j3B5hyFdXvZrgv5CbeQSBQozcK.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/7",
+          "bolum": 7,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/zeGJHYKKJqEY6vlaiR4lbIeCSf7.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/8",
+          "bolum": 8,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/2tMksvuLUKufkRcvB9KFMw0vJp8.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/9",
+          "bolum": 9,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/fuJxUqkGSYL10vDwA6P72KPGXiO.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/10",
+          "bolum": 10,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/j89wbFUlKd2v2lcqOZ32JAB6AZ4.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/11",
+          "bolum": 11,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/14ek3EcTQhnM4osnIFTHAByXvHc.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/12",
+          "bolum": 12,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/9FZQJwPa5mLFuPtU6V1k19SiWwY.jpg",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/14",
+          "bolum": 13,
+          "kart_adi": "Final · 1. Kısım",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/15",
+          "bolum": 14,
+          "kart_adi": "Final · 2. Kısım",
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/1",
+          "bolum": 1,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/4CWYbmHTuwFoHqbuLLkcgT1X58I.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/2",
+          "bolum": 2,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/5EcoSA2ZRjj3kejeY5HzIyjuge0.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/3",
+          "bolum": 3,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/a8vubY5KgtwtYHJiUfbo4LkWfpG.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/4",
+          "bolum": 4,
+          "durum": "izliyorum",
+          "izleme_adresi": "https://www.youtube.com/watch?v=frxmGl3HN8U",
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/2NJKj2UJVyLdTJTKWu8NAao5oOv.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/5",
+          "bolum": 5,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/3Ll41VE8ctOUkXXbS076HFmWSsD.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/6",
+          "bolum": 6,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/fxLCtnOaGoLMiZEFGuF6n5MHbqS.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/7",
+          "bolum": 7,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/tCqSFBPaNT1EhUxcf28fkZe7pDK.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/8",
+          "bolum": 8,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/os3nDX5GjxFvRspqVNMiU3oPRI3.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/9",
+          "bolum": 9,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/pYmsiUJOTntFfI8xi8zv7UEy8yS.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/10",
+          "bolum": 10,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/t1oNqsxSlvdJSkvAQv5nRkkNggR.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/11",
+          "bolum": 11,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/3v0AZPmzxAyKG0GxYRoO3SPb3T1.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/12",
+          "bolum": 12,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w300/9u9dNQa4yFzDrNRIHOn4EsI8IIT.jpg",
+          "sezon": 2
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/16",
+          "bolum": 27
+        }
+      ],
+      "durum": "izliyorum",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "ling-long",
+      "ilerleme": {
+        "bolum": 4,
+        "sezon": 2
+      },
+      "izlendi_son": 17,
+      "kapak": "/assets/kapak/ling-long-720.webp",
+      "kapak_kucuk": "/assets/kapak/ling-long-360.webp",
+      "kisa_aciklama": "Yeryüzü yaşanmaz hâle gelince hayatta kalanlar, havadaki Deniz Feneri’ne sığınır. Mark ve ekibi kaynak bulmak için yeniden yüzeye iner.",
+      "puan": 10,
+      "replikler": [],
+      "seri_basligi": "Ling Long: Incarnation",
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 14,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w185/mEYJWjyCEF7suf55uUVl7jVATL2.jpg",
+          "ozel": false,
+          "puan": 10
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w185/1Uv2lzIf8kyd3X5ripSIuRAkOjD.jpg",
+          "ozel": false,
+          "puan": 7
+        },
+        {
+          "ad": "1. Sezon özel bölümü",
+          "bolum_sayisi": 1,
+          "kart_gorseli": "https://image.tmdb.org/t/p/w185/mEYJWjyCEF7suf55uUVl7jVATL2.jpg",
+          "ozel": true,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Deniz Feneri’nin altında",
@@ -2089,221 +2294,48 @@
           "ad": "Bai Yuekui",
           "gorsel": "https://i0.hdslb.com/bfs/bangumi/image/e8b82ecc0fbd7c69a1e0a84a0f74c1da7bc85cfd.png"
         }
-      ],
+      ]
+    },
+    {
+      "ad": "Made in Abyss",
+      "banner": "https://m.media-amazon.com/images/M/MV5BYTA2NGRlZjYtMzVhOS00M2MwLWE5ZjMtMzhlN2JhYTRmMjIxXkEyXkFqcGc%40._V1_.jpg",
+      "banner_odagi": "orta",
+      "bolumler": [],
+      "durum": "",
+      "durum_araliklari": [],
+      "favorim": false,
+      "id": "made-in-abyss",
+      "ilerleme": null,
+      "izlendi_son": null,
+      "kapak": "/assets/kapak/made-in-abyss-720.webp",
+      "kapak_kucuk": "/assets/kapak/made-in-abyss-360.webp",
+      "kisa_aciklama": "Riko ve robot çocuk Reg, Riko’nun annesini aramak için Abyss’in keşfedilmemiş katmanlarına iner.",
+      "puan": 8.75,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 14,
-          "puan": 10,
+          "bolum_sayisi": 13,
           "ozel": false,
-          "kart_gorseli": "https://image.tmdb.org/t/p/w185/mEYJWjyCEF7suf55uUVl7jVATL2.jpg"
+          "puan": null
         },
         {
           "ad": "2. Sezon",
           "bolum_sayisi": 12,
-          "puan": 7,
           "ozel": false,
-          "kart_gorseli": "https://image.tmdb.org/t/p/w185/1Uv2lzIf8kyd3X5ripSIuRAkOjD.jpg"
+          "puan": null
         },
         {
-          "ad": "1. Sezon özel bölümü",
+          "ad": "Dawn of the Deep Soul (film)",
           "bolum_sayisi": 1,
-          "puan": null,
           "ozel": true,
-          "kart_gorseli": "https://image.tmdb.org/t/p/w185/mEYJWjyCEF7suf55uUVl7jVATL2.jpg"
+          "puan": null
         }
       ],
-      "izlendi_son": 17,
-      "durum_araliklari": [],
-      "durum": "izliyorum",
-      "puan": 10,
-      "ilerleme": {
-        "sezon": 2,
-        "bolum": 4
-      },
-      "son_izleme": "",
-      "bolumler": [
-        {
-          "sezon": 1,
-          "bolum": 1,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/1",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/h3qReK3EYxU1Sb3VrPPNqoYh4t9.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 2,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/2",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/cgn3bBj9dyMAAPiHqp1YZUpOb9D.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 3,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/3",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/vYRPyqee7ojFJv4P7tU2jqQvNfk.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 4,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/4",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/c6IznvSUSHjyQQf2enjU4frM6By.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 5,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/5",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/lhZu0ITQSRFB2BlDVwxZ1plIcp1.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 6,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/6",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/4j3B5hyFdXvZrgv5CbeQSBQozcK.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 7,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/7",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/zeGJHYKKJqEY6vlaiR4lbIeCSf7.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 8,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/8",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/2tMksvuLUKufkRcvB9KFMw0vJp8.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 9,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/9",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/fuJxUqkGSYL10vDwA6P72KPGXiO.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 10,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/10",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/j89wbFUlKd2v2lcqOZ32JAB6AZ4.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 11,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/11",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/14ek3EcTQhnM4osnIFTHAByXvHc.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 12,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/12",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/9FZQJwPa5mLFuPtU6V1k19SiWwY.jpg"
-        },
-        {
-          "sezon": 1,
-          "bolum": 13,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/14",
-          "kart_adi": "Final · 1. Kısım"
-        },
-        {
-          "sezon": 1,
-          "bolum": 14,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/15",
-          "kart_adi": "Final · 2. Kısım"
-        },
-        {
-          "sezon": 2,
-          "bolum": 1,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/1",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/4CWYbmHTuwFoHqbuLLkcgT1X58I.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 2,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/2",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/5EcoSA2ZRjj3kejeY5HzIyjuge0.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 3,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/3",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/a8vubY5KgtwtYHJiUfbo4LkWfpG.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 4,
-          "durum": "izliyorum",
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/4",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/2NJKj2UJVyLdTJTKWu8NAao5oOv.jpg",
-          "izleme_adresi": "https://www.youtube.com/watch?v=frxmGl3HN8U"
-        },
-        {
-          "sezon": 2,
-          "bolum": 5,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/5",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/3Ll41VE8ctOUkXXbS076HFmWSsD.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 6,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/6",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/fxLCtnOaGoLMiZEFGuF6n5MHbqS.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 7,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/7",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/tCqSFBPaNT1EhUxcf28fkZe7pDK.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 8,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/8",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/os3nDX5GjxFvRspqVNMiU3oPRI3.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 9,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/9",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/pYmsiUJOTntFfI8xi8zv7UEy8yS.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 10,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/10",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/t1oNqsxSlvdJSkvAQv5nRkkNggR.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 11,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/11",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/3v0AZPmzxAyKG0GxYRoO3SPb3T1.jpg"
-        },
-        {
-          "sezon": 2,
-          "bolum": 12,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/2/episode/12",
-          "kart_gorseli": "https://image.tmdb.org/t/p/w300/9u9dNQa4yFzDrNRIHOn4EsI8IIT.jpg"
-        },
-        {
-          "bolum": 27,
-          "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation/season/1/episode/16"
-        }
-      ],
-      "replikler": [],
       "sezonlu_duzen": true,
-      "bolum_kartlari": true,
-      "animecix_adresi": "https://animecix.tv/titles/10869/ling-long-incarnation",
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "seri_basligi": "Ling Long: Incarnation",
-      "alternatif_ad": "Ling Cage",
-      "kapak_kucuk": "/assets/kapak/ling-long-360.webp"
-    },
-    {
-      "ad": "Made in Abyss",
-      "id": "made-in-abyss",
-      "kapak": "/assets/kapak/made-in-abyss-720.webp",
-      "banner": "https://m.media-amazon.com/images/M/MV5BYTA2NGRlZjYtMzVhOS00M2MwLWE5ZjMtMzhlN2JhYTRmMjIxXkEyXkFqcGc%40._V1_.jpg",
-      "banner_odagi": "orta",
-      "kisa_aciklama": "Riko ve robot çocuk Reg, Riko’nun annesini aramak için Abyss’in keşfedilmemiş katmanlarına iner.",
       "vitrin": false,
-      "favorim": false,
       "wallpaperlar": [
         {
           "ad": "Riko ve Reg uçurumun başında",
@@ -2313,48 +2345,37 @@
           "ad": "Abyss’in şelaleleri",
           "gorsel": "https://wallpaper.forfun.com/fetch/09/093c2f4b3cea16976fc0d219c9182ac7.jpeg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "Dawn of the Deep Soul (film)",
-          "bolum_sayisi": 1,
-          "puan": null,
-          "ozel": true
-        }
-      ],
-      "izlendi_son": null,
-      "durum_araliklari": [],
-      "durum": "",
-      "puan": 8.75,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/made-in-abyss-360.webp"
+      ]
     },
     {
       "ad": "GATE: Thus the JSDF Fought There!",
-      "id": "gate",
-      "kapak": "/assets/kapak/gate-720.webp",
       "banner": "https://picfiles.alphacoders.com/159/thumb-1920-159946.png",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Tokyo’da başka bir dünyaya açılan bir geçit ortaya çıkınca Yōji Itami ve ekibi, geçidin ardındaki toprakları keşfe çıkar.",
-      "vitrin": false,
+      "bitirme_sayisi": 2,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "gate",
+      "ilerleme": null,
+      "izlendi_son": 24,
+      "kapak": "/assets/kapak/gate-720.webp",
+      "kapak_kucuk": "/assets/kapak/gate-360.webp",
+      "kisa_aciklama": "Tokyo’da başka bir dünyaya açılan bir geçit ortaya çıkınca Yōji Itami ve ekibi, geçidin ardındaki toprakları keşfe çıkar.",
+      "puan": 8,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Itami, Rory, Lelei ve Tuka",
@@ -2364,747 +2385,727 @@
           "ad": "GATE tanıtım görseli",
           "gorsel": "https://is1-ssl.mzstatic.com/image/thumb/Xy1U88H4zplqGgknNnD8nw/1200x675.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 24,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 8,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/gate-360.webp",
-      "bitirme_sayisi": 2
+      ]
     },
     {
       "ad": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "id": "reborn-as-a-space-mercenary",
-      "kapak": "/assets/kapak/reborn-as-a-space-mercenary-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
       "banner": "https://a.storyblok.com/f/178900/960x540/8a85b5ef48/reborn-as-a-space-mercenary.jpg/m/filters%3Aquality%2895%29format%28webp%29",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Hiro kendini en sevdiği oyundaki uzay gemisinin kokpitinde bulur ve geçimini paralı askerlik yaparak sağlamaya karar verir.",
-      "vitrin": false,
+      "bolumler": [
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/1",
+          "bolum": 1,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/2",
+          "bolum": 2,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/3",
+          "bolum": 3,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/4",
+          "bolum": 4,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/5",
+          "bolum": 5,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/6",
+          "bolum": 6,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/7",
+          "bolum": 7,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/8",
+          "bolum": 8,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/9",
+          "bolum": 9,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/10",
+          "bolum": 10,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/11",
+          "bolum": 11,
+          "sezon": 1
+        }
+      ],
+      "durum": "izliyorum",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "reborn-as-a-space-mercenary",
+      "ilerleme": null,
+      "izlendi_son": 10,
+      "kapak": "/assets/kapak/reborn-as-a-space-mercenary-720.webp",
+      "kapak_kucuk": "/assets/kapak/reborn-as-a-space-mercenary-360.webp",
+      "kisa_aciklama": "Hiro kendini en sevdiği oyundaki uzay gemisinin kokpitinde bulur ve geçimini paralı askerlik yaparak sağlamaya karar verir.",
+      "puan": 8,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! · Tanıtım görseli",
           "gorsel": "https://a.storyblok.com/f/178900/960x540/8a85b5ef48/reborn-as-a-space-mercenary.jpg/m/filters%3Aquality%2895%29format%28webp%29"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 10,
-      "durum_araliklari": [],
-      "durum": "izliyorum",
-      "puan": 8,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [
-        {
-          "sezon": 1,
-          "bolum": 1,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/1"
-        },
-        {
-          "sezon": 1,
-          "bolum": 2,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/2"
-        },
-        {
-          "sezon": 1,
-          "bolum": 3,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/3"
-        },
-        {
-          "sezon": 1,
-          "bolum": 4,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/4"
-        },
-        {
-          "sezon": 1,
-          "bolum": 5,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/5"
-        },
-        {
-          "sezon": 1,
-          "bolum": 6,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/6"
-        },
-        {
-          "sezon": 1,
-          "bolum": 7,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/7"
-        },
-        {
-          "sezon": 1,
-          "bolum": 8,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/8"
-        },
-        {
-          "sezon": 1,
-          "bolum": 9,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/9"
-        },
-        {
-          "sezon": 1,
-          "bolum": 10,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/10"
-        },
-        {
-          "sezon": 1,
-          "bolum": 11,
-          "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship/season/1/episode/11"
-        }
-      ],
-      "replikler": [],
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/13448/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
-      "kapak_kucuk": "/assets/kapak/reborn-as-a-space-mercenary-360.webp"
+      ]
     },
     {
       "ad": "A Wild Last Boss Appeared!",
-      "id": "a-wild-last-boss-appeared",
-      "kapak": "/assets/kapak/a-wild-last-boss-appeared-720.webp",
+      "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared",
       "banner": "https://image.tmdb.org/t/p/w1280/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Bir oyuncu, yönettiği kanatlı hükümdar Lufas olarak iki yüz yıl sonra gözlerini açar.",
-      "vitrin": false,
+      "bolumler": [
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/1",
+          "bolum": 1,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/2",
+          "bolum": 2,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/3",
+          "bolum": 3,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/4",
+          "bolum": 4,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/5",
+          "bolum": 5,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/6",
+          "bolum": 6,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/7",
+          "bolum": 7,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/8",
+          "bolum": 8,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/9",
+          "bolum": 9,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/10",
+          "bolum": 10,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/11",
+          "bolum": 11,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/12",
+          "bolum": 12,
+          "sezon": 1
+        }
+      ],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
       "favorim": false,
+      "id": "a-wild-last-boss-appeared",
+      "ilerleme": null,
+      "izlendi_son": 12,
+      "kapak": "/assets/kapak/a-wild-last-boss-appeared-720.webp",
+      "kapak_kucuk": "/assets/kapak/a-wild-last-boss-appeared-360.webp",
+      "kisa_aciklama": "Bir oyuncu, yönettiği kanatlı hükümdar Lufas olarak iki yüz yıl sonra gözlerini açar.",
+      "puan": 7,
+      "replikler": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": 7
+        }
+      ],
+      "sezonlu_duzen": true,
+      "son_izleme": "",
+      "tam_genis_banner": true,
+      "vitrin": false,
       "wallpaperlar": [
         {
           "ad": "A Wild Last Boss Appeared! · Tanıtım görseli",
           "gorsel": "https://image.tmdb.org/t/p/w1280/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg"
         }
+      ]
+    },
+    {
+      "ad": "Magical★Explorer",
+      "alternatif_ad": "Magical Explorer",
+      "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru",
+      "banner": "https://a.storyblok.com/f/178900/1460x821/f3085cc6a3/magical-explorer.jpg/m/1200x0/filters%3Aquality%2895%29format%28webp%29",
+      "banner_odagi": "orta",
+      "bolumler": [
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/1",
+          "bolum": 1,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/2",
+          "bolum": 2,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/3",
+          "bolum": 3,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/4",
+          "bolum": 4,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/5",
+          "bolum": 5,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/6",
+          "bolum": 6,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/7",
+          "bolum": 7,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/8",
+          "bolum": 8,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/9",
+          "bolum": 9,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/10",
+          "bolum": 10,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/11",
+          "bolum": 11,
+          "sezon": 1
+        }
       ],
+      "durum": "biraktim",
+      "durum_araliklari": [],
+      "favorim": false,
+      "id": "magical-explorer",
+      "ilerleme": null,
+      "izlendi_son": 2,
+      "kapak": "/assets/kapak/magical-explorer-720.webp",
+      "kapak_kucuk": "/assets/kapak/magical-explorer-360.webp",
+      "kisa_aciklama": "Bir oyunun yan karakteri olarak yeniden doğan Kousuke, oyun bilgisini kullanarak kendi yolunu çizer.",
+      "puan": 2,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 12,
-          "puan": 7,
-          "ozel": false
+          "bolum_sayisi": 13,
+          "ozel": false,
+          "puan": null
         }
       ],
-      "izlendi_son": 12,
-      "durum_araliklari": [],
-      "durum": "bitirdim",
-      "puan": 7,
-      "ilerleme": null,
-      "son_izleme": "",
-      "bolumler": [
-        {
-          "sezon": 1,
-          "bolum": 1,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/1"
-        },
-        {
-          "sezon": 1,
-          "bolum": 2,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/2"
-        },
-        {
-          "sezon": 1,
-          "bolum": 3,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/3"
-        },
-        {
-          "sezon": 1,
-          "bolum": 4,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/4"
-        },
-        {
-          "sezon": 1,
-          "bolum": 5,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/5"
-        },
-        {
-          "sezon": 1,
-          "bolum": 6,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/6"
-        },
-        {
-          "sezon": 1,
-          "bolum": 7,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/7"
-        },
-        {
-          "sezon": 1,
-          "bolum": 8,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/8"
-        },
-        {
-          "sezon": 1,
-          "bolum": 9,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/9"
-        },
-        {
-          "sezon": 1,
-          "bolum": 10,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/10"
-        },
-        {
-          "sezon": 1,
-          "bolum": 11,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/11"
-        },
-        {
-          "sezon": 1,
-          "bolum": 12,
-          "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared/season/1/episode/12"
-        }
-      ],
-      "replikler": [],
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "animecix_adresi": "https://animecix.tv/titles/12769/a-wild-last-boss-appeared",
-      "kapak_kucuk": "/assets/kapak/a-wild-last-boss-appeared-360.webp"
-    },
-    {
-      "id": "magical-explorer",
-      "ad": "Magical★Explorer",
-      "alternatif_ad": "Magical Explorer",
-      "puan": 2,
-      "kapak": "/assets/kapak/magical-explorer-720.webp",
-      "banner": "https://a.storyblok.com/f/178900/1460x821/f3085cc6a3/magical-explorer.jpg/m/1200x0/filters%3Aquality%2895%29format%28webp%29",
-      "banner_odagi": "orta",
-      "kisa_aciklama": "Bir oyunun yan karakteri olarak yeniden doğan Kousuke, oyun bilgisini kullanarak kendi yolunu çizer.",
       "vitrin": false,
-      "favorim": false,
       "wallpaperlar": [
         {
           "ad": "Magical★Explorer",
           "gorsel": "https://a.storyblok.com/f/178900/1460x821/f3085cc6a3/magical-explorer.jpg/m/1200x0/filters%3Aquality%2895%29format%28webp%29"
         }
+      ]
+    },
+    {
+      "ad": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+      "alternatif_ad": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+      "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
+      "banner": "https://static.animecorner.me/2022/06/trapped-in-a-dating-sim-episode-11-olivia-and-angelica.png",
+      "banner_odagi": "orta",
+      "bolumler": [
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/1",
+          "bolum": 1,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/2",
+          "bolum": 2,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/3",
+          "bolum": 3,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/4",
+          "bolum": 4,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/5",
+          "bolum": 5,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/6",
+          "bolum": 6,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/7",
+          "bolum": 7,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/8",
+          "bolum": 8,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/9",
+          "bolum": 9,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/10",
+          "bolum": 10,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/11",
+          "bolum": 11,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/12",
+          "bolum": 12,
+          "sezon": 1
+        }
       ],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "favorim": false,
+      "id": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
+      "ilerleme": null,
+      "izlendi_son": 12,
+      "kapak": "/assets/kapak/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-720.webp",
+      "kapak_kucuk": "/assets/kapak/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-360.webp",
+      "kisa_aciklama": "Leon, soyluların yönettiği bir flört oyununda sıradan bir karakter olarak hayatta kalmaya çalışır.",
+      "puan": 7,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": 7
         }
       ],
-      "izlendi_son": 2,
-      "durum": "biraktim",
-      "ilerleme": null,
-      "son_izleme": "",
-      "durum_araliklari": [],
-      "replikler": [],
-      "bolumler": [
-        {
-          "sezon": 1,
-          "bolum": 1,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/1"
-        },
-        {
-          "sezon": 1,
-          "bolum": 2,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/2"
-        },
-        {
-          "sezon": 1,
-          "bolum": 3,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/3"
-        },
-        {
-          "sezon": 1,
-          "bolum": 4,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/4"
-        },
-        {
-          "sezon": 1,
-          "bolum": 5,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/5"
-        },
-        {
-          "sezon": 1,
-          "bolum": 6,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/6"
-        },
-        {
-          "sezon": 1,
-          "bolum": 7,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/7"
-        },
-        {
-          "sezon": 1,
-          "bolum": 8,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/8"
-        },
-        {
-          "sezon": 1,
-          "bolum": 9,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/9"
-        },
-        {
-          "sezon": 1,
-          "bolum": 10,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/10"
-        },
-        {
-          "sezon": 1,
-          "bolum": 11,
-          "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru/season/1/episode/11"
-        }
-      ],
-      "animecix_adresi": "https://animecix.tv/titles/13555/magical★explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo,-game-chishiki-tsukatte-jiyuu-ni-ikiru",
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/magical-explorer-360.webp"
-    },
-    {
-      "id": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
-      "ad": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
-      "alternatif_ad": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
-      "puan": 7,
-      "kapak": "/assets/kapak/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-720.webp",
-      "banner": "https://static.animecorner.me/2022/06/trapped-in-a-dating-sim-episode-11-olivia-and-angelica.png",
-      "banner_odagi": "orta",
-      "kisa_aciklama": "Leon, soyluların yönettiği bir flört oyununda sıradan bir karakter olarak hayatta kalmaya çalışır.",
       "vitrin": false,
-      "favorim": false,
       "wallpaperlar": [
         {
           "ad": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
           "gorsel": "https://static.animecorner.me/2022/06/trapped-in-a-dating-sim-episode-11-olivia-and-angelica.png"
         }
+      ]
+    },
+    {
+      "ad": "Kumo desu ga, Nani ka?",
+      "alternatif_ad": "So I’m a Spider, So What?",
+      "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka",
+      "banner": "https://wegotthiscovered.com/wp-content/uploads/2022/08/so-im-a-spider-so-what3-1.jpg?w=1200",
+      "banner_odagi": "orta",
+      "bolumler": [
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/1",
+          "bolum": 1,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/2",
+          "bolum": 2,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/3",
+          "bolum": 3,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/4",
+          "bolum": 4,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/5",
+          "bolum": 5,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/6",
+          "bolum": 6,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/7",
+          "bolum": 7,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/8",
+          "bolum": 8,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/9",
+          "bolum": 9,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/10",
+          "bolum": 10,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/11",
+          "bolum": 11,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/12",
+          "bolum": 12,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/13",
+          "bolum": 13,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/14",
+          "bolum": 14,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/15",
+          "bolum": 15,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/16",
+          "bolum": 16,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/17",
+          "bolum": 17,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/18",
+          "bolum": 18,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/19",
+          "bolum": 19,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/20",
+          "bolum": 20,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/21",
+          "bolum": 21,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/22",
+          "bolum": 22,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/23",
+          "bolum": 23,
+          "sezon": 1
+        },
+        {
+          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/24",
+          "bolum": 24,
+          "sezon": 1
+        }
       ],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
+      "favorim": false,
+      "id": "kumo-desu-ga-nani-ka",
+      "ilerleme": null,
+      "izlendi_son": 24,
+      "kapak": "/assets/kapak/kumo-desu-ga-nani-ka-720.webp",
+      "kapak_kucuk": "/assets/kapak/kumo-desu-ga-nani-ka-360.webp",
+      "kisa_aciklama": "Bir labirentte örümcek olarak yeniden doğan bir öğrenci, tehlikelerle dolu yeni dünyasında güçlenmenin yollarını arar.",
+      "puan": 8.5,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
-          "bolum_sayisi": 12,
-          "puan": 7,
-          "ozel": false
+          "bolum_sayisi": 24,
+          "ozel": false,
+          "puan": null
         }
       ],
-      "izlendi_son": 12,
-      "durum": "bitirdim",
-      "ilerleme": null,
-      "son_izleme": "",
-      "durum_araliklari": [],
-      "replikler": [],
-      "bolumler": [
-        {
-          "sezon": 1,
-          "bolum": 1,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/1"
-        },
-        {
-          "sezon": 1,
-          "bolum": 2,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/2"
-        },
-        {
-          "sezon": 1,
-          "bolum": 3,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/3"
-        },
-        {
-          "sezon": 1,
-          "bolum": 4,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/4"
-        },
-        {
-          "sezon": 1,
-          "bolum": 5,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/5"
-        },
-        {
-          "sezon": 1,
-          "bolum": 6,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/6"
-        },
-        {
-          "sezon": 1,
-          "bolum": 7,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/7"
-        },
-        {
-          "sezon": 1,
-          "bolum": 8,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/8"
-        },
-        {
-          "sezon": 1,
-          "bolum": 9,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/9"
-        },
-        {
-          "sezon": 1,
-          "bolum": 10,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/10"
-        },
-        {
-          "sezon": 1,
-          "bolum": 11,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/11"
-        },
-        {
-          "sezon": 1,
-          "bolum": 12,
-          "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu/season/1/episode/12"
-        }
-      ],
-      "animecix_adresi": "https://animecix.tv/titles/9875/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu",
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-360.webp"
-    },
-    {
-      "id": "kumo-desu-ga-nani-ka",
-      "ad": "Kumo desu ga, Nani ka?",
-      "alternatif_ad": "So I’m a Spider, So What?",
-      "puan": 8.5,
-      "kapak": "/assets/kapak/kumo-desu-ga-nani-ka-720.webp",
-      "banner": "https://wegotthiscovered.com/wp-content/uploads/2022/08/so-im-a-spider-so-what3-1.jpg?w=1200",
-      "banner_odagi": "orta",
-      "kisa_aciklama": "Bir labirentte örümcek olarak yeniden doğan bir öğrenci, tehlikelerle dolu yeni dünyasında güçlenmenin yollarını arar.",
       "vitrin": false,
-      "favorim": false,
       "wallpaperlar": [
         {
           "ad": "Kumo desu ga, Nani ka?",
           "gorsel": "https://wegotthiscovered.com/wp-content/uploads/2022/08/so-im-a-spider-so-what3-1.jpg?w=1200"
         }
-      ],
+      ]
+    },
+    {
+      "ad": "Honzuki no Gekokujou",
+      "alternatif_ad": "Ascendance of a Bookworm",
+      "animecix_adresi": "https://animecix.tv/titles/9812/honzuki-no-gekokujou-shisho-ni-naru-tame-ni-wa-shudan-wo-erandeiraremasen",
+      "banner": "https://media.senscritique.com/media/000023699037/1200/ascendance_of_a_bookworm_4.jpg",
+      "banner_odagi": "orta",
+      "bolumler": [],
+      "durum": "biraktim",
+      "durum_araliklari": [],
+      "favorim": false,
+      "id": "honzuki-no-gekokujou",
+      "ilerleme": null,
+      "izlendi_son": 44,
+      "kapak": "/assets/kapak/honzuki-no-gekokujou-720.webp",
+      "kapak_kucuk": "/assets/kapak/honzuki-no-gekokujou-360.webp",
+      "kisa_aciklama": "Kitaplara tutkuyla bağlı Myne, kitapların çok az kişiye ulaştığı bir dünyada kendi kitaplarını yapmaya karar verir.",
+      "puan": 7.5,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
+          "bolum_sayisi": 14,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "3. Sezon",
+          "bolum_sayisi": 10,
+          "ozel": false,
+          "puan": null
+        },
+        {
+          "ad": "4. Sezon",
           "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         }
       ],
-      "izlendi_son": 24,
-      "durum": "bitirdim",
-      "ilerleme": null,
-      "son_izleme": "",
-      "durum_araliklari": [],
-      "replikler": [],
-      "bolumler": [
-        {
-          "sezon": 1,
-          "bolum": 1,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/1"
-        },
-        {
-          "sezon": 1,
-          "bolum": 2,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/2"
-        },
-        {
-          "sezon": 1,
-          "bolum": 3,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/3"
-        },
-        {
-          "sezon": 1,
-          "bolum": 4,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/4"
-        },
-        {
-          "sezon": 1,
-          "bolum": 5,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/5"
-        },
-        {
-          "sezon": 1,
-          "bolum": 6,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/6"
-        },
-        {
-          "sezon": 1,
-          "bolum": 7,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/7"
-        },
-        {
-          "sezon": 1,
-          "bolum": 8,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/8"
-        },
-        {
-          "sezon": 1,
-          "bolum": 9,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/9"
-        },
-        {
-          "sezon": 1,
-          "bolum": 10,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/10"
-        },
-        {
-          "sezon": 1,
-          "bolum": 11,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/11"
-        },
-        {
-          "sezon": 1,
-          "bolum": 12,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/12"
-        },
-        {
-          "sezon": 1,
-          "bolum": 13,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/13"
-        },
-        {
-          "sezon": 1,
-          "bolum": 14,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/14"
-        },
-        {
-          "sezon": 1,
-          "bolum": 15,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/15"
-        },
-        {
-          "sezon": 1,
-          "bolum": 16,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/16"
-        },
-        {
-          "sezon": 1,
-          "bolum": 17,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/17"
-        },
-        {
-          "sezon": 1,
-          "bolum": 18,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/18"
-        },
-        {
-          "sezon": 1,
-          "bolum": 19,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/19"
-        },
-        {
-          "sezon": 1,
-          "bolum": 20,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/20"
-        },
-        {
-          "sezon": 1,
-          "bolum": 21,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/21"
-        },
-        {
-          "sezon": 1,
-          "bolum": 22,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/22"
-        },
-        {
-          "sezon": 1,
-          "bolum": 23,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/23"
-        },
-        {
-          "sezon": 1,
-          "bolum": 24,
-          "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka/season/1/episode/24"
-        }
-      ],
-      "animecix_adresi": "https://animecix.tv/titles/7353/kumo-desu-ga,-nani-ka",
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/kumo-desu-ga-nani-ka-360.webp"
-    },
-    {
-      "id": "honzuki-no-gekokujou",
-      "ad": "Honzuki no Gekokujou",
-      "alternatif_ad": "Ascendance of a Bookworm",
-      "puan": 7.5,
-      "kapak": "/assets/kapak/honzuki-no-gekokujou-720.webp",
-      "banner": "https://media.senscritique.com/media/000023699037/1200/ascendance_of_a_bookworm_4.jpg",
-      "banner_odagi": "orta",
-      "kisa_aciklama": "Kitaplara tutkuyla bağlı Myne, kitapların çok az kişiye ulaştığı bir dünyada kendi kitaplarını yapmaya karar verir.",
       "vitrin": false,
-      "favorim": false,
       "wallpaperlar": [
         {
           "ad": "Honzuki no Gekokujou",
           "gorsel": "https://media.senscritique.com/media/000023699037/1200/ascendance_of_a_bookworm_4.jpg"
         }
-      ],
-      "sezonlar": [
-        {
-          "ad": "1. Sezon",
-          "bolum_sayisi": 14,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "2. Sezon",
-          "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "3. Sezon",
-          "bolum_sayisi": 10,
-          "puan": null,
-          "ozel": false
-        },
-        {
-          "ad": "4. Sezon",
-          "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
-        }
-      ],
-      "izlendi_son": 44,
-      "durum": "biraktim",
-      "ilerleme": null,
-      "son_izleme": "",
-      "durum_araliklari": [],
-      "replikler": [],
-      "bolumler": [],
-      "animecix_adresi": "https://animecix.tv/titles/9812/honzuki-no-gekokujou-shisho-ni-naru-tame-ni-wa-shudan-wo-erandeiraremasen",
-      "sezonlu_duzen": true,
-      "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/honzuki-no-gekokujou-360.webp"
+      ]
     },
     {
-      "id": "yakusoku-no-neverland",
       "ad": "Yakusoku no Neverland",
       "alternatif_ad": "The Promised Neverland",
-      "puan": 10,
-      "kapak": "/assets/kapak/yakusoku-no-neverland-720.webp",
       "banner": "/assets/kapak/yakusoku-no-neverland-banner.webp",
       "banner_odagi": "orta",
-      "kisa_aciklama": "Emma, Norman ve Ray, Grace Field yetimhanesinde mutlu bir hayat sürer. Bir gece öğrendikleri sır, onları diğer çocuklarla birlikte bir kaçış planı yapmaya zorlar.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "biraktim",
+      "durum_araliklari": [],
       "favorim": false,
-      "wallpaperlar": [],
+      "gecmis": [
+        {
+          "bolum": 5,
+          "sezon": 2,
+          "tarih": "2026-12-15"
+        }
+      ],
+      "id": "yakusoku-no-neverland",
+      "ilerleme": null,
+      "izlendi_son": 17,
+      "kapak": "/assets/kapak/yakusoku-no-neverland-720.webp",
+      "kapak_kucuk": "/assets/kapak/yakusoku-no-neverland-360.webp",
+      "kisa_aciklama": "Emma, Norman ve Ray, Grace Field yetimhanesinde mutlu bir hayat sürer. Bir gece öğrendikleri sır, onları diğer çocuklarla birlikte bir kaçış planı yapmaya zorlar.",
+      "puan": 10,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
           "bolum_sayisi": 12,
-          "puan": 10,
+          "kart_gorseli": "https://cenksolac.com/assets/kapak/yakusoku-no-neverland-s1.webp",
           "ozel": false,
-          "kart_gorseli": "https://cenksolac.com/assets/kapak/yakusoku-no-neverland-s1.webp"
+          "puan": 10
         },
         {
           "ad": "2. Sezon",
           "bolum_sayisi": 11,
-          "puan": 3.5,
+          "kart_gorseli": "https://cenksolac.com/assets/kapak/yakusoku-no-neverland-s2.webp",
           "ozel": false,
-          "kart_gorseli": "https://cenksolac.com/assets/kapak/yakusoku-no-neverland-s2.webp"
+          "puan": 3.5
         }
       ],
-      "izlendi_son": 17,
-      "durum": "biraktim",
-      "ilerleme": null,
-      "son_izleme": "",
-      "durum_araliklari": [],
-      "replikler": [],
-      "bolumler": [],
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "kapak_kucuk": "/assets/kapak/yakusoku-no-neverland-360.webp",
-      "gecmis": [
-        {
-          "tarih": "2026-12-15",
-          "sezon": 2,
-          "bolum": 5
-        }
-      ]
+      "vitrin": false,
+      "wallpaperlar": []
     },
     {
-      "id": "kamisama-hajimemashita",
       "ad": "Kamisama Hajimemashita",
       "alternatif_ad": "Kamisama Kiss",
-      "puan": null,
-      "kapak": "/assets/kapak/kamisama-hajimemashita.jpg",
-      "kapak_kucuk": "/assets/kapak/kamisama-hajimemashita.jpg",
       "banner": "/assets/kapak/kamisama-hajimemashita.jpg",
       "banner_odagi": "orta",
       "banner_yerlesimi": "portre",
-      "kisa_aciklama": "Evini kaybeden Nanami, tanıştığı bir yabancının teklifiyle bir tapınağa taşınır. Burada onu tilki ruhu Tomoe ve yeni görevleri bekler.",
-      "vitrin": false,
+      "bolumler": [],
+      "durum": "izliyorum",
+      "durum_araliklari": [],
       "favorim": false,
-      "wallpaperlar": [],
+      "gecmis": [
+        {
+          "bolum": 2,
+          "sezon": 1,
+          "tarih": "2026-12-16"
+        }
+      ],
+      "id": "kamisama-hajimemashita",
+      "ilerleme": {
+        "bolum": 3,
+        "sezon": 1
+      },
+      "izlendi_son": 2,
+      "kapak": "/assets/kapak/kamisama-hajimemashita.jpg",
+      "kapak_kucuk": "/assets/kapak/kamisama-hajimemashita.jpg",
+      "kisa_aciklama": "Evini kaybeden Nanami, tanıştığı bir yabancının teklifiyle bir tapınağa taşınır. Burada onu tilki ruhu Tomoe ve yeni görevleri bekler.",
+      "puan": null,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
           "bolum_sayisi": 13,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         },
         {
           "ad": "2. Sezon",
           "bolum_sayisi": 12,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         }
       ],
-      "izlendi_son": 2,
-      "durum": "izliyorum",
-      "ilerleme": {
-        "sezon": 1,
-        "bolum": 3
-      },
-      "son_izleme": "",
-      "durum_araliklari": [],
-      "replikler": [],
-      "bolumler": [],
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "gecmis": [
-        {
-          "tarih": "2026-12-16",
-          "sezon": 1,
-          "bolum": 2
-        }
-      ]
+      "vitrin": false,
+      "wallpaperlar": []
     },
     {
-      "id": "darling-in-the-franxx",
       "ad": "Darling in the Franxx",
-      "puan": 7,
-      "kapak": "/assets/kapak/darling-in-the-franxx.jpg",
-      "kapak_kucuk": "/assets/kapak/darling-in-the-franxx-kucuk.jpg",
       "banner": "/assets/kapak/darling-in-the-franxx.jpg",
       "banner_odagi": "orta",
       "banner_yerlesimi": "portre",
-      "kisa_aciklama": "Hiro, Zero Two ile tanışınca Franxx adlı dev robotlardan birinin pilotu olma şansını yeniden yakalar.",
-      "vitrin": false,
+      "bitirme_sayisi": 2,
+      "bolumler": [],
+      "durum": "bitirdim",
+      "durum_araliklari": [],
       "favorim": false,
-      "wallpaperlar": [],
+      "gecmis": [],
+      "id": "darling-in-the-franxx",
+      "ilerleme": null,
+      "izlendi_son": 24,
+      "kapak": "/assets/kapak/darling-in-the-franxx.jpg",
+      "kapak_kucuk": "/assets/kapak/darling-in-the-franxx-kucuk.jpg",
+      "kisa_aciklama": "Hiro, Zero Two ile tanışınca Franxx adlı dev robotlardan birinin pilotu olma şansını yeniden yakalar.",
+      "puan": 7,
+      "replikler": [],
       "sezonlar": [
         {
           "ad": "1. Sezon",
           "bolum_sayisi": 24,
-          "puan": null,
-          "ozel": false
+          "ozel": false,
+          "puan": null
         }
       ],
-      "izlendi_son": 24,
-      "durum": "bitirdim",
-      "bitirme_sayisi": 2,
-      "ilerleme": null,
-      "son_izleme": "",
-      "durum_araliklari": [],
-      "replikler": [],
-      "bolumler": [],
       "sezonlu_duzen": true,
+      "son_izleme": "",
       "tam_genis_banner": true,
-      "gecmis": []
+      "vitrin": false,
+      "wallpaperlar": []
     }
   ]
 }
