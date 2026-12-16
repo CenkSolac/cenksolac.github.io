@@ -437,6 +437,8 @@
       "durum": "",
       "favorim": false,
       "id": "leviathan",
+      "ilerleme": null,
+      "izlendi_son": 160,
       "kapak": "/assets/kapak/leviathan-720.webp",
       "kapak_kucuk": "/assets/kapak/leviathan-360.webp",
       "kisa_aciklama": "Kıtaları deniz yutunca Bota ve ailesinin evi küçük bir tekne olur. Geçimlerini sağlamak için daldıkları su altı harabelerinde dev deniz canlıları pusudadır.",
