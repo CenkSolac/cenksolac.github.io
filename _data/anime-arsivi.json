@@ -3022,6 +3022,54 @@
           "bolum": 5
         }
       ]
+    },
+    {
+      "id": "kamisama-hajimemashita",
+      "ad": "Kamisama Hajimemashita",
+      "alternatif_ad": "Kamisama Kiss",
+      "puan": null,
+      "kapak": "/assets/kapak/kamisama-hajimemashita.jpg",
+      "kapak_kucuk": "/assets/kapak/kamisama-hajimemashita.jpg",
+      "banner": "/assets/kapak/kamisama-hajimemashita.jpg",
+      "banner_odagi": "orta",
+      "banner_yerlesimi": "portre",
+      "kisa_aciklama": "Evini kaybeden Nanami, tanıştığı bir yabancının teklifiyle bir tapınağa taşınır. Burada onu tilki ruhu Tomoe ve yeni görevleri bekler.",
+      "vitrin": false,
+      "favorim": false,
+      "wallpaperlar": [],
+      "sezonlar": [
+        {
+          "ad": "1. Sezon",
+          "bolum_sayisi": 13,
+          "puan": null,
+          "ozel": false
+        },
+        {
+          "ad": "2. Sezon",
+          "bolum_sayisi": 12,
+          "puan": null,
+          "ozel": false
+        }
+      ],
+      "izlendi_son": 2,
+      "durum": "izliyorum",
+      "ilerleme": {
+        "sezon": 1,
+        "bolum": 3
+      },
+      "son_izleme": "",
+      "durum_araliklari": [],
+      "replikler": [],
+      "bolumler": [],
+      "sezonlu_duzen": true,
+      "tam_genis_banner": true,
+      "gecmis": [
+        {
+          "tarih": "2026-12-16",
+          "sezon": 1,
+          "bolum": 2
+        }
+      ]
     }
   ]
 }
