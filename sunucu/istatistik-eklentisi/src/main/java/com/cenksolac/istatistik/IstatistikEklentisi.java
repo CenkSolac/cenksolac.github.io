@@ -251,7 +251,22 @@ public final class IstatistikEklentisi extends JavaPlugin {
         o.add("en_cok_olduren", olduren.isEmpty() ? null : nesne(olduren.get(0)));
         List<Map.Entry<String, Long>> oldurulen = enCok(grup(s, "killed"), 1, null);
         o.add("en_cok_oldurulen", oldurulen.isEmpty() ? null : nesne(oldurulen.get(0)));
+        o.add("detay", detay(s));
         return o;
+    }
+
+    /** Tüm istatistik grupları (custom, mined, killed, crafted, used, picked_up, ...), "minecraft:" öneki atılmış, büyükten küçüğe. */
+    static JsonObject detay(JsonObject s) {
+        JsonObject d = new JsonObject();
+        for (Map.Entry<String, JsonElement> g : s.entrySet()) {
+            if (!g.getValue().isJsonObject()) continue;
+            List<Map.Entry<String, Long>> l = enCok(g.getValue().getAsJsonObject(), Integer.MAX_VALUE, null);
+            if (l.isEmpty()) continue;
+            JsonObject grp = new JsonObject();
+            for (Map.Entry<String, Long> e : l) if (e.getValue() != 0) grp.addProperty(e.getKey(), e.getValue());
+            d.add(g.getKey().replace("minecraft:", ""), grp);
+        }
+        return d;
     }
 
     @Override

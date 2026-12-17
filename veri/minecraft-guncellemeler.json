@@ -1,6 +1,16 @@
 {
  "notlar": [
   {
+   "tarih": "2026-12-17",
+   "baslik": "Tüm oyuncu istatistikleri",
+   "tur": "Yeni",
+   "maddeler": [
+    "Her oyuncunun kartında \"Tüm istatistikler\" bölümü: oyunun kendi istatistik ekranındaki her şey (kazılan bloklar, öldürülen yaratıklar, üretilenler, çiftleştirilen hayvanlar, gidilen yollar...).",
+    "Blok, eşya ve yaratık adları Minecraft'ın Türkçe adlarıyla gösteriliyor; arama kutusuyla bulunabiliyor.",
+    "Telefondan girişler için bağlantı altyapısı güncellendi."
+   ]
+  },
+  {
    "tarih": "2026-12-09",
    "baslik": "YouTube linkleri doğrudan çalışıyor",
    "tur": "Düzeltme",

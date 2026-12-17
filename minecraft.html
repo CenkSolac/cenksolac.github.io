@@ -73,6 +73,14 @@
 .tur-yeni{color:#4ade80}.tur-iyilestirme{color:#7cc4ff}.tur-duzeltme{color:#fbbf24}.tur-bakim{color:#c4b5fd}
 .not ul{margin:0;padding-left:20px;color:var(--soluk);font-size:15px}
 .not li{margin:3px 0}
+.detay{margin-top:14px;border-top:1px solid var(--cizgi);padding-top:10px}
+.detay summary{cursor:pointer;font-weight:600;color:var(--vurgu);padding:4px 0;list-style-position:inside}
+.detay h4{margin:16px 0 6px;font-size:15px}
+.detay-liste{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-size:14px;margin:0}
+.detay-liste dt{color:var(--soluk);overflow-wrap:anywhere}
+.detay-liste dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;color:var(--yazi)}
+.detay-ara{width:100%;box-sizing:border-box;margin:8px 0 0;padding:8px 10px;border:1px solid var(--cizgi);border-radius:10px;background:var(--koyu);color:var(--yazi);font:inherit;font-size:15px}
+.detay .daha{margin-top:6px;background:none;border:0;color:var(--vurgu);font:inherit;font-size:14px;cursor:pointer;padding:2px 0}
 .notlar-dugme{background:var(--yuzey);color:var(--yazi);border:1px solid var(--cizgi);border-radius:10px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer}
 </style>
 </head>
@@ -216,6 +224,55 @@ const REKORLAR=[
   ["Elmas avcısı 💎","elmas",v=>sayi(v)+" elmas"],
   ["Gezgin 🧭","yol_m",v=>(v>=1000?(v/1000).toLocaleString("tr-TR",{maximumFractionDigits:1})+" km":sayi(v)+" m")]
 ];
+// ---- Tüm istatistikler (oyunun kendi istatistik ekranındaki her şey) ----
+let ceviri=null;
+const ceviriYukle=()=>ceviri||(ceviri=fetch("/veri/mc-tr.json").then(r=>r.ok?r.json():{}).then(j=>j.adlar||{}).catch(()=>({})));
+const GRUPLAR=[
+  ["custom","Genel"],["mined","Kazılan bloklar"],["killed","Öldürülen yaratıklar"],["killed_by","Onu öldürenler"],
+  ["crafted","Üretilenler"],["used","Kullanılanlar"],["picked_up","Yerden alınanlar"],["dropped","Yere atılanlar"],["broken","Kırılıp biten aletler"]
+];
+const GRUP_ONEK={mined:"b",killed:"e",killed_by:"e",crafted:"i",used:"i",picked_up:"i",dropped:"i",broken:"i",custom:"s"};
+function cevir(tr,grup,k){
+  const sira=grup==="custom"?["s"]:GRUP_ONEK[grup]==="e"?["e"]:GRUP_ONEK[grup]==="b"?["b","i"]:["i","b"];
+  for(const p of sira){const v=tr[p+":"+k];if(v)return v}
+  return ADLAR[k]||ad(k);
+}
+function deger(grup,k,v){
+  if(grup!=="custom")return sayi(v);
+  if(/_one_cm$/.test(k)){const m=v/100;return m>=1000?(m/1000).toLocaleString("tr-TR",{maximumFractionDigits:1})+" km":sayi(Math.round(m))+" m"}
+  if(/^(play_time|total_world_time|sneak_time|time_since_death|time_since_rest)$/.test(k))return sure(Math.round(v/1200));
+  if(/^damage_/.test(k))return (v/20).toLocaleString("tr-TR",{maximumFractionDigits:1})+" ♥";
+  return sayi(v);
+}
+function detayKutusu(d){
+  const kutu=e("details","detay");kutu.append(e("summary",null,"Tüm istatistikler"));
+  let cizildi=false;
+  kutu.addEventListener("toggle",()=>{if(!kutu.open||cizildi)return;cizildi=true;
+    const yer=e("div");yer.append(e("p",null,"Yükleniyor…"));kutu.append(yer);
+    ceviriYukle().then(tr=>{
+      yer.textContent="";
+      const ara=e("input","detay-ara");ara.type="search";ara.placeholder="Ara: ör. elmas, zombi, at…";yer.append(ara);
+      const bolumler=[];
+      GRUPLAR.forEach(([g,baslik])=>{
+        const v=d[g];if(!v)return;
+        const satirlar=Object.entries(v).sort((a,b)=>b[1]-a[1]).map(([k,n])=>({ad:cevir(tr,g,k),deger:deger(g,k,n)}));
+        if(!satirlar.length)return;
+        const b=e("section"),h=e("h4",null,baslik+" ("+satirlar.length+")"),dl=e("dl","detay-liste");
+        const daha=e("button","daha");daha.type="button";
+        let hepsi=false;
+        const ciz=(filtre)=>{dl.textContent="";
+          const l=filtre?satirlar.filter(s=>s.ad.toLocaleLowerCase("tr-TR").includes(filtre)):satirlar;
+          (hepsi||filtre?l:l.slice(0,10)).forEach(s=>{const dt=e("dt",null,s.ad);dt.setAttribute("data-dil-yok","");dl.append(dt,e("dd",null,s.deger))});
+          daha.hidden=!!filtre||l.length<=10;daha.textContent=hepsi?"Daha az göster":"Tümünü göster ("+l.length+")";
+          b.hidden=!!filtre&&!l.length;};
+        daha.onclick=()=>{hepsi=!hepsi;ciz("")};
+        b.append(h,dl,daha);yer.append(b);bolumler.push(ciz);ciz("");
+      });
+      ara.oninput=()=>{const f=ara.value.trim().toLocaleLowerCase("tr-TR");bolumler.forEach(c=>c(f))};
+    });
+  });
+  return kutu;
+}
 // İstatistikler sunucudaki CenkIstatistik eklentisinden birkaç dakikada bir gelir; ulaşılamazsa sitedeki son kopya gösterilir
 const CANLI="https://cenksolac-harita.mcenksolac.workers.dev/istatistik.json";
 const getir=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
@@ -253,6 +310,7 @@ getir(CANLI).then(d=>{if(!d||!Array.isArray(d.oyuncular)||!d.oyuncular.length)th
     satir("En çok kırdığı",(o.en_cok_kirilan||[]).map(b=>ad(b.ad)+" ("+sayi(b.sayi)+")").join(", "));
     if(o.en_cok_oldurulen)satir("En çok öldürdüğü",ad(o.en_cok_oldurulen.ad)+" ("+sayi(o.en_cok_oldurulen.sayi)+")");
     if(o.en_cok_olduren)satir("Baş düşmanı",ad(o.en_cok_olduren.ad)+" ("+sayi(o.en_cok_olduren.sayi)+" kez öldürdü)");
+    if(o.detay&&typeof o.detay==="object")k.append(detayKutusu(o.detay));
     izgara.append(k);
   });
   app.append(izgara);
