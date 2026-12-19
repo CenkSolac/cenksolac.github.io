@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yayvora Studio · TikTok LIVE kontrol masası</title>
+<meta name="description" content="Yayvora Studio: TikTok LIVE yayıncıları için Windows'ta çalışan yerel kontrol masası. Hediye ve sohbet olaylarını kurallara, takım yarışlarına ve yayın ekranlarına dönüştürür.">
+<meta name="theme-color" content="#090c1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cpath fill='%237950FF' d='M26 56 9 27Q5 19 14 19H37Q41 19 44 23L59 42H69L84 23Q87 19 91 19H114Q123 19 119 27L102 56C107 63 110 71 110 79C110 99 94 109 64 109S18 99 18 79Q18 67 26 56Z'/%3E%3Crect x='28' y='55' width='72' height='39' rx='19.5' fill='%23090C1A'/%3E%3Cpath d='M38 77C41 66 56 66 59 77' fill='none' stroke='%2336F1DF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath fill='%2336F1DF' d='M73 67Q73 62 77 64.5L90 72Q94 74.5 90 77L77 84.5Q73 87 73 82Z'/%3E%3C/svg%3E">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#090c1a;--bg2:#0d1124;--panel:#111628;--panel2:#161c33;--line:#252a43;--line2:#323a5c;
+  --text:#f7f8ff;--muted:#a5afcb;--dim:#7c86a6;
+  --purple:#7950ff;--purple2:#9684ff;--mint:#36f1df;--pink:#ff8fb1;--gold:#ffd27a;
+  --r:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 'Segoe UI Variable Text','Segoe UI',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+h1,h2,h3{margin:0;letter-spacing:-.03em;line-height:1.08}
+p{margin:0;color:var(--muted)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.eyebrow::before{content:"";width:18px;height:2px;border-radius:2px;background:var(--mint)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:8px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(9,12,26,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(37,42,67,.7)}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.02em;font-size:17px}
+.brand svg{width:32px;height:32px}
+.brand span{color:var(--dim);font-weight:500}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{text-decoration:none;color:var(--muted);font-size:14.5px;padding:8px 12px;border-radius:10px}
+.links a:hover{color:var(--text);background:var(--panel)}
+.lang{display:flex;border:1px solid var(--line2);border-radius:11px;padding:3px;background:var(--bg2)}
+.lang button{all:unset;cursor:pointer;font-size:13px;font-weight:650;padding:5px 10px;border-radius:8px;color:var(--muted)}
+.lang button[aria-pressed=true]{background:var(--purple);color:#fff}
+.lang button:focus-visible{outline:2px solid var(--mint)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:14px;font-weight:650;font-size:15.5px;text-decoration:none;border:1px solid var(--line2);background:var(--panel2);color:var(--text);transition:transform .15s,background .15s,border-color .15s;cursor:pointer}
+.btn:hover{border-color:var(--purple2);background:#221f45}
+.btn.primary{background:linear-gradient(135deg,#7950ff,#5d3ce6);border-color:#8e72ff;box-shadow:0 10px 30px -10px rgba(121,80,255,.8)}
+.btn.primary:hover{transform:translateY(-1px);background:linear-gradient(135deg,#8763ff,#6a48f0)}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{position:relative;padding:84px 0 70px;isolation:isolate;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-140px -10% auto;height:720px;z-index:-1;background:
+  radial-gradient(520px 380px at 78% 30%,rgba(121,80,255,.30),transparent 70%),
+  radial-gradient(420px 320px at 92% 70%,rgba(54,241,223,.14),transparent 70%),
+  radial-gradient(500px 300px at 10% 0%,rgba(121,80,255,.12),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 65%);-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 65%)}
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,70px);font-weight:750;margin:18px 0 20px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--purple2),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--dim)}
+.meta span{display:inline-flex;align-items:center;gap:7px}
+.meta span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint)}
+
+/* app mock */
+.app{position:relative;border:1px solid var(--line2);border-radius:22px;background:linear-gradient(180deg,#121731,#0c1022);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.02) inset;overflow:hidden}
+.app-top{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--dim)}
+.dot{width:10px;height:10px;border-radius:50%;background:#2a3150}
+.live{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#ff8fb1;letter-spacing:.06em}
+.live i{width:7px;height:7px;border-radius:50%;background:#ff5c8a;box-shadow:0 0 0 0 rgba(255,92,138,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(255,92,138,0)}100%{box-shadow:0 0 0 0 rgba(255,92,138,0)}}
+.app-body{display:grid;grid-template-columns:132px 1fr;min-height:330px}
+.rail{border-right:1px solid var(--line);padding:12px 8px;display:flex;flex-direction:column;gap:3px}
+.rail b{font-size:12px;font-weight:550;color:var(--dim);padding:7px 10px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rail b.on{background:#2a2258;color:#fff}
+.stage{padding:16px;display:grid;gap:12px;align-content:start}
+.feed{display:grid;gap:8px}
+.ev{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);font-size:13px;animation:slide .6s both}
+.ev:nth-child(2){animation-delay:.15s}.ev:nth-child(3){animation-delay:.3s}
+@keyframes slide{from{opacity:0;transform:translateY(8px)}}
+.ev .ic{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;flex:none}
+.ev .ic svg{width:15px;height:15px}
+.ev small{margin-left:auto;color:var(--dim);font-size:11.5px;white-space:nowrap}
+.ev strong{font-weight:650}
+.ev .arrow{color:var(--mint);font-weight:650}
+.race{padding:12px;border-radius:14px;border:1px solid var(--line);background:#0c1020}
+.race h4{margin:0 0 10px;font-size:11.5px;letter-spacing:.14em;color:var(--dim);font-weight:650}
+.bar{display:grid;grid-template-columns:58px 1fr 34px;align-items:center;gap:10px;font-size:12.5px;margin-top:8px}
+.track{height:10px;border-radius:6px;background:#1c2240;overflow:hidden}
+.fill{height:100%;border-radius:6px;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{width:0!important}}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.float{position:absolute;right:-14px;bottom:28px;padding:10px 14px;border-radius:14px;background:rgba(17,22,40,.92);border:1px solid var(--line2);font-size:12.5px;display:none}
+
+/* sections */
+section{padding:92px 0}
+.head{max-width:720px;margin-bottom:44px}
+.head h2{font-size:clamp(30px,3.6vw,46px);font-weight:720;margin:14px 0 14px}
+.head p{font-size:17.5px}
+.alt{background:linear-gradient(180deg,var(--bg2),var(--bg));border-block:1px solid var(--line)}
+
+/* features */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;padding:26px;border-radius:var(--r);background:linear-gradient(180deg,var(--panel),#0e1326);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.card:hover{border-color:#3d3a75;transform:translateY(-2px)}
+.card .ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:18px;background:rgba(121,80,255,.14);border:1px solid rgba(150,132,255,.3)}
+.card .ico svg{width:22px;height:22px;stroke:var(--purple2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card.m .ico{background:rgba(54,241,223,.1);border-color:rgba(54,241,223,.28)}
+.card.m .ico svg{stroke:var(--mint)}
+.card h3{font-size:18.5px;font-weight:680;margin-bottom:8px;letter-spacing:-.015em}
+.card p{font-size:15px}
+.card.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12.5px;padding:5px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);background:var(--bg2)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{padding:28px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel);position:relative;overflow:hidden}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:52px;font-weight:780;letter-spacing:-.05em;line-height:1;margin-bottom:20px;background:linear-gradient(180deg,var(--purple2),rgba(121,80,255,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
+.step h3{font-size:20px;margin-bottom:10px}
+.step p{font-size:15px}
+.step code{font:13px Consolas,monospace;color:var(--mint);background:#0b1124;border:1px solid var(--line);padding:2px 6px;border-radius:6px}
+
+/* overlays */
+.shows{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px}
+.scene{border-radius:var(--r);border:1px solid var(--line);overflow:hidden;background:var(--panel)}
+.screen{position:relative;aspect-ratio:4/4.4;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;
+  background:
+   radial-gradient(240px 200px at 30% 20%,rgba(121,80,255,.35),transparent 70%),
+   radial-gradient(220px 200px at 80% 60%,rgba(54,241,223,.18),transparent 70%),
+   repeating-linear-gradient(135deg,#141a33 0 14px,#11162c 14px 28px)}
+.screen .tag{position:absolute;top:14px;left:14px;font-size:11px;font-weight:700;letter-spacing:.12em;padding:4px 8px;border-radius:7px;background:rgba(9,12,26,.7);color:var(--dim);border:1px solid var(--line)}
+.ov{border-radius:14px;background:rgba(9,12,26,.82);border:1px solid rgba(150,132,255,.35);padding:12px 14px;backdrop-filter:blur(6px)}
+.ov h5{margin:0 0 8px;font-size:11px;letter-spacing:.16em;color:var(--mint);font-weight:750}
+.ov .row{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;border-top:1px solid rgba(255,255,255,.06)}
+.ov .row:first-of-type{border-top:0}
+.ov .row b{font-variant-numeric:tabular-nums;color:var(--gold)}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;font-weight:750;font-size:22px;text-align:center}
+.vs small{display:block;font-size:11px;letter-spacing:.12em;font-weight:650;color:var(--muted)}
+.vs i{font-style:normal;font-size:12px;color:var(--dim)}
+.split{height:12px;border-radius:7px;overflow:hidden;display:flex;margin-top:10px}
+.alert{display:flex;gap:12px;align-items:center}
+.alert .gem{width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),#3a1fae)}
+.alert .gem svg{width:24px;height:24px}
+.alert b{display:block;font-size:15px}
+.alert span{font-size:12.5px;color:var(--muted)}
+.scene figcaption{padding:16px 18px 18px}
+.scene figcaption b{display:block;font-size:16px;margin-bottom:4px}
+.scene figcaption p{font-size:14px}
+figure{margin:0}
+.compat{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;align-items:center;color:var(--dim);font-size:14px}
+
+/* download */
+.dl{position:relative;border-radius:28px;padding:52px;overflow:hidden;border:1px solid #3a3472;background:
+  radial-gradient(500px 300px at 85% 0%,rgba(54,241,223,.16),transparent 70%),
+  radial-gradient(600px 400px at 0% 100%,rgba(121,80,255,.35),transparent 70%),#100f2a;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.dl h2{font-size:clamp(28px,3.4vw,42px);font-weight:730;margin:14px 0}
+.req{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.req li{display:flex;gap:12px;align-items:flex-start;padding:13px 16px;border-radius:14px;background:rgba(9,12,26,.55);border:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.req li svg{width:18px;height:18px;flex:none;margin-top:2px;stroke:var(--mint);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.req b{color:var(--text);font-weight:600}
+.note{font-size:13px;color:var(--dim);margin-top:14px}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:620;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:10px;height:10px;border-right:2px solid var(--purple2);border-bottom:2px solid var(--purple2);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details p{padding:0 0 22px;font-size:15.5px;max-width:64ch}
+
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--dim);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+footer p{color:var(--dim);font-size:13px;max-width:70ch}
+
+/* responsive */
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .grid{grid-template-columns:1fr 1fr}
+  .card.wide{grid-column:span 2}
+  .shows{grid-template-columns:1fr 1fr}
+  .shows figure:first-child{grid-column:span 2}
+  .shows figure:first-child .screen{aspect-ratio:16/9}
+  .dl{grid-template-columns:1fr;padding:38px}
+  .faq{grid-template-columns:1fr;gap:24px}
+  .links{display:none}
+  .lang{margin-left:auto}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .hero{padding:48px 0 52px}
+  section{padding:68px 0}
+  .grid,.steps,.shows{grid-template-columns:1fr}
+  .card.wide,.shows figure:first-child{grid-column:auto}
+  .card.wide{grid-template-columns:1fr}
+  .shows figure:first-child .screen,.screen{aspect-ratio:4/3}
+  .app-body{grid-template-columns:1fr}
+  .rail{flex-direction:row;overflow:hidden;border-right:0;border-bottom:1px solid var(--line);padding:8px}
+  .rail b:nth-child(n+4){display:none}
+  .btn{width:100%}
+  .dl{padding:28px 22px;border-radius:22px}
+  .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 128 128"><path fill="#7950FF" d="M26 56 9 27Q5 19 14 19H37Q41 19 44 23L59 42H69L84 23Q87 19 91 19H114Q123 19 119 27L102 56C107 63 110 71 110 79C110 99 94 109 64 109S18 99 18 79Q18 67 26 56Z"/><rect x="28" y="55" width="72" height="39" rx="19.5" fill="#090C1A"/><path d="M38 77C41 66 56 66 59 77" fill="none" stroke="#36F1DF" stroke-width="7" stroke-linecap="round"/><path fill="#36F1DF" d="M73 67Q73 62 77 64.5L90 72Q94 74.5 90 77L77 84.5Q73 87 73 82Z"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></g></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Yayvora Studio"><svg><use href="#logo"/></svg>Yayvora <span>Studio</span></a>
+    <nav class="links" aria-label="Sayfa">
+      <a href="#ozellikler" data-i="nav1">Özellikler</a>
+      <a href="#nasil" data-i="nav2">Nasıl çalışır</a>
+      <a href="#ekranlar" data-i="nav3">Yayın ekranları</a>
+      <a href="#sss" data-i="nav4">SSS</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" data-i="heroEye">TikTok LIVE için yerel kontrol masası</span>
+      <h1 data-i="heroH" data-html>Yayının her hediyesi <em>bir hamleye</em> dönüşsün.</h1>
+      <p class="lead" data-i="heroP">Yayvora Studio, hediye, beğeni ve sohbet olaylarını bilgisayarında karşılar; kurallarına göre puan, takım yarışı, yayın ekranı ve oyun komutuna çevirir. Hepsi tek pencerede, kendi bilgisayarında.</p>
+      <div class="cta">
+        <a class="btn primary" href="#indir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i="ctaDl">Windows için indir</span></a>
+        <a class="btn" href="#nasil" data-i="ctaHow">Nasıl çalışır?</a>
+      </div>
+      <div class="meta"><span data-i="m1">Windows 10/11 · x64</span><span data-i="m2">Yerel çalışır</span><span data-i="m3">12 arayüz dili</span></div>
+    </div>
+
+    <div class="app" aria-hidden="true">
+      <div class="app-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span>&nbsp; Yayvora Studio <span class="live"><i></i>LIVE</span></div>
+      <div class="app-body">
+        <div class="rail">
+          <b class="on" data-i="r1">Yayın masası</b><b data-i="r2">Kurallar</b><b data-i="r3">Bağlantılar</b><b data-i="r4">Raporlar</b><b>Minecraft</b><b data-i="r5">OBS ve LIVE Studio</b><b data-i="r6">Sohbet ve ses</b><b data-i="r7">Yayın profilleri</b>
+        </div>
+        <div class="stage">
+          <div class="feed">
+            <div class="ev"><span class="ic" style="background:rgba(121,80,255,.18);color:#b3a3ff"><svg><use href="#gift"/></svg></span><span><strong>izleyici_31</strong> · <span data-i="e1">5 jetonluk hediye</span> <span class="arrow">→ +5 Buz</span></span><small>00:12</small></div>
+            <div class="ev"><span class="ic" style="background:rgba(255,143,177,.16);color:var(--pink)"><svg><use href="#heart"/></svg></span><span><strong>izleyici_07</strong> · <span data-i="e2">40 beğeni</span> <span class="arrow">→ +1 Mercan</span></span><small>00:09</small></div>
+            <div class="ev"><span class="ic" style="background:rgba(54,241,223,.12);color:var(--mint)"><svg><use href="#chat"/></svg></span><span><strong>izleyici_52</strong> · “!katil buz” <span class="arrow" data-i="e3">→ takıma katıldı</span></span><small>00:04</small></div>
+          </div>
+          <div class="race">
+            <h4 data-i="raceH">TAKIM YARIŞI · TUR 3</h4>
+            <div class="bar"><span data-i="tA">Buz</span><div class="track"><div class="fill" style="width:72%;background:linear-gradient(90deg,#5a8cff,var(--mint))"></div></div><b>72</b></div>
+            <div class="bar"><span data-i="tB">Mercan</span><div class="track"><div class="fill" style="width:58%;background:linear-gradient(90deg,#b05cff,var(--pink))"></div></div><b>58</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section id="ozellikler" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" data-i="fEye">Özellikler</span>
+      <h2 data-i="fH">Yayın masasında ihtiyacın olan her şey</h2>
+      <p data-i="fP">Olayı al, kurala bağla, ekrana ve oyuna taşı. Yayvora bu zinciri tek uygulamada kurar.</p>
+    </div>
+    <div class="grid">
+      <article class="card wide">
+        <div>
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0M8.5 12a3.5 3.5 0 0 1 7 0"/><circle cx="12" cy="12" r="1.2"/><path d="M12 13v7"/></svg></div>
+          <h3 data-i="f1h">Canlı olayları tek yerde topla</h3>
+          <p data-i="f1p">Hediye, beğeni, takip, paylaşım ve sohbet olayları doğrudan TikTok LIVE bağlantısından ya da uyumlu yardımcı uygulamalardan gelir. Bridge ile ikinci bir bilgisayar da olay gönderebilir. Tekrar eden olaylar ayıklanır, her olay bir kez işlenir.</p>
+        </div>
+        <div class="chips"><span data-i="c1">Hediye</span><span data-i="c2">Beğeni</span><span data-i="c3">Takip</span><span data-i="c4">Paylaşım</span><span data-i="c5">Sohbet</span><span>TikTok LIVE</span><span data-i="c6">Yardımcı uygulamalar</span><span>Bridge</span></div>
+      </article>
+      <article class="card m">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h7M4 18h10"/><path d="M17 9l3 3-3 3"/></svg></div>
+        <h3 data-i="f2h">Kurallar ve otomasyon</h3>
+        <p data-i="f2p">“Şu hediye gelince şunu yap” kurallarını kod yazmadan kur. Puan ver, bildirim göster, oyun komutu gönder.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 20V10M12 20V4M18 20v-7"/></svg></div>
+        <h3 data-i="f3h">Takım yarışı</h3>
+        <p data-i="f3p">İzleyiciler sohbetten takıma katılır, hediyeleriyle takımına puan kazandırır. Turlar, hedef puan ve kazanan ekranı hazır.</p>
+      </article>
+      <article class="card m">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"/></svg></div>
+        <h3 data-i="f4h">Beğeni, jeton ve hediye sıralaması</h3>
+        <p data-i="f4p">Turun ilk 5’ini puana, beğeniye, jetona ya da hediye sayısına göre sırala. İzleyici adları istersen gizli kalır.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3 data-i="f5h">OBS ve TikTok LIVE Studio ekranları</h3>
+        <p data-i="f5p">Yarış, sıralama ve bildirim katmanlarını özel bir bağlantı olarak yayın yazılımına ekle. Düzenle, “Yayın ekranına uygula” de.</p>
+      </article>
+      <article class="card m">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 8l8-4 8 4-8 4z"/><path d="M4 8v8l8 4 8-4V8M12 12v8"/></svg></div>
+        <h3 data-i="f6h">Minecraft entegrasyonu</h3>
+        <p data-i="f6p">Hediyeler ve kurallar yerel Minecraft sunucuna komut olarak gider. İzleyiciler oyunun akışına doğrudan katılır.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 5h11l3 3v11H5z"/><path d="M9 13h6M9 16h4M9 9h3"/></svg></div>
+        <h3 data-i="f7h">Raporlar</h3>
+        <p data-i="f7p">Yayın sonrası hangi olayın ne kadar geldiğini ve hangi kuralın kaç kez çalıştığını gör, dışa aktar.</p>
+      </article>
+      <article class="card m">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/></svg></div>
+        <h3 data-i="f8h">Sohbet ve sesli okuma</h3>
+        <p data-i="f8p">Sohbeti tek akışta izle, seçtiğin mesajları sesli okut.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 7M21 20a6 6 0 0 0-4-5.6"/></svg></div>
+        <h3 data-i="f9h">Yayın profilleri</h3>
+        <p data-i="f9p">Her yayın türü için kuralları, ekranları ve ayarları ayrı profilde sakla; tek tıkla geçiş yap, yedekle.</p>
+      </article>
+      <article class="card m">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+        <h3 data-i="f10h">12 arayüz dili</h3>
+        <p data-i="f10p">Türkçe, English, Deutsch, Español, Français, Italiano, Português, Русский, العربية, 中文, 日本語 ve Bahasa Indonesia.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="nasil">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" data-i="hEye">Nasıl çalışır</span>
+      <h2 data-i="hH">Üç adımda yayına hazır</h2>
+      <p data-i="hP">Kurulumdan ilk kurala kadar birkaç dakika. Yayından önce “Yayın kontrolü” her şeyi tek listede denetler.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3 data-i="s1h">Bağlan</h3><p data-i="s1p" data-html>Yayvora’yı aç, “Bağlantılar” sekmesinde TikTok kullanıcı adını gir ya da yardımcı uygulamanı bağla. Panel <code>127.0.0.1</code> üzerinde yalnız senin bilgisayarında çalışır.</p></div>
+      <div class="step"><h3 data-i="s2h">Kuralını kur</h3><p data-i="s2p">Hangi hediyenin hangi takıma kaç puan vereceğini, hangi bildirimin çıkacağını ya da oyunda ne olacağını seç. Ayarlarını profil olarak kaydedip sonraki yayında tekrar kullan.</p></div>
+      <div class="step"><h3 data-i="s3h">Ekranı ekle, yayına çık</h3><p data-i="s3p">Yayın ekranı bağlantısını OBS’e veya TikTok LIVE Studio’ya kaynak olarak ekle. Yayın sırasında puanlar ve sıralama canlı güncellenir.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OVERLAYS -->
+<section id="ekranlar" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" data-i="oEye">Yayın ekranı örnekleri</span>
+      <h2 data-i="oH">İzleyicinin gördüğü katmanlar</h2>
+      <p data-i="oP">Saydam arka planlı katmanlar yayın görüntünün üstüne oturur. Renkleri, başlıkları ve yayın dilini panelden ayarlarsın.</p>
+    </div>
+    <div class="shows">
+      <figure class="scene">
+        <div class="screen" aria-hidden="true">
+          <span class="tag" data-i="tag1">TAKIM YARIŞI</span>
+          <div class="ov">
+            <div class="vs"><div><small data-i="tA2">BUZ</small>72</div><i>VS</i><div><small data-i="tB2">MERCAN</small>58</div></div>
+            <div class="split"><div style="width:55%;background:linear-gradient(90deg,#5a8cff,var(--mint))"></div><div style="flex:1;background:linear-gradient(90deg,#b05cff,var(--pink))"></div></div>
+          </div>
+        </div>
+        <figcaption><b data-i="o1h">Takım yarışı</b><p data-i="o1p">İki takımın puanı ve hedef çizgisi. Tur bitince kazanan ekrana gelir.</p></figcaption>
+      </figure>
+      <figure class="scene">
+        <div class="screen" aria-hidden="true">
+          <span class="tag" data-i="tag2">TUR LİDERLERİ</span>
+          <div class="ov">
+            <h5 data-i="lbH">BEĞENİ SIRALAMASI</h5>
+            <div class="row"><span>1 · izleyici_07</span><b data-i="lb1">95 beğeni</b></div>
+            <div class="row"><span>2 · izleyici_31</span><b data-i="lb2">60 beğeni</b></div>
+            <div class="row"><span>3 · izleyici_18</span><b data-i="lb3">40 beğeni</b></div>
+          </div>
+        </div>
+        <figcaption><b data-i="o2h">Sıralama</b><p data-i="o2p">Puan, beğeni, jeton ya da hediyeye göre turun ilk 5’i.</p></figcaption>
+      </figure>
+      <figure class="scene">
+        <div class="screen" aria-hidden="true">
+          <span class="tag" data-i="tag3">BİLDİRİM</span>
+          <div class="ov alert">
+            <span class="gem"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l3 6 3-6M12 21 9 9M12 21l3-12"/></svg></span>
+            <div><b data-i="alH">Teşekkürler, izleyici_52!</b><span data-i="alP">Hediye geldi · Buz takımına +10</span></div>
+          </div>
+        </div>
+        <figcaption><b data-i="o3h">Bildirim</b><p data-i="o3p">Kuralın tetiklendiği anda kısa, okunaklı bir kart.</p></figcaption>
+      </figure>
+    </div>
+    <div class="compat"><span data-i="compat">Özel bağlantıyı destekleyen yayın yazılımlarıyla çalışır: OBS Studio, TikTok LIVE Studio ve tarayıcı kaynağı ekleyebilen diğer programlar.</span></div>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="indir">
+  <div class="wrap">
+    <div class="dl">
+      <div>
+        <span class="eyebrow" data-i="dEye">İndir ve kur</span>
+        <h2 data-i="dH">Yayvora Studio’yu bilgisayarına kur</h2>
+        <p data-i="dP">Masaüstü paketi uygulamayı, yerel hizmeti ve pencereyi birlikte getirir. Kurulumdan sonra Yayvora’yı açman yeterli.</p>
+        <div class="cta"><a class="btn primary" href="#indir" aria-disabled="true" data-i="dBtn">İndirme bağlantısı yakında</a></div>
+        <p class="note" data-i="dNote">Sürüm 0.25 · alfa. İndirme bağlantısı çok yakında burada olacak.</p>
+      </div>
+      <ul class="req">
+        <li><svg viewBox="0 0 24 24"><use href="#check"/></svg><span data-i="q1" data-html><b>Windows 10 veya 11</b>, 64 bit</span></li>
+        <li><svg viewBox="0 0 24 24"><use href="#check"/></svg><span data-i="q2" data-html><b>Microsoft Edge WebView2</b> çalışma zamanı (Windows 11’de hazır gelir)</span></li>
+        <li><svg viewBox="0 0 24 24"><use href="#check"/></svg><span data-i="q3" data-html><b>Google hesabıyla giriş</b>, onay varsayılan tarayıcında yapılır</span></li>
+        <li><svg viewBox="0 0 24 24"><use href="#check"/></svg><span data-i="q4" data-html><b>Minecraft için:</b> Java ve oyun sunucusu ayrıca kurulur</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="sss" class="alt">
+  <div class="wrap faq">
+    <div class="head">
+      <span class="eyebrow" data-i="qEye">SSS</span>
+      <h2 data-i="qH">Sık sorulan sorular</h2>
+      <p data-i="qP">Aradığın cevap burada yoksa Yayvora içindeki “Yayın kontrolü” sekmesi yayın öncesi kurulumu tek listede denetler.</p>
+    </div>
+    <div>
+      <details open><summary data-i="a1q">Yayvora verilerimi bir sunucuya gönderiyor mu?</summary><p data-i="a1p">Hayır. Kontrol paneli ve olay işleme senin bilgisayarında, yerel adreste çalışır. Kurallar, profiller ve raporlar bilgisayarında saklanır.</p></details>
+      <details><summary data-i="a2q">Aynı hediye iki kez sayılır mı?</summary><p data-i="a2p">Hayır. Yayvora gelen her olayı kaydetmeden önce denetler, tekrar edenleri ayıklar ve her olayı bir kez işler.</p></details>
+      <details><summary data-i="a3q">Yayın ekranını hangi programlara ekleyebilirim?</summary><p data-i="a3p">OBS Studio’ya tarayıcı kaynağı olarak, TikTok LIVE Studio’ya “Kaynak ekle → Bağlantı” ile eklenir. Özel bağlantı kabul eden diğer yayın yazılımları da çalışır.</p></details>
+      <details><summary data-i="a4q">Yayına çıkmadan deneyebilir miyim?</summary><p data-i="a4p">Evet. Prova modunda örnek olaylar göndererek kurallarını ve ekranlarını yayın açmadan dene.</p></details>
+      <details><summary data-i="a5q">Minecraft olmadan da kullanılır mı?</summary><p data-i="a5p">Evet. Minecraft isteğe bağlı bir entegrasyondur. Takım yarışı, sıralama, bildirim ve sesli okuma tek başına çalışır.</p></details>
+      <details><summary data-i="a6q">Hangi dilleri destekliyor?</summary><p data-i="a6p">Arayüz 12 dilde kullanılabilir. Yayın ekranının kendi dili şu an Türkçe ve İngilizce.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><svg><use href="#logo"/></svg>Yayvora <span>Studio</span></a>
+    <p data-i="foot">Yayvora Studio bağımsız bir projedir; TikTok, OBS veya Minecraft ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. Ürün adları sahiplerine aittir.</p>
+  </div>
+</footer>
+
+<script>
+const EN={
+nav1:"Features",nav2:"How it works",nav3:"Overlays",nav4:"FAQ",
+heroEye:"A local control desk for TikTok LIVE",
+heroH:"Turn every gift into <em>a move</em> on stream.",
+heroP:"Yayvora Studio receives gifts, likes and chat on your own computer and turns them into points, team battles, stream overlays and game commands based on your rules. All in one window, all on your machine.",
+ctaDl:"Download for Windows",ctaHow:"How it works",m1:"Windows 10/11 · x64",m2:"Runs locally",m3:"12 interface languages",
+r1:"Studio",r2:"Rules",r3:"Connections",r4:"Reports",r5:"OBS & LIVE Studio",r6:"Chat and audio",r7:"Profiles",
+e1:"5-coin gift",e2:"40 likes",e3:"→ joined a team",raceH:"TEAM BATTLE · ROUND 3",tA:"Ice",tB:"Coral",
+fEye:"Features",fH:"Everything your stream desk needs",fP:"Receive the event, link it to a rule, send it to the screen and the game. Yayvora builds that chain in one app.",
+f1h:"All live events in one place",f1p:"Gifts, likes, follows, shares and chat arrive straight from the TikTok LIVE connection or from compatible helper apps. With Bridge, a second computer can send events too. Repeated events are filtered out, so each event is handled once.",
+c1:"Gifts",c2:"Likes",c3:"Follows",c4:"Shares",c5:"Chat",c6:"Helper apps",
+f2h:"Rules and automation",f2p:"Set up “when this gift arrives, do that” rules without code. Award points, show an alert, send a game command.",
+f3h:"Team battles",f3p:"Viewers join a team from chat and earn points for it with gifts. Rounds, target score and a winner screen are built in.",
+f4h:"Like, coin and gift rankings",f4p:"Rank the round’s top 5 by points, likes, coins or gift count. Viewer names can stay hidden if you prefer.",
+f5h:"OBS and TikTok LIVE Studio overlays",f5p:"Add battle, ranking and alert layers to your streaming software as a private link. Edit, then hit “Apply to stream”.",
+f6h:"Minecraft integration",f6p:"Gifts and rules are sent as commands to your local Minecraft server, so viewers take part in the game directly.",
+f7h:"Reports",f7p:"After the stream, see how many of each event arrived and how often each rule fired, and export it.",
+f8h:"Chat and text-to-speech",f8p:"Follow chat in a single feed and have selected messages read aloud.",
+f9h:"Stream profiles",f9p:"Keep rules, overlays and settings in a separate profile for each kind of stream; switch in one click and back them up.",
+f10h:"12 interface languages",f10p:"Türkçe, English, Deutsch, Español, Français, Italiano, Português, Русский, العربية, 中文, 日本語 and Bahasa Indonesia.",
+hEye:"How it works",hH:"Stream-ready in three steps",hP:"A few minutes from install to your first rule. Before you go live, “Preflight” checks everything in one list.",
+s1h:"Connect",s1p:"Open Yayvora, enter your TikTok username under “Connections” or link your helper app. The panel runs on <code>127.0.0.1</code>, only on your computer.",
+s2h:"Set your rules",s2p:"Choose which gift gives how many points to which team, which alert appears or what happens in the game. Save your setup as a profile and reuse it next time.",
+s3h:"Add the overlay, go live",s3p:"Add the overlay link to OBS or TikTok LIVE Studio as a source. Scores and rankings update live while you stream.",
+oEye:"Overlay examples",oH:"What your viewers see",oP:"Transparent layers sit on top of your stream. Colours, titles and the overlay language are set from the panel.",
+tag1:"TEAM BATTLE",tA2:"ICE",tB2:"CORAL",o1h:"Team battle",o1p:"Both teams’ scores and the target line. When the round ends, the winner takes the screen.",
+tag2:"ROUND LEADERS",lbH:"LIKE RANKING",lb1:"95 likes",lb2:"60 likes",lb3:"40 likes",o2h:"Ranking",o2p:"The round’s top 5 by points, likes, coins or gifts.",
+tag3:"ALERT",alH:"Thank you, izleyici_52!",alP:"Gift received · +10 to Team Ice",o3h:"Alert",o3p:"A short, readable card the moment a rule fires.",
+compat:"Works with streaming software that accepts a custom link: OBS Studio, TikTok LIVE Studio and other programs that can add a browser source.",
+dEye:"Download and install",dH:"Install Yayvora Studio on your PC",dP:"The desktop package brings the app, the local service and the window together. After installing, just open Yayvora.",
+dBtn:"Download link coming soon",dNote:"Version 0.25 · alpha. The download link will be here very soon.",
+q1:"<b>Windows 10 or 11</b>, 64-bit",q2:"<b>Microsoft Edge WebView2</b> runtime (included with Windows 11)",q3:"<b>Sign in with Google</b>, approved in your default browser",q4:"<b>For Minecraft:</b> Java and the game server are installed separately",
+qEye:"FAQ",qH:"Frequently asked questions",qP:"Can’t find your answer? The “Preflight” tab inside Yayvora checks your setup in one list before you go live.",
+a1q:"Does Yayvora send my data to a server?",a1p:"No. The control panel and event handling run on your computer, on a local address. Rules, profiles and reports are stored on your machine.",
+a2q:"Can the same gift be counted twice?",a2p:"No. Yayvora checks every incoming event before recording it, filters out repeats and handles each event once.",
+a3q:"Which programs can show the overlay?",a3p:"Add it to OBS Studio as a browser source, or to TikTok LIVE Studio via “Add source → Link”. Other streaming software that accepts a custom link works too.",
+a4q:"Can I try it without going live?",a4p:"Yes. Rehearsal mode sends sample events so you can test rules and overlays before you stream.",
+a5q:"Can I use it without Minecraft?",a5p:"Yes. Minecraft is an optional integration. Team battles, rankings, alerts and text-to-speech work on their own.",
+a6q:"Which languages are supported?",a6p:"The interface is available in 12 languages. The overlay’s own language is currently Turkish or English.",
+foot:"Yayvora Studio is an independent project; it is not affiliated with or endorsed by TikTok, OBS or Minecraft. Product names belong to their owners."
+};
+const TR={};
+document.querySelectorAll('[data-i]').forEach(el=>{TR[el.dataset.i]=el.hasAttribute('data-html')?el.innerHTML:el.textContent});
+const META={tr:[document.title,document.querySelector('meta[name=description]').content],en:["Yayvora Studio · TikTok LIVE control desk","Yayvora Studio is a local Windows control desk for TikTok LIVE creators. It turns gifts and chat into rules, team battles and stream overlays."]};
+function setLang(l){
+  const d=l==='en'?EN:TR;
+  document.querySelectorAll('[data-i]').forEach(el=>{const v=d[el.dataset.i];if(v==null)return;el.hasAttribute('data-html')?el.innerHTML=v:el.textContent=v});
+  document.documentElement.lang=l;
+  document.title=META[l][0];document.querySelector('meta[name=description]').content=META[l][1];
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  try{localStorage.setItem('yv-site-lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+document.querySelector('[aria-disabled=true]').addEventListener('click',e=>e.preventDefault());
+let saved=null;try{saved=localStorage.getItem('yv-site-lang')}catch(e){}
+if(saved==='en'||(!saved&&!/^tr/i.test(navigator.language||'tr')))setLang('en');
+</script>
+</body>
+</html>
